@@ -1,0 +1,999 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>UBS AI Module - Research Intelligence</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500;600&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a0a0f;
+    --bg-alt: #12121a;
+    --gold: #c8a96e;
+    --gold-soft: rgba(200, 169, 110, 0.2);
+    --gold-glow: rgba(200, 169, 110, 0.5);
+    --blue: #4a9eff;
+    --green: #00c46a;
+    --red: #ff4d4d;
+    --text: #e8e6e0;
+    --text-muted: #9a9a9a;
+    --mono: 'IBM Plex Mono', ui-monospace, Menlo, monospace;
+    --display: 'Playfair Display', Georgia, serif;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg); color: var(--text);
+    font-family: var(--mono); font-size: 14px; line-height: 1.5;
+    min-height: 100vh;
+  }
+  a { color: var(--blue); }
+
+  .top-border { height: 2px; background: linear-gradient(90deg, transparent, var(--gold) 20%, var(--gold) 80%, transparent); }
+
+  header.bar {
+    display: grid; grid-template-columns: 1fr 1fr 1fr;
+    padding: 18px 32px;
+    border-bottom: 1px solid var(--gold-soft);
+    align-items: center;
+    background: rgba(0,0,0,0.4);
+    backdrop-filter: blur(8px);
+  }
+  header .left { font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; font-size: 11px; color: var(--gold); }
+  header .center { text-align: center; letter-spacing: 0.1em; font-size: 11px; color: var(--text-muted); text-transform: uppercase; }
+  header .right { text-align: right; font-size: 11px; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+
+  main { max-width: 1400px; margin: 0 auto; padding: 36px 32px 120px; }
+
+  .control-panel {
+    display: grid; grid-template-columns: 1fr 1fr auto; gap: 24px;
+    align-items: stretch; margin-bottom: 36px;
+  }
+  .badge {
+    border: 1px solid var(--gold-soft); padding: 16px 20px;
+    background: linear-gradient(135deg, rgba(255,255,255,0.02), rgba(255,255,255,0));
+    backdrop-filter: blur(8px); border-radius: 2px;
+  }
+  .badge .label { font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 8px; }
+  .badge .name { font-family: var(--display); font-size: 22px; line-height: 1.15; color: var(--text); font-weight: 700; }
+  .badge .ticker { font-size: 12px; color: var(--gold); margin-top: 6px; }
+  .badge .seg  { font-size: 11px; color: var(--text-muted); margin-top: 4px; font-style: italic; }
+  .badge.long  { box-shadow: inset 3px 0 0 var(--green), 0 0 24px rgba(0,196,106,0.08); }
+  .badge.short { box-shadow: inset 3px 0 0 var(--red),   0 0 24px rgba(255,77,77,0.08); }
+  .badge.long .label  { color: var(--green); }
+  .badge.short .label { color: var(--red); }
+
+  .run-wrap { display: flex; flex-direction: column; gap: 8px; min-width: 260px; }
+  button.run-btn {
+    background: var(--gold); color: #1a1409;
+    border: none; padding: 18px 36px;
+    font-family: var(--mono); font-size: 13px; font-weight: 600;
+    letter-spacing: 0.25em; text-transform: uppercase;
+    cursor: pointer; flex: 1;
+    transition: all 0.18s ease; border-radius: 2px;
+  }
+  button.run-btn:hover:not(:disabled) { background: #d8b97e; box-shadow: 0 0 24px var(--gold-glow); }
+  button.run-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+  .stepper {
+    display: grid; grid-template-columns: repeat(5, 1fr);
+    gap: 12px; margin-bottom: 28px;
+    border: 1px solid var(--gold-soft);
+    padding: 18px 20px; background: var(--bg-alt); border-radius: 2px;
+  }
+  .step { display: flex; gap: 12px; align-items: center; color: var(--text-muted); font-size: 12px; letter-spacing: 0.05em; transition: color 0.3s ease; }
+  .step .dot {
+    width: 24px; height: 24px; border-radius: 50%;
+    border: 1px solid var(--text-muted);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 10px; font-weight: 600; flex-shrink: 0;
+    transition: all 0.3s ease;
+  }
+  .step.active { color: var(--gold); }
+  .step.active .dot { border-color: var(--gold); background: var(--gold); color: #1a1409; box-shadow: 0 0 12px var(--gold-glow); animation: pulse 1.6s ease-in-out infinite; }
+  .step.done { color: var(--text); }
+  .step.done .dot { border-color: var(--gold); background: rgba(200,169,110,0.2); color: var(--gold); }
+  .step.error { color: var(--red); }
+  .step.error .dot { border-color: var(--red); color: var(--red); }
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 0 12px var(--gold-glow); }
+    50%      { box-shadow: 0 0 22px var(--gold-glow); }
+  }
+
+  .progress-bar { height: 2px; background: rgba(255,255,255,0.06); margin-bottom: 24px; overflow: hidden; border-radius: 1px; }
+  .progress-bar > div { height: 100%; width: 0%; background: var(--gold); transition: width 0.4s ease; box-shadow: 0 0 8px var(--gold-glow); }
+  .status-line { font-size: 12px; color: var(--text-muted); margin-bottom: 32px; min-height: 18px; }
+  .status-line .blink::after { content: '_'; animation: blink 1s steps(2) infinite; color: var(--gold); }
+  @keyframes blink { 50% { opacity: 0; } }
+
+  .fallback-banner {
+    margin-bottom: 24px; padding: 12px 18px;
+    border: 1px dashed var(--gold);
+    background: rgba(200,169,110,0.05);
+    color: var(--gold); font-size: 11px;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    text-align: center; border-radius: 2px;
+  }
+
+  .results { display: none; animation: fade 0.6s ease; }
+  .results.show { display: block; }
+  @keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+
+  .row { margin-bottom: 36px; }
+  .row-title {
+    font-size: 11px; letter-spacing: 0.25em; text-transform: uppercase;
+    color: var(--gold); margin-bottom: 14px;
+    border-bottom: 1px solid var(--gold-soft); padding-bottom: 10px;
+  }
+
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+
+  .card {
+    border: 1px solid var(--gold-soft);
+    background: linear-gradient(135deg, rgba(255,255,255,0.02), transparent);
+    backdrop-filter: blur(8px); padding: 22px 24px; border-radius: 2px;
+  }
+  .card h3 { font-family: var(--display); font-weight: 700; font-size: 22px; margin: 0 0 16px 0; color: var(--text); }
+
+  .sentiment-score { font-family: var(--display); font-size: 64px; line-height: 1; font-weight: 900; margin: 8px 0 6px; }
+  .sentiment-score.pos { color: var(--green); }
+  .sentiment-score.neu { color: var(--text-muted); }
+  .sentiment-score.neg { color: var(--red); }
+  .sentiment-meta { color: var(--text-muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.18em; margin-bottom: 22px; }
+
+  .metric-row { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 12px; margin-bottom: 8px; font-size: 12px; }
+  .metric-row .k { color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.12em; font-size: 10px; }
+  .metric-row .v { color: var(--text); font-weight: 500; }
+
+  .progress-thin { height: 6px; background: rgba(255,255,255,0.06); border-radius: 1px; overflow: hidden; }
+  .progress-thin > div { height: 100%; background: var(--gold); transition: width 0.6s ease; }
+
+  .badge-pill {
+    display: inline-block; padding: 4px 10px; font-size: 10px;
+    letter-spacing: 0.12em; text-transform: uppercase;
+    border: 1px solid var(--gold-soft); border-radius: 99px; color: var(--gold);
+  }
+  .badge-pill.green { color: var(--green); border-color: rgba(0,196,106,0.4); }
+  .badge-pill.red   { color: var(--red);   border-color: rgba(255,77,77,0.4); }
+  .badge-pill.amber { color: var(--gold);  border-color: var(--gold-soft); }
+
+  .pill-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 18px; }
+  .pill-row .lbl { font-size: 10px; letter-spacing: 0.18em; color: var(--text-muted); text-transform: uppercase; }
+
+  ul.bullets { padding-left: 18px; margin: 8px 0 0; }
+  ul.bullets li { margin-bottom: 6px; font-size: 13px; }
+
+  .red-flags {
+    margin-top: 16px; padding: 12px 14px;
+    border-left: 2px solid var(--red);
+    background: rgba(255,77,77,0.06); font-size: 12px;
+  }
+  .red-flags .title { color: var(--red); text-transform: uppercase; letter-spacing: 0.18em; font-size: 10px; margin-bottom: 6px; }
+
+  .cloud { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: baseline; line-height: 1.3; }
+  .cloud .kw { color: var(--text); cursor: default; }
+  .cloud .kw.pos { color: var(--green); }
+  .cloud .kw.neg { color: var(--red); }
+  .cloud .kw.neu { color: var(--text); }
+
+  .clusters { margin-top: 18px; display: flex; flex-direction: column; gap: 10px; }
+  .cluster-tag { border: 1px solid var(--gold-soft); padding: 8px 12px; border-radius: 2px; font-size: 11px; }
+  .cluster-tag .name { color: var(--gold); font-weight: 500; text-transform: uppercase; letter-spacing: 0.1em; margin-right: 8px; }
+  .cluster-tag .kws { color: var(--text-muted); }
+  .cluster-tag .relev { color: var(--text); display: block; margin-top: 4px; line-height: 1.5; }
+
+  .divergence-pane { margin-top: 16px; padding: 28px 22px; border: 1px dashed var(--gold-soft); border-radius: 2px; text-align: center; }
+  .divergence-score { font-family: var(--display); font-size: 56px; font-weight: 900; color: var(--gold); line-height: 1; }
+  .divergence-label { font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 14px; }
+  .divergence-explain { max-width: 720px; margin: 14px auto 0; font-size: 13px; color: var(--text); line-height: 1.7; }
+
+  .one-liner {
+    font-family: var(--display); font-size: 28px; line-height: 1.35; font-weight: 700;
+    text-align: center; padding: 32px 36px;
+    border: 1px solid var(--gold-soft); border-radius: 2px;
+    background: radial-gradient(ellipse at center, rgba(200,169,110,0.06), transparent 70%);
+    margin-bottom: 28px; font-style: italic;
+  }
+
+  table.diffs { width: 100%; border-collapse: collapse; margin-top: 20px; font-size: 12px; }
+  table.diffs th, table.diffs td {
+    padding: 14px 16px; vertical-align: top;
+    border-bottom: 1px solid var(--gold-soft); text-align: left;
+  }
+  table.diffs th { text-transform: uppercase; letter-spacing: 0.18em; font-size: 10px; color: var(--gold); font-weight: 500; }
+  table.diffs td:first-child { font-weight: 600; color: var(--text); width: 22%; }
+
+  .why-now, .relative-logic {
+    margin-top: 20px; padding: 18px 22px;
+    border-left: 2px solid var(--gold);
+    background: rgba(200,169,110,0.04); font-size: 13px;
+  }
+  .why-now .label, .relative-logic .label {
+    text-transform: uppercase; letter-spacing: 0.22em;
+    font-size: 10px; color: var(--gold); margin-bottom: 8px;
+  }
+
+  details.bear {
+    margin-top: 18px; padding: 14px 18px;
+    border: 1px solid var(--gold-soft); border-radius: 2px;
+  }
+  details.bear summary {
+    font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--gold); list-style: none; cursor: pointer;
+  }
+  details.bear summary::-webkit-details-marker { display: none; }
+  details.bear summary::before { content: '\\25B8 '; margin-right: 6px; transition: transform 0.2s ease; display: inline-block; }
+  details.bear[open] summary::before { content: '\\25BE '; }
+  details.bear .body { margin-top: 10px; font-size: 13px; line-height: 1.7; }
+
+  .limitations {
+    margin-top: 20px; padding: 18px 22px;
+    background: rgba(255,255,255,0.02);
+    border: 1px solid rgba(255,255,255,0.08); border-radius: 2px;
+    color: var(--text-muted); font-size: 12px; line-height: 1.7;
+  }
+  .limitations .label { text-transform: uppercase; letter-spacing: 0.22em; font-size: 10px; color: var(--text-muted); margin-bottom: 8px; }
+
+  details.sources { margin-top: 16px; padding: 18px 22px; border: 1px solid var(--gold-soft); border-radius: 2px; }
+  details.sources summary { font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); list-style: none; cursor: pointer; }
+  details.sources summary::-webkit-details-marker { display: none; }
+  details.sources ul { margin-top: 14px; max-height: 360px; overflow: auto; padding-left: 16px; }
+  details.sources ul li { margin-bottom: 8px; font-size: 12px; }
+  details.sources a { color: var(--blue); text-decoration: none; word-break: break-all; }
+  details.sources a:hover { text-decoration: underline; }
+  details.sources .src-meta { color: var(--text-muted); font-size: 10px; margin-left: 8px; text-transform: uppercase; letter-spacing: 0.1em; }
+
+  .export-bar {
+    position: fixed; bottom: 0; left: 0; right: 0;
+    background: rgba(10,10,15,0.95); backdrop-filter: blur(12px);
+    border-top: 1px solid var(--gold-soft);
+    padding: 14px 32px;
+    display: flex; gap: 16px; justify-content: center; align-items: center; z-index: 50;
+  }
+  .export-btn {
+    background: transparent; color: var(--gold);
+    border: 1px solid var(--gold);
+    padding: 10px 22px; font-family: var(--mono);
+    font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase;
+    cursor: pointer; transition: all 0.18s ease; border-radius: 2px;
+  }
+  .export-btn:hover { background: var(--gold); color: #1a1409; box-shadow: 0 0 16px var(--gold-glow); }
+  .export-btn.copied { background: var(--green); color: #0a1a13; border-color: var(--green); }
+
+  .meta-bar {
+    margin-top: 24px; display: flex; justify-content: space-between;
+    font-size: 11px; color: var(--text-muted); text-transform: uppercase;
+    letter-spacing: 0.15em;
+  }
+
+  .empty {
+    border: 1px dashed var(--gold-soft);
+    padding: 60px 20px; text-align: center;
+    color: var(--text-muted); font-size: 12px;
+    letter-spacing: 0.15em; text-transform: uppercase; border-radius: 2px;
+  }
+
+  @media (max-width: 1000px) {
+    .control-panel { grid-template-columns: 1fr; }
+    .grid-2 { grid-template-columns: 1fr; }
+    header.bar { grid-template-columns: 1fr; gap: 6px; text-align: center; }
+    header .center, header .right { text-align: center; }
+    .stepper { grid-template-columns: 1fr; }
+    .one-liner { font-size: 22px; padding: 22px 20px; }
+  }
+</style>
+</head>
+<body>
+<div class="top-border"></div>
+
+<header class="bar">
+  <div class="left">UBS Finance Challenge 2026</div>
+  <div class="center">AI Research Intelligence Module &middot; v1.0</div>
+  <div class="right" id="ts">&mdash;</div>
+</header>
+
+<main>
+  <section class="control-panel">
+    <div class="badge long">
+      <div class="label">&#9650; Long Position</div>
+      <div class="name">Siemens Energy</div>
+      <div class="ticker">ENR.DE</div>
+      <div class="seg">Segment Focus: Grid Technologies</div>
+    </div>
+    <div class="badge short">
+      <div class="label">&#9660; Short Position</div>
+      <div class="name">Sieyuan Electric</div>
+      <div class="ticker">002028.SZ</div>
+      <div class="seg">Segment Focus: Grid Equipment</div>
+    </div>
+    <div class="run-wrap">
+      <button class="run-btn" id="run-btn" onclick="runPipeline()">Run Analysis</button>
+    </div>
+  </section>
+
+  <div class="stepper" id="stepper">
+    <div class="step" data-step="1"><div class="dot">1</div><div>Research Harvest</div></div>
+    <div class="step" data-step="2"><div class="dot">2</div><div>Sentiment Score</div></div>
+    <div class="step" data-step="3"><div class="dot">3</div><div>Keyword Cluster</div></div>
+    <div class="step" data-step="4"><div class="dot">4</div><div>Thesis Synthesis</div></div>
+    <div class="step" data-step="5"><div class="dot">5</div><div>Report Ready</div></div>
+  </div>
+
+  <div class="progress-bar"><div id="progress-fill"></div></div>
+  <div class="status-line" id="status-line">Idle. Click <span style="color:var(--gold);">Run Analysis</span> to begin.</div>
+
+  <div id="fallback-banner-slot"></div>
+
+  <div class="results show" id="empty-state">
+    <div class="empty">No analysis yet. Click "Run Analysis" to launch the pipeline.</div>
+  </div>
+
+  <div class="results" id="results">
+    <section class="row">
+      <div class="row-title">Sentiment & Fundamentals Comparison</div>
+      <div class="grid-2" id="sentiment-grid"></div>
+    </section>
+
+    <section class="row">
+      <div class="row-title">Keyword Clouds & Topic Clusters</div>
+      <div class="grid-2" id="keyword-grid"></div>
+      <div class="divergence-pane" id="divergence-pane"></div>
+    </section>
+
+    <section class="row">
+      <div class="row-title">Investment Thesis</div>
+      <div id="thesis-block"></div>
+    </section>
+
+    <section class="row">
+      <div class="row-title">Sources</div>
+      <details class="sources" id="sources-block">
+        <summary id="sources-summary">View Citations</summary>
+        <ul id="sources-list"></ul>
+      </details>
+    </section>
+
+    <div class="meta-bar" id="meta-bar"></div>
+  </div>
+</main>
+
+<div class="export-bar" id="export-bar" style="display:none">
+  <button class="export-btn" onclick="downloadMarkdown()">Download Markdown Report</button>
+  <button class="export-btn" onclick="copyJSON(this)">Copy JSON</button>
+  <button class="export-btn" onclick="copySlideNotes(this)">AI Module Slide Notes</button>
+</div>
+
+<script>
+// ----------- live timestamp -----------
+function updateTs() {
+  document.getElementById('ts').textContent =
+    new Date().toISOString().slice(0,19).replace('T',' ') + ' UTC';
+}
+updateTs();
+setInterval(updateTs, 1000);
+
+// ----------- state -----------
+let lastReport = null;
+let stepperTimer = null;
+
+// ----------- helpers -----------
+function escapeHtml(s) {
+  return String(s == null ? '' : s).replace(/[&<>"']/g, m => ({
+    '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
+  }[m]));
+}
+
+function isPlaceholderReport(r) {
+  if (!r) return true;
+  if (r._placeholder) return true;
+  if (!r.thesis_synthesis || !r.thesis_synthesis.one_line_thesis) return true;
+  return false;
+}
+
+function showEmpty(show) {
+  document.getElementById('empty-state').classList.toggle('show', !!show);
+}
+
+function setBanner(message) {
+  const slot = document.getElementById('fallback-banner-slot');
+  slot.innerHTML = message
+    ? `<div class="fallback-banner">${escapeHtml(message)}</div>`
+    : '';
+}
+
+// ----------- stepper animation -----------
+const STEP_TIMING_MS = [0, 12000, 22000, 30000, 42000, 50000];
+function startStepperAnimation() {
+  const stepper = document.getElementById('stepper');
+  Array.from(stepper.querySelectorAll('.step')).forEach(s => s.classList.remove('active','done','error'));
+  document.getElementById('progress-fill').style.width = '4%';
+
+  let current = 1;
+  setStep(current, 'active');
+  setStatus('running', `[${stepLabel(current)}] running...`);
+
+  stepperTimer = setInterval(() => {
+    if (current >= 4) return; // hold at 4 until response
+    current += 1;
+    setStep(current, 'active');
+    setStatus('running', `[${stepLabel(current)}] running...`);
+  }, 9000);
+}
+
+function stopStepperAnimation(finalState) {
+  if (stepperTimer) { clearInterval(stepperTimer); stepperTimer = null; }
+  const stepper = document.getElementById('stepper');
+  if (finalState === 'success') {
+    Array.from(stepper.querySelectorAll('.step')).forEach(s => {
+      s.classList.remove('active', 'error');
+      s.classList.add('done');
+    });
+    document.getElementById('progress-fill').style.width = '100%';
+  } else if (finalState === 'error') {
+    Array.from(stepper.querySelectorAll('.step.active')).forEach(s => {
+      s.classList.remove('active');
+      s.classList.add('error');
+    });
+  }
+}
+
+function setStep(n, state) {
+  const stepper = document.getElementById('stepper');
+  Array.from(stepper.querySelectorAll('.step')).forEach(s => {
+    const idx = +s.dataset.step;
+    if (idx < n) {
+      s.classList.remove('active','error'); s.classList.add('done');
+    } else if (idx === n) {
+      s.classList.remove('done','error'); s.classList.add(state || 'active');
+    }
+  });
+  document.getElementById('progress-fill').style.width = Math.min(100, (n / 5) * 100) + '%';
+}
+
+function stepLabel(n) {
+  return ['', 'Research Harvest', 'Sentiment Score', 'Keyword Cluster', 'Thesis Synthesis', 'Report Ready'][n] || '';
+}
+
+function setStatus(kind, label) {
+  const el = document.getElementById('status-line');
+  if (kind === 'running')      el.innerHTML = `<span class="blink">${escapeHtml(label)}</span>`;
+  else if (kind === 'success') el.innerHTML = `<span style="color:var(--gold);">${escapeHtml(label)}</span>`;
+  else if (kind === 'error')   el.innerHTML = `<span style="color:var(--red);">&#9888; ${escapeHtml(label)}</span>`;
+  else                          el.textContent = label;
+}
+
+// ----------- main pipeline runner -----------
+async function runPipeline() {
+  const btn = document.getElementById('run-btn');
+  btn.disabled = true;
+
+  document.getElementById('results').classList.remove('show');
+  document.getElementById('export-bar').style.display = 'none';
+  showEmpty(true);
+  setBanner('');
+
+  startStepperAnimation();
+
+  try {
+    const r = await fetch('/api/run', { method: 'POST' });
+    if (!r.ok) {
+      const errText = await r.text().catch(() => '');
+      let msg = `HTTP ${r.status}`;
+      try {
+        const errJson = JSON.parse(errText);
+        msg = errJson.message || msg;
+      } catch {}
+      throw new Error(msg);
+    }
+    const report = await r.json();
+    if (isPlaceholderReport(report)) {
+      throw new Error('API returned an empty/placeholder report.');
+    }
+    stopStepperAnimation('success');
+    setStatus('success', `Complete - ${report.pipeline_duration_seconds || 0}s - ${(report.raw_citations || []).length} citations`);
+    lastReport = report;
+    showEmpty(false);
+    renderReport(report);
+    document.getElementById('results').classList.add('show');
+    document.getElementById('export-bar').style.display = 'flex';
+  } catch (e) {
+    console.error(e);
+    stopStepperAnimation('error');
+    setStatus('error', `Live API failed: ${e.message}. Trying cached snapshot...`);
+    await loadSnapshot('Live API unavailable - showing cached snapshot from data/last_snapshot.json');
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+async function loadSnapshot(bannerMsg) {
+  try {
+    const r = await fetch('/data/last_snapshot.json', { cache: 'no-store' });
+    if (!r.ok) throw new Error(`snapshot HTTP ${r.status}`);
+    const report = await r.json();
+    if (isPlaceholderReport(report)) {
+      setStatus('error', 'No live data and no cached snapshot available. Run `python fetch_locally.py` first.');
+      setBanner('No data yet. Run `python fetch_locally.py` locally and commit data/last_snapshot.json.');
+      return;
+    }
+    setBanner(bannerMsg);
+    setStatus('success', `Snapshot loaded - ${report.pipeline_duration_seconds || 0}s baseline - ${(report.raw_citations || []).length} citations`);
+    lastReport = report;
+    showEmpty(false);
+    renderReport(report);
+    document.getElementById('results').classList.add('show');
+    document.getElementById('export-bar').style.display = 'flex';
+    Array.from(document.getElementById('stepper').querySelectorAll('.step')).forEach(s => {
+      s.classList.remove('error', 'active'); s.classList.add('done');
+    });
+    document.getElementById('progress-fill').style.width = '100%';
+  } catch (e) {
+    console.error(e);
+    setStatus('error', `Snapshot load failed: ${e.message}`);
+  }
+}
+
+// ----------- pill helpers -----------
+function sentimentClass(score) {
+  if (score === null || score === undefined || isNaN(score)) return 'neu';
+  if (score > 0.15) return 'pos';
+  if (score < -0.15) return 'neg';
+  return 'neu';
+}
+
+function consensusPill(c) {
+  c = (c || 'unknown').toLowerCase();
+  const txt = c.replace(/_/g, ' ');
+  if (c.includes('buy'))  return `<span class="badge-pill green">${escapeHtml(txt)}</span>`;
+  if (c.includes('sell')) return `<span class="badge-pill red">${escapeHtml(txt)}</span>`;
+  return `<span class="badge-pill amber">${escapeHtml(txt)}</span>`;
+}
+
+function trajectoryPill(t) {
+  t = t || 'unknown';
+  if (t === 'improving' || t === 'accelerating') return `<span class="badge-pill green">${escapeHtml(t)}</span>`;
+  if (t === 'deteriorating' || t === 'decelerating') return `<span class="badge-pill red">${escapeHtml(t)}</span>`;
+  return `<span class="badge-pill amber">${escapeHtml(t)}</span>`;
+}
+
+function valuationPill(v, position) {
+  v = v || 'unknown';
+  // Higher valuation risk is bad for LONG, but a *trigger* for SHORT.
+  if (position === 'short' && (v === 'high' || v === 'very_high')) {
+    return `<span class="badge-pill green">${escapeHtml(v.replace(/_/g, ' '))}</span>`;
+  }
+  if (v === 'high' || v === 'very_high') return `<span class="badge-pill red">${escapeHtml(v.replace(/_/g, ' '))}</span>`;
+  if (v === 'low')  return `<span class="badge-pill green">${escapeHtml(v)}</span>`;
+  return `<span class="badge-pill amber">${escapeHtml(v.replace(/_/g, ' '))}</span>`;
+}
+
+function policyPill(p) {
+  p = p || 'unknown';
+  if (p === 'tailwind') return `<span class="badge-pill green">${escapeHtml(p)}</span>`;
+  if (p === 'headwind') return `<span class="badge-pill red">${escapeHtml(p)}</span>`;
+  return `<span class="badge-pill amber">${escapeHtml(p)}</span>`;
+}
+
+function bullets(arr) {
+  if (!arr || !arr.length) return '<em style="color:var(--text-muted);font-size:12px;">None reported.</em>';
+  return '<ul class="bullets">' + arr.map(s => `<li>${escapeHtml(s)}</li>`).join('') + '</ul>';
+}
+
+// ----------- render -----------
+function renderSentimentCard(label, side, s) {
+  const score = (typeof s.overall_sentiment_score === 'number') ? s.overall_sentiment_score : null;
+  const cls = sentimentClass(score);
+  const scoreStr = (score === null) ? '—' : (score >= 0 ? '+' : '') + score.toFixed(2);
+  const gq = (typeof s.globalization_quality_score === 'number') ? s.globalization_quality_score : 0;
+  const gqPct = Math.max(0, Math.min(100, gq * 100)).toFixed(0);
+  const sideLabel = side === 'long' ? 'LONG' : 'SHORT';
+  const sideColor = side === 'long' ? 'var(--green)' : 'var(--red)';
+  const redFlags = (s.red_flags || []).filter(Boolean);
+
+  return `
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;">
+        <h3>${escapeHtml(label)}</h3>
+        <span style="font-size:10px;letter-spacing:0.22em;color:${sideColor};font-weight:600;">${sideLabel}</span>
+      </div>
+      <div style="font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.18em;margin-bottom:14px;">${escapeHtml(s.segment_focus || '')}</div>
+
+      <div class="sentiment-meta">Overall sentiment</div>
+      <div class="sentiment-score ${cls}">${scoreStr}</div>
+
+      <div class="metric-row"><span class="k">Globalization Quality</span><span class="v">${gqPct}%</span></div>
+      <div class="progress-thin"><div style="width:${gqPct}%"></div></div>
+
+      <div class="pill-row">
+        <span class="lbl">Margins:</span>${trajectoryPill(s.margin_trajectory_signal)}
+        <span class="lbl" style="margin-left:8px;">Orders:</span>${trajectoryPill(s.order_momentum_signal)}
+        <span class="lbl" style="margin-left:8px;">Analysts:</span>${consensusPill(s.analyst_consensus)}
+      </div>
+      <div class="pill-row">
+        <span class="lbl">Valuation Risk:</span>${valuationPill(s.valuation_risk, side)}
+        <span class="lbl" style="margin-left:8px;">Policy:</span>${policyPill(s.policy_exposure)}
+        <span class="lbl" style="margin-left:8px;">Trend:</span>
+        <span class="badge-pill amber">${escapeHtml((s.sentiment_trend || 'unknown').replace(/_/g, ' '))}</span>
+      </div>
+
+      <div style="margin-top:18px;">
+        <div style="font-size:10px;letter-spacing:0.18em;color:var(--green);text-transform:uppercase;margin-bottom:6px;">Positive Signals</div>
+        ${bullets(s.key_positive_signals)}
+      </div>
+      <div style="margin-top:14px;">
+        <div style="font-size:10px;letter-spacing:0.18em;color:var(--red);text-transform:uppercase;margin-bottom:6px;">Negative Signals</div>
+        ${bullets(s.key_negative_signals)}
+      </div>
+      ${redFlags.length ? `
+      <div class="red-flags">
+        <div class="title">&#9888; Red Flags</div>
+        ${bullets(redFlags)}
+      </div>` : ''}
+    </div>
+  `;
+}
+
+function renderKeywordCard(label, c) {
+  const kws = c.top_keywords || [];
+  const maxFreq = kws.reduce((m, k) => Math.max(m, k.frequency_estimate || 1), 1);
+  const cloudHtml = kws.map(k => {
+    const f = k.frequency_estimate || 1;
+    const sz = 12 + (f / maxFreq) * 16;
+    const sentClass = (k.sentiment === 'positive') ? 'pos' : (k.sentiment === 'negative') ? 'neg' : 'neu';
+    const w = 400 + Math.round((f / maxFreq) * 300);
+    return `<span class="kw ${sentClass}" style="font-size:${sz.toFixed(1)}px;font-weight:${w};">${escapeHtml(k.word || '')}</span>`;
+  }).join('');
+
+  const clusters = c.topic_clusters || [];
+  const clHtml = clusters.map(tc => `
+    <div class="cluster-tag">
+      <span class="name">${escapeHtml(tc.cluster_name || '')}</span>
+      <span class="kws">${(tc.keywords || []).map(escapeHtml).join(', ')}</span>
+      ${tc.relevance_to_thesis ? `<span class="relev">${escapeHtml(tc.relevance_to_thesis)}</span>` : ''}
+    </div>
+  `).join('');
+
+  const phrases = (c.differentiating_phrases || [])
+    .map(p => `<em style="color:var(--gold);font-style:italic;">"${escapeHtml(p)}"</em>`)
+    .join(' &middot; ');
+
+  return `
+    <div class="card">
+      <h3>${escapeHtml(label)}</h3>
+      <div class="cloud">${cloudHtml}</div>
+      ${clusters.length ? `<div class="clusters">${clHtml}</div>` : ''}
+      ${phrases ? `<div style="margin-top:18px;font-size:12px;line-height:1.7;">${phrases}</div>` : ''}
+    </div>
+  `;
+}
+
+function renderReport(r) {
+  // Sentiment cards
+  document.getElementById('sentiment-grid').innerHTML =
+    renderSentimentCard('Siemens Energy', 'long', r.siemens_energy_sentiment || {})
+    + renderSentimentCard('Sieyuan Electric', 'short', r.sieyuan_sentiment || {});
+
+  // Keyword cards
+  const ka = r.keyword_analysis || {};
+  document.getElementById('keyword-grid').innerHTML =
+    renderKeywordCard('Siemens Energy', ka.siemens_energy || {})
+    + renderKeywordCard('Sieyuan Electric', ka.sieyuan_electric || {});
+
+  // Divergence
+  const div = (typeof ka.narrative_divergence_score === 'number') ? ka.narrative_divergence_score : 0;
+  document.getElementById('divergence-pane').innerHTML = `
+    <div class="divergence-label">Narrative Divergence Score</div>
+    <div class="divergence-score">${div.toFixed(2)}</div>
+    <div class="divergence-explain">${escapeHtml(ka.narrative_divergence_explanation || '—')}</div>
+  `;
+
+  // Thesis
+  const th = r.thesis_synthesis || {};
+  const diffs = th.key_differentiators || [];
+  const diffsTable = diffs.length ? `
+    <table class="diffs">
+      <thead><tr><th>Factor</th><th>Siemens Energy Advantage (Long)</th><th>Sieyuan Risk / Disadvantage (Short)</th></tr></thead>
+      <tbody>
+      ${diffs.map(d => `<tr>
+        <td>${escapeHtml(d.factor || '')}</td>
+        <td>${escapeHtml(d.siemens_energy_advantage || d.long_advantage || '')}</td>
+        <td>${escapeHtml(d.sieyuan_risk_or_disadvantage || d.short_disadvantage || '')}</td>
+      </tr>`).join('')}
+      </tbody>
+    </table>
+  ` : '';
+
+  document.getElementById('thesis-block').innerHTML = `
+    <div class="one-liner">"${escapeHtml(th.one_line_thesis || '—')}"</div>
+    <div class="grid-2">
+      <div class="card">
+        <div style="font-size:10px;letter-spacing:0.22em;color:var(--green);text-transform:uppercase;margin-bottom:10px;font-weight:600;">&#9650; Long Thesis &middot; Siemens Energy</div>
+        <div style="line-height:1.7;font-size:13px;">${escapeHtml(th.long_thesis_paragraph || '—')}</div>
+      </div>
+      <div class="card">
+        <div style="font-size:10px;letter-spacing:0.22em;color:var(--red);text-transform:uppercase;margin-bottom:10px;font-weight:600;">&#9660; Short Thesis &middot; Sieyuan Electric</div>
+        <div style="line-height:1.7;font-size:13px;">${escapeHtml(th.short_thesis_paragraph || '—')}</div>
+      </div>
+    </div>
+    ${diffsTable}
+    <div class="why-now">
+      <div class="label">Why Now</div>
+      <div>${escapeHtml(th.why_now || '—')}</div>
+    </div>
+    ${th.relative_trade_logic ? `
+    <div class="relative-logic">
+      <div class="label">Relative Trade Logic</div>
+      <div>${escapeHtml(th.relative_trade_logic)}</div>
+    </div>` : ''}
+    <details class="bear">
+      <summary>Bear Case &middot; Long Position (Siemens Energy)</summary>
+      <div class="body">${escapeHtml(th.bear_case_long || '—')}</div>
+    </details>
+    <details class="bear">
+      <summary>Bear Case &middot; Short Position (Sieyuan Electric)</summary>
+      <div class="body">${escapeHtml(th.bear_case_short || '—')}</div>
+    </details>
+    <div class="limitations">
+      <div class="label">AI Module &middot; Methodology & Limitations</div>
+      <div>${escapeHtml(th.ai_module_limitations || '—')}</div>
+      ${th.data_sources_summary ? `<div style="margin-top:10px;">${escapeHtml(th.data_sources_summary)}</div>` : ''}
+    </div>
+  `;
+
+  // Sources
+  const cites = r.raw_citations || [];
+  document.getElementById('sources-summary').textContent = `View Citations (${cites.length})`;
+  document.getElementById('sources-list').innerHTML = cites.length
+    ? cites.map(c => `<li>
+        <a href="${escapeHtml(c.url)}" target="_blank" rel="noopener">${escapeHtml(c.title || c.url)}</a>
+        ${c.publisher ? `<span class="src-meta">${escapeHtml(c.publisher)}</span>` : ''}
+        ${c.source_type ? `<span class="src-meta">[${escapeHtml(c.source_type)}]</span>` : ''}
+      </li>`).join('')
+    : '<li style="color:var(--text-muted);">No citations captured.</li>';
+
+  // Meta bar
+  document.getElementById('meta-bar').innerHTML = `
+    <span>Generated ${escapeHtml(r.generated_at || '—')}</span>
+    <span>Method: ${escapeHtml((r.data_acquisition_method || '').replace(/_/g, ' '))}</span>
+    <span>Pipeline: ${escapeHtml(String(r.pipeline_duration_seconds || 0))}s</span>
+    <span>${cites.length} sources</span>
+  `;
+}
+
+// ----------- exports -----------
+function downloadMarkdown() {
+  if (!lastReport) return;
+  const md = renderMarkdown(lastReport);
+  const blob = new Blob([md], { type: 'text/markdown;charset=utf-8' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'ubs-ai-module-report.md';
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+}
+
+function copyJSON(btn) {
+  if (!lastReport) return;
+  navigator.clipboard.writeText(JSON.stringify(lastReport, null, 2))
+    .then(() => flashCopied(btn, '✓ Copied JSON'));
+}
+
+const SLIDE_NOTES = `AI MODULE - METHODOLOGY & LIMITATIONS
+
+What the AI did:
+1. Harvested public information on Siemens Energy, Siemens Energy Grid Technologies, and Sieyuan Electric across roughly 17 targeted Tavily searches (latest earnings, segment data, geography, AI / data-center demand, competitive position, analyst views, valuation, policy exposure, and a head-to-head comparison).
+2. Performed structured sentiment and fundamentals scoring per company using Google Gemini (overall sentiment, globalization quality, margin trajectory, order momentum, analyst consensus, valuation risk, policy exposure, red flags).
+3. Extracted weighted keyword clouds and topic clusters per company, plus a narrative-divergence score quantifying how differently the two companies are framed in public reporting.
+4. Synthesized a structured pair-trade thesis (long, short, key differentiators, why-now, relative trade logic, bear cases) grounded in the harvested evidence.
+
+What it did NOT do:
+- Did not access Bloomberg, FactSet, or any private sell-side database.
+- Did not access paid terminals or confidential company information.
+- Did not run a DCF, multiples, or any quantitative valuation model.
+- Did not generate a price target or recommended position size.
+- Did not access internal company filings beyond what is summarised in public reporting.
+
+Limitations:
+- Sentiment reflects narrative tone in public sources, not market-implied positioning.
+- Keyword frequencies are model-estimated, not exact corpus counts.
+- Source coverage skews toward English-language reporting; Chinese-language coverage of Sieyuan is partially captured via translated summaries.
+- The AI does not replace the fundamental research, segment modelling, valuation work, and judgement that drive the final pair-trade conviction.
+
+Sources: news, broker research summaries, company IR materials and regulatory disclosures retrieved via Tavily search with URLs and timestamps preserved in the report.`;
+
+function copySlideNotes(btn) {
+  navigator.clipboard.writeText(SLIDE_NOTES).then(() => flashCopied(btn, '✓ Copied Slide Notes'));
+}
+
+function flashCopied(btn, label) {
+  const orig = btn.textContent;
+  btn.classList.add('copied');
+  btn.textContent = label;
+  setTimeout(() => { btn.classList.remove('copied'); btn.textContent = orig; }, 1800);
+}
+
+// ----------- markdown export -----------
+function md_pos(s) { return s ? `${s.overall_sentiment_score}` : '—'; }
+function md_list(arr) { return (arr && arr.length) ? arr.map(x => `- ${x}`).join('\n') : '_None reported._'; }
+
+function renderMarkdown(r) {
+  const sie = r.siemens_energy_sentiment || {};
+  const sye = r.sieyuan_sentiment || {};
+  const ka  = r.keyword_analysis || {};
+  const th  = r.thesis_synthesis || {};
+  const cites = r.raw_citations || [];
+
+  const sentimentBlock = (label, position, s) => `
+### ${label} (${position})
+
+- Sentiment Score: ${s.overall_sentiment_score ?? '—'}
+- Globalization Quality: ${s.globalization_quality_score ?? '—'}
+- Margin Trajectory: ${s.margin_trajectory_signal ?? '—'}
+- Order Momentum: ${s.order_momentum_signal ?? '—'}
+- Analyst Consensus: ${s.analyst_consensus ?? '—'}
+- Valuation Risk: ${s.valuation_risk ?? '—'}
+- Policy Exposure: ${s.policy_exposure ?? '—'}
+- Sentiment Trend: ${s.sentiment_trend ?? '—'}
+
+Key positive signals:
+${md_list(s.key_positive_signals)}
+
+Key negative signals:
+${md_list(s.key_negative_signals)}
+
+Red flags:
+${md_list(s.red_flags)}
+`;
+
+  const keywordBlock = (label, c) => {
+    const kws = (c.top_keywords || []).slice(0, 15).map(k => `${k.word} (${k.frequency_estimate}, ${k.sentiment})`).join(', ');
+    const cl  = (c.topic_clusters || []).map(t => `- **${t.cluster_name}**: ${(t.keywords || []).join(', ')}. _${t.relevance_to_thesis || ''}_`).join('\n');
+    const dp  = (c.differentiating_phrases || []).join('; ');
+    return `
+### ${label}
+
+**Top keywords**: ${kws || '—'}
+
+**Topic clusters**:
+${cl || '_None reported._'}
+
+**Differentiating phrases**: ${dp || '—'}
+`;
+  };
+
+  const diffsTable = (() => {
+    const diffs = th.key_differentiators || [];
+    if (!diffs.length) return '_No differentiators reported._';
+    const rows = diffs.map(d => {
+      const factor = (d.factor || '').replace(/\|/g, '\\|');
+      const adv = (d.siemens_energy_advantage || d.long_advantage || '').replace(/\|/g, '\\|');
+      const dis = (d.sieyuan_risk_or_disadvantage || d.short_disadvantage || '').replace(/\|/g, '\\|');
+      return `| ${factor} | ${adv} | ${dis} |`;
+    }).join('\n');
+    return '| Factor | Siemens Energy Advantage | Sieyuan Risk or Disadvantage |\n|---|---|---|\n' + rows;
+  })();
+
+  const sources = cites.length
+    ? cites.map(c => `- [${c.title || c.url}](${c.url})${c.publisher ? ' — ' + c.publisher : ''}${c.source_type ? ' [' + c.source_type + ']' : ''}`).join('\n')
+    : '_No sources captured._';
+
+  return `# UBS Finance Challenge 2026 — AI Module Research Report
+
+**Generated**: ${r.generated_at || '—'}
+**Pair Trade**: Long Siemens Energy (ENR.DE) / Short Sieyuan Electric (002028.SZ)
+**Segment Focus**: Siemens Energy Grid Technologies vs. Sieyuan Electric grid equipment business
+**Data Acquisition Method**: ${r.data_acquisition_method || '—'}
+**Pipeline Duration**: ${r.pipeline_duration_seconds || 0} seconds
+
+---
+
+## 1. One-Line Thesis
+
+> ${th.one_line_thesis || '—'}
+
+---
+
+## 2. Sentiment & Fundamentals Analysis
+${sentimentBlock('Siemens Energy / Grid Technologies', 'Long', sie)}
+
+${sentimentBlock('Sieyuan Electric', 'Short', sye)}
+
+---
+
+## 3. Keyword & Topic Analysis
+${keywordBlock('Siemens Energy', ka.siemens_energy || {})}
+
+${keywordBlock('Sieyuan Electric', ka.sieyuan_electric || {})}
+
+### Narrative Divergence
+
+**Score**: ${ka.narrative_divergence_score ?? '—'}
+
+${ka.narrative_divergence_explanation || '—'}
+
+---
+
+## 4. Investment Thesis
+
+### Long Thesis: Siemens Energy
+
+${th.long_thesis_paragraph || '—'}
+
+### Short Thesis: Sieyuan Electric
+
+${th.short_thesis_paragraph || '—'}
+
+---
+
+## 5. Key Differentiators
+
+${diffsTable}
+
+---
+
+## 6. Why Now
+
+${th.why_now || '—'}
+
+---
+
+## 7. Relative Trade Logic
+
+${th.relative_trade_logic || '—'}
+
+---
+
+## 8. Risk Assessment
+
+### Bear Case — Long Siemens Energy
+
+${th.bear_case_long || '—'}
+
+### Bear Case — Short Sieyuan Electric
+
+${th.bear_case_short || '—'}
+
+---
+
+## 9. AI Module Methodology & Limitations
+
+**What the AI did:** harvested public information via Tavily search and structured it into sentiment scores, keyword clusters, topic clusters, differentiators, and a pair-trade thesis using Google Gemini.
+
+**What it did not do:** did not access private sell-side databases, paid terminals, confidential company information, or non-public investor materials.
+
+**Limitations:** ${th.ai_module_limitations || '—'}
+
+**Sources**: ${cites.length} citations.
+
+${sources}
+`;
+}
+
+// ----------- on load -----------
+(async function init() {
+  // Try snapshot for instant load (so page isn't empty before user clicks Run).
+  try {
+    const r = await fetch('/data/last_snapshot.json', { cache: 'no-store' });
+    if (r.ok) {
+      const report = await r.json();
+      if (!isPlaceholderReport(report)) {
+        lastReport = report;
+        showEmpty(false);
+        renderReport(report);
+        document.getElementById('results').classList.add('show');
+        document.getElementById('export-bar').style.display = 'flex';
+        Array.from(document.getElementById('stepper').querySelectorAll('.step')).forEach(s => s.classList.add('done'));
+        document.getElementById('progress-fill').style.width = '100%';
+        setStatus('success', `Loaded cached snapshot - ${(report.raw_citations || []).length} citations - click Run Analysis for fresh data.`);
+      }
+    }
+  } catch {}
+})();
+</script>
+</body>
+</html>

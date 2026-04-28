@@ -1,0 +1,12 @@
+{
+  "generated_at": null,
+  "siemens_energy_sentiment": null,
+  "sieyuan_sentiment": null,
+  "keyword_analysis": null,
+  "thesis_synthesis": null,
+  "raw_research": [],
+  "raw_citations": [],
+  "data_acquisition_method": "tavily_search_api",
+  "pipeline_duration_seconds": 0,
+  "_placeholder": "Run `python fetch_locally.py` to populate this snapshot before the live demo."
+}
