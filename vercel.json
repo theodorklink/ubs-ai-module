@@ -1,7 +1,6 @@
 {
-  "version": 2,
   "functions": {
-    "api/run.py": {
+    "api/*.py": {
       "maxDuration": 60
     }
   }
