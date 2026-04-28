@@ -25,7 +25,8 @@ sys.path.insert(0, str(ROOT / "api"))
 
 try:
     from dotenv import load_dotenv  # type: ignore
-    load_dotenv(ROOT / ".env")
+    # override=True: replace any pre-existing (empty) shell vars with .env values
+    load_dotenv(ROOT / ".env", override=True)
 except Exception:
     pass
 

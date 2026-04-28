@@ -1,12 +1,2116 @@
 {
-  "generated_at": null,
-  "siemens_energy_sentiment": null,
-  "sieyuan_sentiment": null,
-  "keyword_analysis": null,
-  "thesis_synthesis": null,
-  "raw_research": [],
-  "raw_citations": [],
+  "generated_at": "2026-04-28T03:19:44.758624+00:00",
+  "siemens_energy_sentiment": {
+    "company": "Siemens Energy AG",
+    "ticker": "ENR.DE",
+    "position": "long",
+    "segment_focus": "Grid Technologies segment",
+    "overall_sentiment_score": 0.78,
+    "globalization_quality_score": 0.85,
+    "margin_trajectory_signal": "improving",
+    "order_momentum_signal": "accelerating",
+    "analyst_consensus": "strong_buy",
+    "valuation_risk": "high",
+    "policy_exposure": "tailwind",
+    "key_positive_signals": [
+      "Grid Technologies order backlog quadrupled since FY21 to €42bn; GT orders exceeded €21bn in FY25 with FY28 target of €18-20bn revenue and high-teens margin, up from 6.3% in FY22",
+      "Group-level book-to-bill hit 1.82 in Q1 FY26 with record order backlog of €146bn; Q1 FY26 profit margin before special items surged to 12.0% from 5.4% YoY, free cash flow nearly doubled to €2.9bn",
+      "AI data-center and electrification boom driving record order intake; WSJ and MSN confirm AI/data-center demand as primary order driver; Siemens Energy is positioned as full-service data-center power partner",
+      "$2.3bn committed capex for transformer and switchgear factory expansion through 2028; $1bn U.S. investment creating 1,500 jobs across NC, AL, NY, TX, FL and new HV switchgear facility in Mississippi — directly aligned with US policy priorities",
+      "25+ major analyst buy ratings reaffirmed in April 2026 (Goldman Sachs, Deutsche Bank, JP Morgan, Berenberg, Bernstein, RBC, Jefferies); GT holds #1 market position in HVDC, Offshore, Grid Stabilization, Substations, Power Transformers and Switchgear"
+    ],
+    "key_negative_signals": [
+      "Trailing P/E of ~87x and forward P/E of ~46x represent a very rich multiple after a multi-year re-rating; stock trading slightly above consensus average target of ~€174 at €182.80",
+      "Large backlog of €146bn creates execution risk; manufacturing capacity constraints in transformers and switchgear could delay revenue recognition and pressure margins on fixed-price contracts",
+      "Residual Siemens Gamesa drag: wind division continues to weigh on group profitability and diverts management attention, though improving",
+      "Tariff and supply-chain pressure: EU CBAM and US Section 232 tariffs on steel and aluminum raise input cost risk for transformer and switchgear manufacturing",
+      "FY guidance for profit margin before special items of 10-12% (group) implies near-term margin remains well below GT segment ambitions; sector multiple compression risk if macro deteriorates or demand inflects"
+    ],
+    "red_flags": [],
+    "sentiment_trend": "accelerating_positive"
+  },
+  "sieyuan_sentiment": {
+    "company": "Sieyuan Electric Co., Ltd.",
+    "ticker": "002028.SZ",
+    "position": "short",
+    "segment_focus": "Chinese private-sector grid equipment manufacturer (switchgear, transformers, HVDC, energy storage)",
+    "overall_sentiment_score": 0.25,
+    "globalization_quality_score": 0.55,
+    "margin_trajectory_signal": "stable",
+    "order_momentum_signal": "accelerating",
+    "analyst_consensus": "unknown",
+    "valuation_risk": "very_high",
+    "policy_exposure": "headwind",
+    "key_positive_signals": [
+      "Exceptional recent growth: FY2025 revenue +39.34% YoY, net profit +53.74% YoY to ~RMB 3.15bn; Q-o-Q quarterly revenue grew from RMB 5.33bn to RMB 7.38bn; operating margin ~13.91% and net margin ~14.22%",
+      "AI data-center exposure is real and documented: AIDC/IDC data-center sales reached RMB 974mn in Jan-Sep 2025 YoY; identified as a top pick for HVDC systems serving AI data-center 'time-to-power' bottleneck",
+      "Management raised 2026 order growth target to 30%, signalling strong pipeline confidence; stock up ~665% over five years reflecting sustained fundamental outperformance",
+      "International reach spans 100+ countries; BloombergNEF Tier 1 energy storage designation in Q4 2025; Saudi Aramco 132kV mobile substation and Morocco project demonstrate credible overseas project execution",
+      "Strong balance sheet: net cash position of RMB 7.27bn, Debt/Equity of 0.03, current ratio of 1.75; private-sector capital discipline with share option incentive plan aligned with management"
+    ],
+    "key_negative_signals": [
+      "Valuation is stretched with limited margin of safety: trailing P/E ~55-59x, forward P/E ~37-48x, P/S ~8.1x, P/B ~11.2x — priced for continued perfection after a 665% five-year rally",
+      "Gross margin slightly declined in FY2025 despite volume surge, suggesting early signs of pricing pressure or mix shift as the company scales internationally and competes for large projects",
+      "EIB (European Investment Bank) issued a 12-month exclusion of Sieyuan Electric from EIB-financed projects due to historical misconduct — a material red flag for European market access and Western institutional procurement",
+      "Rising Western regulatory friction: EU CBAM and US Section 232 tariffs on steel and aluminum-intensive products create direct cost headwinds for a Chinese exporter of heavy electrical equipment; FSR scrutiny of Chinese state-adjacent firms adds procurement risk",
+      "Execution risk rising as the company pursues 30% order growth while simultaneously expanding into overseas markets, energy storage, and automotive electronics — diversification breadth may strain management bandwidth and margin quality"
+    ],
+    "red_flags": [
+      "European Investment Bank (EIB) issued a 12-month exclusion of Sieyuan Electric Co., Ltd. from EIB-financed projects due to historical misconduct — explicitly documented in source text; this constitutes a debarment event with direct implications for European public-sector project eligibility"
+    ],
+    "sentiment_trend": "stable_positive"
+  },
+  "keyword_analysis": {
+    "siemens_energy": {
+      "top_keywords": [
+        {
+          "word": "order backlog",
+          "frequency_estimate": 18,
+          "sentiment": "positive"
+        },
+        {
+          "word": "Grid Technologies",
+          "frequency_estimate": 16,
+          "sentiment": "positive"
+        },
+        {
+          "word": "profit margin",
+          "frequency_estimate": 15,
+          "sentiment": "positive"
+        },
+        {
+          "word": "HVDC",
+          "frequency_estimate": 10,
+          "sentiment": "positive"
+        },
+        {
+          "word": "revenue growth",
+          "frequency_estimate": 12,
+          "sentiment": "positive"
+        },
+        {
+          "word": "AI data centers",
+          "frequency_estimate": 9,
+          "sentiment": "positive"
+        },
+        {
+          "word": "transformer",
+          "frequency_estimate": 9,
+          "sentiment": "neutral"
+        },
+        {
+          "word": "switchgear",
+          "frequency_estimate": 8,
+          "sentiment": "neutral"
+        },
+        {
+          "word": "book-to-bill",
+          "frequency_estimate": 7,
+          "sentiment": "positive"
+        },
+        {
+          "word": "capital expenditure",
+          "frequency_estimate": 6,
+          "sentiment": "neutral"
+        },
+        {
+          "word": "energy transition",
+          "frequency_estimate": 6,
+          "sentiment": "positive"
+        },
+        {
+          "word": "analyst buy rating",
+          "frequency_estimate": 10,
+          "sentiment": "positive"
+        },
+        {
+          "word": "free cash flow",
+          "frequency_estimate": 6,
+          "sentiment": "positive"
+        },
+        {
+          "word": "U.S. expansion",
+          "frequency_estimate": 7,
+          "sentiment": "positive"
+        },
+        {
+          "word": "forward P/E",
+          "frequency_estimate": 5,
+          "sentiment": "neutral"
+        }
+      ],
+      "topic_clusters": [
+        {
+          "cluster_name": "Record Backlog and Orders",
+          "keywords": [
+            "order backlog",
+            "book-to-bill",
+            "orders",
+            "record €146bn",
+            "quadrupled since FY21"
+          ],
+          "relevance_to_thesis": "Confirms multi-year revenue visibility and structural demand, core to the LONG thesis on Siemens Energy's pricing power and pipeline security"
+        },
+        {
+          "cluster_name": "Margin Expansion",
+          "keywords": [
+            "profit margin",
+            "margin before special items",
+            "free cash flow",
+            "operating profit",
+            "revenue growth"
+          ],
+          "relevance_to_thesis": "Improving margin trajectory from ~5% to 12%+ supports re-rating thesis and differentiates from peers with flat or declining margins"
+        },
+        {
+          "cluster_name": "Grid Infrastructure Leadership",
+          "keywords": [
+            "Grid Technologies",
+            "HVDC",
+            "transformer",
+            "switchgear",
+            "substations",
+            "power transmission",
+            "#1 market position"
+          ],
+          "relevance_to_thesis": "Siemens Energy's dominant Western market position in high-voltage grid products underpins pricing power and barriers to entry against Chinese challengers"
+        },
+        {
+          "cluster_name": "AI and Data Center Demand Tailwind",
+          "keywords": [
+            "AI data centers",
+            "electricity demand",
+            "grid infrastructure boom",
+            "data center boom",
+            "electrification"
+          ],
+          "relevance_to_thesis": "Structural demand driver from hyperscaler buildout and AI workloads is accelerating orders and extends backlog runway well beyond current guidance"
+        },
+        {
+          "cluster_name": "Global Expansion and Policy Tailwinds",
+          "keywords": [
+            "U.S. expansion",
+            "$2.3 billion investment",
+            "factory capacity",
+            "EU grid upgrade",
+            "energy transition policy",
+            "IRA",
+            "CBAM"
+          ],
+          "relevance_to_thesis": "Western policy support and domestic manufacturing investment reinforce trusted-vendor status and insulate from geopolitical supply-chain risk"
+        }
+      ],
+      "differentiating_phrases": [
+        "order backlog quadrupled since FY21 to €42bn in Grid Technologies alone",
+        "book-to-bill ratio of 1.82 signaling demand far outpacing supply",
+        "profit margin before special items expanded from 5.4% to 12.0% in one year",
+        "$2.3 billion committed to transformer and switchgear factory expansion by 2028",
+        "25 analyst Buy ratings with average price target of ~€174",
+        "#1 market position in HVDC, offshore grid, power transformers and switchgear",
+        "present in more than 90 countries with ~1/6 of global electricity generation based on its technology",
+        "AI data center and electrification boom driving record €146bn total group backlog"
+      ]
+    },
+    "sieyuan_electric": {
+      "top_keywords": [
+        {
+          "word": "revenue growth",
+          "frequency_estimate": 12,
+          "sentiment": "positive"
+        },
+        {
+          "word": "net profit",
+          "frequency_estimate": 10,
+          "sentiment": "positive"
+        },
+        {
+          "word": "switchgear",
+          "frequency_estimate": 9,
+          "sentiment": "neutral"
+        },
+        {
+          "word": "transformer",
+          "frequency_estimate": 8,
+          "sentiment": "neutral"
+        },
+        {
+          "word": "overseas expansion",
+          "frequency_estimate": 8,
+          "sentiment": "positive"
+        },
+        {
+          "word": "valuation premium",
+          "frequency_estimate": 7,
+          "sentiment": "negative"
+        },
+        {
+          "word": "P/E ratio",
+          "frequency_estimate": 7,
+          "sentiment": "negative"
+        },
+        {
+          "word": "AIDC power supply",
+          "frequency_estimate": 6,
+          "sentiment": "positive"
+        },
+        {
+          "word": "China grid market",
+          "frequency_estimate": 6,
+          "sentiment": "neutral"
+        },
+        {
+          "word": "Hong Kong listing",
+          "frequency_estimate": 5,
+          "sentiment": "neutral"
+        },
+        {
+          "word": "EIB exclusion",
+          "frequency_estimate": 4,
+          "sentiment": "negative"
+        },
+        {
+          "word": "energy storage",
+          "frequency_estimate": 5,
+          "sentiment": "positive"
+        },
+        {
+          "word": "gross margin decline",
+          "frequency_estimate": 4,
+          "sentiment": "negative"
+        },
+        {
+          "word": "order growth target",
+          "frequency_estimate": 5,
+          "sentiment": "positive"
+        },
+        {
+          "word": "policy risk",
+          "frequency_estimate": 5,
+          "sentiment": "negative"
+        }
+      ],
+      "topic_clusters": [
+        {
+          "cluster_name": "Rapid Revenue and Profit Growth",
+          "keywords": [
+            "revenue growth 39%",
+            "net profit surged 53.74%",
+            "quarterly revenue growth 41.6%",
+            "order growth target 30%",
+            "EPS growth"
+          ],
+          "relevance_to_thesis": "While growth metrics are impressive, the pace is largely driven by domestic Chinese grid spend and overseas opportunism, raising sustainability questions central to the SHORT thesis"
+        },
+        {
+          "cluster_name": "Elevated Valuation Risk",
+          "keywords": [
+            "P/E ratio 144",
+            "forward P/E 47.75",
+            "Price/Sales 8.10",
+            "Price/Book 11.22",
+            "Shiller PE 146",
+            "valuation premium"
+          ],
+          "relevance_to_thesis": "Extreme valuation multiples relative to growth visibility create significant downside risk if growth disappoints, a central pillar of the SHORT thesis"
+        },
+        {
+          "cluster_name": "Overseas Expansion Ambitions",
+          "keywords": [
+            "100 countries",
+            "Hong Kong listing",
+            "overseas market",
+            "Saudi Arabia substation",
+            "Morocco project",
+            "CATL partnership",
+            "BloombergNEF Tier 1"
+          ],
+          "relevance_to_thesis": "International push is nascent and unproven at scale; reliance on emerging market and Belt-and-Road adjacent contracts introduces execution and geopolitical risk"
+        },
+        {
+          "cluster_name": "Governance and Regulatory Risk",
+          "keywords": [
+            "EIB 12-month exclusion",
+            "historical misconduct",
+            "Section 232 tariffs",
+            "CBAM exposure",
+            "China regulatory environment"
+          ],
+          "relevance_to_thesis": "EIB exclusion for misconduct and exposure to Western trade barriers and Chinese policy shifts represent material downside risks not priced into current valuation"
+        },
+        {
+          "cluster_name": "AI Data Center Positioning",
+          "keywords": [
+            "AIDC power supply",
+            "HVDC systems",
+            "data center demand",
+            "grid power solutions",
+            "time-to-power bottleneck"
+          ],
+          "relevance_to_thesis": "AI tailwind is real but Sieyuan's AIDC revenue is modest (~RMB974m in 9 months) and primarily domestic; overstated as a valuation driver versus established Western peers"
+        }
+      ],
+      "differentiating_phrases": [
+        "net profit surged 53.74% on 39.34% revenue growth but gross margin slightly declined",
+        "trailing P/E ratio ranging from 55 to 144 depending on measurement period — extreme premium valuation",
+        "EIB issued a 12-month exclusion for historical misconduct, limiting European project access",
+        "Hong Kong listing planned as primary avenue to access international capital, signaling capital needs",
+        "overseas expansion covers 100+ countries but revenue remains predominantly domestic China-driven",
+        "order growth target raised to 30% for 2026, raising execution risk at elevated base",
+        "shares surged ~665% over five years, creating significant mean-reversion risk",
+        "AIDC revenue of RMB 974m in first 9 months of 2025 — nascent versus total company scale"
+      ]
+    },
+    "narrative_divergence_score": 0.82,
+    "narrative_divergence_explanation": "The two narratives diverge sharply across nearly every investment dimension. Siemens Energy's narrative centers on a Western trusted-vendor with a record €146bn backlog, a book-to-bill of 1.82, rapid margin expansion from ~5% to 12%+, $2.3bn committed capacity investment, #1 global positions in HVDC and power transformers, unanimous Buy ratings from 25+ analysts, and strong policy tailwinds from U.S. IRA and European grid upgrade programs. Its risks are largely macro (tariffs, CBAM) rather than fundamental. Sieyuan Electric's narrative features spectacular near-term growth (39-54% revenue and profit expansion) but is shadowed by extreme valuation (P/E 55-144x, P/S 8x), a governance red flag (EIB 12-month exclusion for misconduct), nascent and unproven overseas operations, heavy dependence on domestic Chinese grid policy continuity, and material exposure to Western trade barriers including Section 232 and CBAM that could impede international ambitions. The LONG Siemens Energy thesis rests on backlog durability, margin quality improvement, and policy protection, while the SHORT Sieyuan thesis rests on valuation excess, execution risk on overseas growth, governance concerns, and geopolitical headwinds — creating near-polar-opposite risk-return profiles and narrative structures."
+  },
+  "thesis_synthesis": {
+    "one_line_thesis": "Long the Western grid-infrastructure incumbent with a €146bn backlog and accelerating margins; short the Chinese grid-equipment champion priced for perfection at the precise moment execution risk, regulatory friction, and valuation gravity are converging against it.",
+    "long_thesis_paragraph": "Siemens Energy's Grid Technologies segment is the structural beneficiary of the most powerful grid-investment supercycle in a generation: the GT order backlog has quadrupled since FY21 to €42bn, GT orders exceeded €21bn in FY25, and the segment is tracking toward an FY28 revenue target of €18–20bn at high-teens profit margins, up from a mere 6.3% in FY22. At the group level, the Q1 FY26 book-to-bill of 1.82 and record €146bn backlog provide multi-year revenue visibility, while group profit margin before special items surged to 12.0% from 5.4% year-on-year and free cash flow nearly doubled to €2.9bn — evidence that the margin-expansion story is already in execution rather than aspiration. Siemens Energy's $2.3bn committed capacity investment through 2028 — including a new high-voltage switchgear facility in Mississippi and expansions across North Carolina, Alabama, New York, Texas, and Florida — directly embeds the company as a trusted domestic manufacturer under US policy priorities, insulating its order pipeline from geopolitical supply-chain disruption. AI-driven hyperscaler buildout and the EU grid-modernisation mandate are independently reinforcing demand, and 25-plus analyst Buy ratings from Goldman Sachs, Deutsche Bank, JP Morgan, and Bernstein reflect a consensus that the margin re-rating still has runway, with GT's #1 global positions in HVDC, Power Transformers, Switchgear, Substations, and Offshore Grid creating durable pricing power.",
+    "short_thesis_paragraph": "Sieyuan Electric is a genuinely excellent business — a private-sector Chinese grid-equipment champion with FY2025 revenue growth of 39.3%, net profit growth of 53.7%, BloombergNEF Tier 1 energy-storage designation, a net-cash balance sheet, and management that has compounded shareholder value by approximately 665% over five years — but the stock is now priced for continued perfection at a trailing P/E of 55–59x, a forward P/E of 37–48x, P/S of 8.1x, and P/B of 11.2x, multiples that leave essentially no margin of safety against even modest disappointment. The short thesis is not about business quality; it is about the valuation premium colliding with a rising constellation of execution risks: gross margins slightly declined in FY2025 despite record volumes, a 30% order growth target for 2026 must be delivered while simultaneously scaling overseas and diversifying into energy storage and automotive electronics, and the European Investment Bank has issued a twelve-month exclusion of Sieyuan from EIB-financed projects for historical misconduct — a documented debarment that forecloses a meaningful slice of European public-sector procurement at precisely the moment the company is pitching a Hong Kong listing to Western institutional capital. Western regulatory friction is intensifying on multiple fronts: EU CBAM and US Section 232 tariffs on steel- and aluminium-intensive heavy electrical equipment create direct cost headwinds for a Chinese exporter, while the EU Foreign Subsidies Regulation introduces procurement-review risk for state-adjacent Chinese firms bidding on European infrastructure contracts. AIDC/data-centre revenue of RMB 974mn in the first nine months of 2025 — the primary incremental valuation narrative — remains modest relative to total company scale, and Sieyuan's overseas penetration, while spread across 100-plus countries, is concentrated in emerging-market and Belt-and-Road-adjacent contracts rather than the high-margin, high-barrier Western utility markets that command premium multiples.",
+    "key_differentiators": [
+      {
+        "factor": "Ownership Structure and Policy Alignment",
+        "siemens_energy_advantage": "Publicly listed German industrial with deep US manufacturing roots (12,000+ US employees, 8 US factories, $10bn+ transmission equipment installed in the US over a decade); $1bn US capacity expansion aligns squarely with reshoring and energy-security policy priorities, reinforcing trusted-vendor status with US and European utilities and government procurement agencies; no geopolitical procurement risk from Western buyers.",
+        "sieyuan_risk_or_disadvantage": "Private-sector Chinese company with state-adjacent supply chains; perceived proximity to Chinese industrial policy creates procurement friction with Western utilities and governments; EIB debarment for misconduct is a documented exclusion from European public finance; FSR scrutiny of Chinese-linked firms in European infrastructure adds a second layer of regulatory overhang that is not priced into current multiples."
+      },
+      {
+        "factor": "Globalization Quality and Revenue Geography",
+        "siemens_energy_advantage": "Grid Technologies revenue is geographically diversified across the US, Europe, Middle East, and Asia-Pacific with #1 market positions in high-barrier, high-regulation Western markets; present in 90-plus countries with approximately one-sixth of global electricity generation based on Siemens Energy technology; US domestic manufacturing gives direct access to IRA-aligned utility capex without cross-border trade-friction risk.",
+        "sieyuan_risk_or_disadvantage": "Overseas revenues span 100-plus countries but are disproportionately concentrated in emerging-market and Belt-and-Road-adjacent geographies; Western market access is nascent and now structurally impaired in European public procurement (EIB exclusion); the planned Hong Kong listing signals a need for international capital but does not itself resolve market-access barriers; AIDC/data-centre overseas revenue is minimal relative to total revenues."
+      },
+      {
+        "factor": "Margin Trajectory and Quality",
+        "siemens_energy_advantage": "Grid Technologies segment margin has expanded from 6.3% in FY22 to 11.3% in FY25 with FY26 guidance of 19–21% comparable revenue growth and an FY28 target of high-teens profit margin; group-level margin before special items jumped from 5.4% to 12.0% in a single year; $2.3bn capacity investment targets elimination of transformer and switchgear bottlenecks that currently constrain revenue recognition.",
+        "sieyuan_risk_or_disadvantage": "Gross margin slightly declined in FY2025 despite 39% volume growth — an early warning signal of pricing pressure or unfavourable mix shift as international and large-project scale-up dilutes domestic core margins; 30% order growth target for 2026 at a larger base and across broader geographies raises the risk of margin dilution on incremental revenue; no segment-level disclosure analogous to Siemens Energy's GT reporting makes margin quality harder to audit."
+      },
+      {
+        "factor": "End-Market Exposure and AI / Data-Centre Demand Capture",
+        "siemens_energy_advantage": "Siemens Energy is positioned as a full-service data-centre power partner spanning electrical infrastructure, power generation, grid automation, HVDC, construction, software, and commissioning; GT's #1 position in power transformers and switchgear — the most constrained grid components for data-centre interconnection — gives direct pricing leverage; WSJ and MSN confirm AI and data-centre demand as the primary driver of the record €146bn group backlog.",
+        "sieyuan_risk_or_disadvantage": "Sieyuan's AIDC/IDC data-centre revenue of RMB 974mn in January–September 2025 is real but represents a small fraction of total revenues; exposure is predominantly to domestic Chinese hyperscalers, not Western hyperscalers whose capex is expanding fastest; the AI-demand narrative is being used as the primary justification for premium multiples despite the limited disclosed scale of this revenue stream."
+      },
+      {
+        "factor": "Valuation and Risk-Reward Asymmetry",
+        "siemens_energy_advantage": "While Siemens Energy trades at a meaningful premium on trailing earnings (forward P/E ~46x), that premium is anchored by a €42bn Grid Technologies backlog (representing years of locked-in GT revenue), 25-plus analyst Buy ratings, and a clearly articulated FY28 margin expansion roadmap validated at Capital Markets Day; free cash flow doubling to €2.9bn in Q1 FY26 provides an improving FCF yield anchor as earnings normalise.",
+        "sieyuan_risk_or_disadvantage": "Trailing P/E of 55–144x depending on measurement period, forward P/E of 37–48x, P/S of 8.1x, and P/B of 11.2x leave no valuation cushion against earnings misses; a 665% five-year rally embeds extreme optimism; any deceleration in domestic Chinese grid investment, overseas execution shortfall, or further regulatory friction in Western markets could trigger a significant de-rating; the stock's premium valuation is entirely dependent on sustaining or accelerating a growth trajectory that is simultaneously becoming more complex to execute."
+      }
+    ],
+    "why_now": "Three catalysts are converging simultaneously in mid-2026 to widen the gap between these two names. First, AI and data-centre grid-infrastructure spending is accelerating sharply in the US and Europe, directly benefiting Siemens Energy's GT segment — which is already #1 in the most constrained products (power transformers, HVDC, switchgear) — while Sieyuan's AI exposure remains largely domestic and small in scale. Second, Western policy enforcement timelines are tightening: the EU CBAM is entering its definitive phase, US Section 232 tariffs on steel and aluminium are in active enforcement, and the EU Foreign Subsidies Regulation is beginning to generate procurement reviews of Chinese-linked infrastructure suppliers; Sieyuan's EIB debarment is an early, documented manifestation of this trend. Third, post-rally valuation reset risk for Sieyuan is peaking: after a 665% five-year run, the stock is priced for flawless execution of 30% order growth, seamless overseas expansion, Hong Kong listing success, and margin stability — precisely as gross margin is showing early signs of compression and execution complexity is rising. On the long side, Siemens Energy's GT segment has just delivered its strongest margin print and is entering a capex ramp cycle that will convert backlog into revenue and cash flow over FY26–FY28, aligning financial catalyst timing with the entry point.",
+    "bear_case_long": "The most serious risk to the long is valuation: at a group forward P/E of approximately 46x and with the stock trading at or above sell-side consensus price targets, Siemens Energy requires near-perfect execution to justify current levels, and any negative revision to the FY28 margin target or backlog conversion timeline could trigger a sharp de-rating in a high-multiple industrial. The €146bn backlog is a double-edged sword: it provides revenue visibility but also creates execution risk on fixed-price contracts as transformer and switchgear manufacturing capacity remains constrained — cost overruns or delivery delays on large HVDC or substation projects could impair GT segment margins materially. Siemens Gamesa continues to weigh on group-level results and management bandwidth; while improving, the wind division has burned significant capital and credibility, and any recurrence of quality or warranty issues would distract from the GT re-rating story. Finally, EU CBAM and US Section 232 tariffs on steel and aluminium raise input costs for transformer and switchgear manufacturing, which are materials-intensive products; Siemens Energy is not immune to the same tariff environment it benefits from on the competitive access side, and a sustained input-cost squeeze on fixed-price backlog could compress GT margins in the near term.",
+    "bear_case_short": "The principal risk to the short is that Sieyuan's domestic Chinese grid investment cycle remains structurally robust and insulated from Western regulatory friction: the Chinese government's grid-modernisation and power-security mandates could sustain double-digit domestic volume growth for several more years regardless of overseas headwinds, supporting earnings well above current consensus and making the valuation look less extreme on a forward basis. Although Sieyuan is a private-sector company, Chinese grid investment is quasi-policy-directed, providing a form of implicit demand support that is difficult to model and could provide a floor under earnings in downside scenarios. Western regulatory friction may also prove slower to materialise than anticipated: CBAM, Section 232, and FSR are enforcement frameworks with long ramp times, carve-outs, and political variables; if trade tensions ease or specific country exemptions emerge, a key pillar of the short thesis is weakened. Additionally, A-share Chinese equities are subject to retail-driven momentum dynamics that can persist well beyond what fundamentals justify, and a short position carries meaningful risk of short-squeeze or adverse market-sentiment reversal, particularly if Sieyuan's Hong Kong listing is received positively by international investors as a governance re-rating catalyst.",
+    "relative_trade_logic": "This is structured as a pair trade rather than two stand-alone calls for three reasons. First, both companies are exposed to the same macro driver — the global grid-investment supercycle fuelled by AI data-centre demand, electrification, and energy-transition policy — meaning the pair is sector-beta-neutral: if the grid-capex supercycle accelerates, both legs benefit operationally, but Siemens Energy captures more of the financial upside through superior margin and backlog conversion while Sieyuan's stretched valuation is more vulnerable to any macro deceleration. Second, the pair isolates idiosyncratic alpha: the long is a play on Western policy alignment, trusted-vendor status, GT margin expansion, and backlog conversion; the short is a play on post-rally valuation compression, Western regulatory friction, and execution complexity — drivers that are structurally uncorrelated with each other and with the common sector beta. Third, pairing the positions provides a natural currency and geopolitical hedge: Siemens Energy is EUR/USD exposed and European-policy aligned, while Sieyuan is RMB exposed and Chinese-policy dependent; divergence in CNY/EUR or in China-US trade policy creates relative price movement that benefits the pair regardless of absolute market direction. The trade is long globalization quality and policy-aligned margin expansion versus short valuation-premium fragility in a regime of rising Western regulatory enforcement.",
+    "ai_module_limitations": "This analysis was generated using an AI-assisted research process that aggregates publicly available sources including company filings, earnings call transcripts, press releases, sell-side summaries, news articles, and investor presentations. Output quality is directly constrained by source availability and completeness: Siemens Energy Grid Technologies segment data is well-disclosed in official Capital Markets Day materials and quarterly analyst presentations, while Sieyuan Electric's segment-level disclosures are less granular and partially available only in Chinese-language sources, which may introduce translation risk or coverage gaps. Valuation multiples and financial metrics were drawn from third-party financial data aggregators and may reflect different measurement periods or accounting treatments across jurisdictions. AI-generated sentiment scores and narrative divergence assessments are heuristic and should not substitute for independent fundamental analysis, primary source verification, and professional investment judgment. This output is prepared for a student finance competition and does not constitute investment advice.",
+    "data_sources_summary": "Primary sources include official Siemens Energy Capital Markets Day 2025 materials, Q1 FY26 analyst presentation, FY25 Shareholder Letter, and corporate press releases; Sieyuan Electric annual report (April 2026 via TradingView/Quartr summary), HKEX listing prospectus materials, and official company website disclosures. Secondary sources include Yahoo Finance, Investing.com, and MLQ.ai for financial metrics; WSJ, MSN, and SCMP for demand and news context; and third-party research summaries from Futunn, Scribd, and iTiger for analyst commentary on both names."
+  },
+  "raw_research": [
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "earnings_revenue_orders",
+      "query_or_url": "Siemens Energy ENR.DE latest earnings revenue order intake margin guidance",
+      "source_title": "Siemens Energy AG Earnings Call Transcripts — ENR.DE - Roic AI",
+      "source_url": "https://www.roic.ai/quote/ENR.DE/transcripts",
+      "publisher": "roic",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Profit before special items was EUR 515 million with a margin of 16.6% and up from 14.6% last year, again reflecting improved margin quality of the processed",
+      "summary": "Profit before special items was EUR 515 million with a margin of 16.6% and up from 14.6% last year, again reflecting improved margin quality of the processed",
+      "relevance_score": 0.9999889,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "earnings_revenue_orders",
+      "query_or_url": "Siemens Energy ENR.DE latest earnings revenue order intake margin guidance",
+      "source_title": "Siemens Energy AG (ENR.DE) Stock Price, News, Quote & History",
+      "source_url": "https://finance.yahoo.com/quote/ENR.DE/",
+      "publisher": "finance",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Find the latest Siemens Energy AG (ENR.DE) stock quote, history, news and ... Profit Margin. 4.76%. Return on Assets (ttm). 2.30%. Return on Equity (ttm).",
+      "summary": "Find the latest Siemens Energy AG (ENR.DE) stock quote, history, news and ... Profit Margin. 4.76%. Return on Assets (ttm). 2.30%. Return on Equity (ttm).",
+      "relevance_score": 0.9999871,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "earnings_revenue_orders",
+      "query_or_url": "Siemens Energy ENR.DE latest earnings revenue order intake margin guidance",
+      "source_title": "Siemens Energy AG (ENR) Earnings: FY Profit Margin and Sales ...",
+      "source_url": "https://www.smartkarma.com/home/newswire/earnings-alerts/siemens-energy-ag-enr-earnings-fy-profit-margin-and-sales-forecasts-revised-upwards/",
+      "publisher": "smartkarma",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Siemens Energy revises its profit margin forecast before special items to 10% to 12%, up from a previous range of 9% to 11%. The expected",
+      "summary": "Siemens Energy revises its profit margin forecast before special items to 10% to 12%, up from a previous range of 9% to 11%. The expected",
+      "relevance_score": 0.99998033,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "earnings_revenue_orders",
+      "query_or_url": "Siemens Energy ENR.DE latest earnings revenue order intake margin guidance",
+      "source_title": "Siemens Energy AG Profit Margin | ENR.DE - MLQ.ai",
+      "source_url": "https://mlq.ai/stocks/ENR.DE/profit-margin/",
+      "publisher": "mlq",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "According to Siemens Energy AG's latest annual financial reports, the company has an operating profit margin of 5.50%, which indicates the percentage of",
+      "summary": "According to Siemens Energy AG's latest annual financial reports, the company has an operating profit margin of 5.50%, which indicates the percentage of",
+      "relevance_score": 0.9999795,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "earnings_revenue_orders",
+      "query_or_url": "Siemens Energy ENR.DE latest earnings revenue order intake margin guidance",
+      "source_title": "Siemens Energy AG ( ENR.DE) stock earnings and revenue - Digrin",
+      "source_url": "https://www.digrin.com/stocks/detail/ENR.DE/earnings",
+      "publisher": "digrin",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "ENR.DE Quarterly earnings ; 2025Q2, 615.0 million EUR, 9.7 billion EUR ; 2025Q3, 168.0 million EUR, 10.4 billion EUR ; 2025Q4, 677.0 million EUR, 9.7 billion EUR",
+      "summary": "ENR.DE Quarterly earnings ; 2025Q2, 615.0 million EUR, 9.7 billion EUR ; 2025Q3, 168.0 million EUR, 10.4 billion EUR ; 2025Q4, 677.0 million EUR, 9.7 billion EUR",
+      "relevance_score": 0.99997854,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "grid_segment_backlog",
+      "query_or_url": "Siemens Energy grid technologies HVDC transformers switchgear backlog book to bill",
+      "source_title": "[PDF] Siemens Energy Shareholder Letter Q4 FY2025",
+      "source_url": "https://docs.publicnow.com/viewDoc.aspx?filename=182235%5CEXT%5CDBE9E3367CDCCE1F8CFFA73D0387F38FBB9B94D2_6D208CF4C60228DAF3FAD734A07F49B05343DF71.PDF",
+      "publisher": "docs",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "GT's order backlog has quadrupled since FY21 to €42bn, reflecting strong demand for large power transformers, HVDC systems, substations, grid",
+      "summary": "GT's order backlog has quadrupled since FY21 to €42bn, reflecting strong demand for large power transformers, HVDC systems, substations, grid",
+      "relevance_score": 0.7771143,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "grid_segment_backlog",
+      "query_or_url": "Siemens Energy grid technologies HVDC transformers switchgear backlog book to bill",
+      "source_title": "[PDF] Continued market momentum drives strong start into the year",
+      "source_url": "https://assets.siemens-energy.com/dam/d5e24758-5d19-44f7-b57d-b3ee0057e335/2026-02-11_Q1_Analyst_presentation-pdf_Original%20file.pdf",
+      "publisher": "assets",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "February 2026 © Siemens Energy, 2026 | Analyst Call | Q1 FY26 Siemens Energy is a trademark licensed by Siemens AG. Siemens Energy is a trademark licensed by Siemens AG. February 2026 © Siemens Energy, 2026 | Analyst Call | Q1 FY26 10 Strong growth in orders, revenue and significant margin expansion Siemens Energy Group 1 Comparable (excluding currency translation and portfolio effects) | 2 As of December 31, 2025 | 3 Free cash flow pre tax 10 Profit before SI (in €m) Revenue (in €bn) Orders (in €bn) 13.7 17.6 Q1 FY25 Q1 FY26 +34%1 Order backlog2 Q1 FY25: €131bn €146bn Book-to-bill Q1 FY25: 1.53 1.82 5.6 6.4 3.3 3.3 Q1 FY25 Q1 FY26 8.9 9.7 +13%1 481 1,159 Q1 FY25 Q1 FY26 +141% Free cash flow3 Q1 FY25: €1.5bn €2.9bn Profit margin before Special items 5.4% 12.0% Service Siemens Energy is a trademark licensed by Siemens AG.",
+      "summary": "February 2026 © Siemens Energy, 2026 | Analyst Call | Q1 FY26 Siemens Energy is a trademark licensed by Siemens AG. Siemens Energy is a trademark licensed by Siemens AG. February 2026 © Siemens Energy, 2026 | Analyst Call | Q1 FY26 10 Strong growth in orders, revenue and significant margin expansion Siemens Energy Group 1 Comparable (excluding currency translation and portfolio effects) | 2 As of December 31, 2025 | 3 Free cash flow pre tax 10 Profit before SI (in €m) Revenue (in €bn) Orders (in €bn) 13.7 17.6 Q1 FY25 Q1 FY26 +34%1 Order backlog2 Q1 FY25: €131bn €146bn Book-to-bill Q1 FY25: 1.",
+      "relevance_score": 0.7152057,
+      "source_type": "annual_report"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "grid_segment_backlog",
+      "query_or_url": "Siemens Energy grid technologies HVDC transformers switchgear backlog book to bill",
+      "source_title": "SIEMENS ENERGY AG (ENRN.MX) Q1 FY2026 earnings call ...",
+      "source_url": "https://finance.yahoo.com/quote/ENRN.MX/earnings/ENRN.MX-Q1-2026-earnings_call-393660.html/",
+      "publisher": "finance",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Our book-to-bill ratio was 1.82, and as Christian mentioned, order backlog hit a new record of EUR 146 billion. This is up from EUR 138 billion",
+      "summary": "Our book-to-bill ratio was 1.82, and as Christian mentioned, order backlog hit a new record of EUR 146 billion. This is up from EUR 138 billion",
+      "relevance_score": 0.6947383,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "grid_segment_backlog",
+      "query_or_url": "Siemens Energy grid technologies HVDC transformers switchgear backlog book to bill",
+      "source_title": "Strong quarterly results positions Siemens Energy towards the upper end of the full-year guidance range",
+      "source_url": "https://www.siemens-energy.com/global/en/home/press-releases/strong-quarterly-results-positions-siemens-energy-towards-the-up.html",
+      "publisher": "siemens-energy",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "* [Products and Services](https://www.siemens-energy.com/global/en/home/products-services.html). - [Products](https://www.siemens-energy.com/global/en/home/products-services/product-offerings.html). + [Circuit breakers](https://www.siemens-energy.com/global/en/home/products-services/product-offerings/circuit-breakers.html). + [Compressors](https://www.siemens-energy.com/global/en/home/products-services/product-offerings/compression.html). + [Control systems](https://www.siemens-energy.com/global/en/home/products-services/product/omnivise-t3000.html). + [Disconnectors](https://www.siemens-energy.com/global/en/home/products-services/product-offerings/disconnectors-earthing-switches.html). + [Electrolyzer](https://www.siemens-energy.com/global/en/home/products-services/product-offerings/hydrogen-solutions.html). + [Energy storage](https://www.siemens-energy.com/global/en/home/products-services/solutions-usecase/storage-solutions.html). + [Gas turbines](https://www.siemens-energy.com/global/en/home/products-services/product-offerings/gas-turbines.html). + [Generators](https://www.siemens-energy.com/global/en/home/products-services/product-offerings/generators.html). + [Grid automation](https://www.siemens-energy.com/global/en/home/products-services/product-offerings/grid-automation.html). + [HVDC](https://www.siemens-energy.com/global/en/home/products-services/product-offerings/high-voltage-direct-current-transmission-solutions.html). + [HV substations](https://www.siemens-energy",
+      "summary": "* [Products and Services](https://www.siemens-energy.com/global/en/home/products-services.html). - [Products](https://www.siemens-energy.com/global/en/home/products-services/product-offerings.html). + [Circuit breakers](https://www.siemens-energy.com/global/en/home/products-services/product-offerings/circuit-breakers.html). + [Compressors](https://www.siemens-energy.com/global/en/home/products-services/product-offerings/compression.html). + [Control systems](https://www.siemens-energy.com/global/en/home/products-services/product/omnivise-t3000.html). + [Disconnectors](https://www.siemens-energ",
+      "relevance_score": 0.666736,
+      "source_type": "press_release"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "grid_segment_backlog",
+      "query_or_url": "Siemens Energy grid technologies HVDC transformers switchgear backlog book to bill",
+      "source_title": "[PDF] Capital Market Day 2025 - Siemens Energy",
+      "source_url": "https://assets.siemens-energy.com/dam/d8d5d849-a7a9-4b19-a969-b39b004f6c26/251120_CMD-2025_Grid_Technologies_FINAL-pdf_Original%20file.pdf",
+      "publisher": "assets",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "12 November 2025 FY25 Orders and revenue (in € bn) Profit margin before SI (in %) Order backlog Revenue3 FY22 FY23 FY24 FY25 FY26 Guidance FY28 Target 3.6 7.6 10.5 15.8 16 – 18 18 – 20 10.4 15.8 20.9 21.4 38% 5% 57% FY22 FY23 FY24 FY25 FY26 Guidance FY28 Target 6.3 7.2 9.3 11.3 19 – 21%1 High-teens2 #1 in Solutions4 #1 in Products5 Market Position Solutions Products Digital & Service ~45% ~5% ~50% 1 Comparable revenue growth (excluding currency translation and portfolio effects) | 2 Compound annual revenue growth on a comparable basis (FY25-based) | 3 Figures refer to 3rd party revenues | 4 Market position as of FY24 for HVDC, Offshore, Grid Stabilization & Substations | 5 Market position as of FY24 for Power Transformers & Switchgears Grid Technologies in a nutshell © Siemens Energy, 2025 | Tim Holt | Grid Technologies Siemens Energy is a trademark licensed by Siemens AG.",
+      "summary": "12 November 2025 FY25 Orders and revenue (in € bn) Profit margin before SI (in %) Order backlog Revenue3 FY22 FY23 FY24 FY25 FY26 Guidance FY28 Target 3.6 7.6 10.5 15.8 16 – 18 18 – 20 10.4 15.8 20.9 21.4 38% 5% 57% FY22 FY23 FY24 FY25 FY26 Guidance FY28 Target 6.3 7.2 9.3 11.3 19 – 21%1 High-teens2 #1 in Solutions4 #1 in Products5 Market Position Solutions Products Digital & Service ~45% ~5% ~50% 1 Comparable revenue growth (excluding currency translation and portfolio effects) | 2 Compound annual revenue growth on a comparable basis (FY25-based) | 3 Figures refer to 3rd party revenues | 4 Ma",
+      "relevance_score": 0.6326168,
+      "source_type": "annual_report"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "international_expansion",
+      "query_or_url": "Siemens Energy international expansion overseas exports geographic mix 2024 2025",
+      "source_title": "[PDF] Company Presentation - Siemens Energy",
+      "source_url": "https://assets.siemens-energy.com/dam/292f4f99-1c6d-4799-aa7b-b12400fc58c9/Siemens-Energy_Company-Presentation-pdf_Original%20file.pdf",
+      "publisher": "assets",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "February 2026 © Siemens Energy, 2026 | Company Presentation 4 Global electricity demand Forecast electricity demand in 1,000 TWh 31.2 2024 45.0 2035 Source: Siemens Energy internal market assessment, IEA “Building the Future Transmission Grid” February 2025, IEA World Energy Outlook 2025, DNV Energy Transition Outlook 2025 We operate in a growing market ~ 2x global electricity demand grew twice as fast as total energy demand in 2025 ~ €1.3 tn world investment in power generation and grids in 2025 ~ 45% increase in global electricity demand by 2035 In this market environment, Siemens Energy is a global leader in energy technology >90 We are present in more than 90 countries ~1/6 of global electricity generation is based on our technology 103,000 employees work as a team to energize society1 €39.1 bn in revenue2 February 2026 © Siemens Energy, 2026 | Company Presentation 5 1 Number of employees as of September 30, 2025 2 Revenue FY 2025 February 2026 © Siemens Energy, 2026 | Company Presentation 6 We energize society Our purpose and starting point for all our activities is: February 2026 © Siemens Energy, 2026 | Company Presentation 7 Our strategy has been clear from the start: We have positioned the company along the entire energy value chain Transport and storage of energy Low- or zero-emission power generation Reducing emissions and energy consumption in industrial processes February 2026 © Siemens Energy, 2026 | Company Presentation 8 Executive Board Reporting Segments Chri",
+      "summary": "February 2026 © Siemens Energy, 2026 | Company Presentation 4 Global electricity demand Forecast electricity demand in 1,000 TWh 31.2 2024 45.0 2035 Source: Siemens Energy internal market assessment, IEA “Building the Future Transmission Grid” February 2025, IEA World Energy Outlook 2025, DNV Energy Transition Outlook 2025 We operate in a growing market ~ 2x global electricity demand grew twice as fast as total energy demand in 2025 ~ €1.3 tn world investment in power generation and grids in 2025 ~ 45% increase in global electricity demand by 2035 In this market environment, Siemens Energy is ",
+      "relevance_score": 0.9980122,
+      "source_type": "annual_report"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "international_expansion",
+      "query_or_url": "Siemens Energy international expansion overseas exports geographic mix 2024 2025",
+      "source_title": "[PDF] Company Presentation - Siemens Energy USA",
+      "source_url": "https://assets.siemens-energy.com/dam/9b59d376-0ccc-489b-87da-b3d800b9946e/Siemens-Energy_USA-Company-Presentation-December-2025-Final-pdf_Original%20file.pdf",
+      "publisher": "assets",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "© Siemens Energy, 2025 Siemens Energy USA – Company Presentation December 2025 2 50% of America’s nuclear fleet is supported by Siemens Energy equipment Siemens Energy has 20 facilities and 14 service centers throughout the United States Siemens Energy employs 12,000+ people in the U.S. with plans to hire 1,500 new employees over the next 3 years 25% of total U.S. generation capacity is powered by Siemens Energy technologies Siemens Energy has been in the U.S. for more than 100 years 25 m+ U.S. homes powered by Siemens Gamesa renewables $10 bn+ in transmission equipment installed in the U.S. over the last 10 years 46,000 units of Siemens Energy equipment are deployed across the U.S. U.S. Presence – A Fully Integrated, Full-Service Partner and Driver of the Energy Expansion Organizational Structure Restricted © Siemens Energy, 2025 | Company Presentation 3 Matt Neal President, North America Scott Luzzi Vice President, Finance CEO Functions Legal & Compliance HR IT Communications Government Affairs Transformation of Industry Sustainable Energy Systems Compression Electrification, Automation and Digitalization Steam Turbines and Generators Gas Services Large and industrial gas turbines Large steam turbines Large generators Heat pumps Modernization and upgrades Grid Technologies Decarbonized Digitalized Resilient Siemens Gamesa Renewable Energy Onshore Wind Turbines Offshore Wind Turbines Service Wind Customer Competition Geopolitics Supply chain Financial market The world around",
+      "summary": "© Siemens Energy, 2025 Siemens Energy USA – Company Presentation December 2025 2 50% of America’s nuclear fleet is supported by Siemens Energy equipment Siemens Energy has 20 facilities and 14 service centers throughout the United States Siemens Energy employs 12,000+ people in the U.S. with plans to hire 1,500 new employees over the next 3 years 25% of total U.S. generation capacity is powered by Siemens Energy technologies Siemens Energy has been in the U.S. for more than 100 years 25 m+ U.S. homes powered by Siemens Gamesa renewables $10 bn+ in transmission equipment installed in the U.S. o",
+      "relevance_score": 0.99448806,
+      "source_type": "annual_report"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "international_expansion",
+      "query_or_url": "Siemens Energy international expansion overseas exports geographic mix 2024 2025",
+      "source_title": "Siemens Energy Commits $2.3 Billion to Global Grid Expansion - theesgleaders.com",
+      "source_url": "https://theesgleaders.com/siemens-energy-commits-2-3-billion-to-global-grid-expansion/",
+      "publisher": "theesgleaders",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "# Siemens Energy Commits $2.3 Billion to Global Grid Expansion. **Siemens Energy** plans to broaden the scope of its manufacturing by way of a **$2.3 billion grid expansion** in **transformer and switchgear factories** by 2028. **Siemens Energy**‘s Grid Technologies segment was full of life due to strong demand, especially in the U.S., and its orders went beyond €21 billion. For the 2026 fiscal year, **Siemens Energy** expects similar **revenue growth** of 11–13% and a profit margin before special items of 9–11%. The **$2.3 billion grid expansion** of its **transformer factories** and **switchgear factories** is at the heart of the move, allowing **Siemens Energy** to eliminate bottlenecks in **power systems**, attend to the **electrification** of the economy and, at the same time, make the transition possible to **clean energy transition** worldwide. In addition, **Siemens Energy investment in transformer and switchgear factories** pledges to dividend payments and share buybacks amounting to maximum €10 billion over 2026–2028, thus creating a mixture of **capital expenditure** and **operational efficiency**.",
+      "summary": "# Siemens Energy Commits $2.3 Billion to Global Grid Expansion. **Siemens Energy** plans to broaden the scope of its manufacturing by way of a **$2.3 billion grid expansion** in **transformer and switchgear factories** by 2028. **Siemens Energy**‘s Grid Technologies segment was full of life due to strong demand, especially in the U.S., and its orders went beyond €21 billion. For the 2026 fiscal year, **Siemens Energy** expects similar **revenue growth** of 11–13% and a profit margin before special items of 9–11%. The **$2.3 billion grid expansion** of its **transformer factories** and **switch",
+      "relevance_score": 0.993255,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "international_expansion",
+      "query_or_url": "Siemens Energy international expansion overseas exports geographic mix 2024 2025",
+      "source_title": "[PDF] annual report 2025 - Siemens Energy",
+      "source_url": "https://assets.siemens-energy.com/dam/acfc5ce2-7aa4-45b6-90b4-b417010de89c/FY25-Annual-Report-Siemens-Energy-AS-pdf_Original%20file.pdf",
+      "publisher": "assets",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Note 2025 2024 (Amounts in 1 000 NOK) Sales revenue 2 5 415 863 4 764 554 Other operating income 3 102 318 99 891 Total operating income 5 518 181 4 864 445 Cost of sales 4 2 144 790 2 044 735 Payroll expenses 5 1 653 869 1 505 513 Depreciation, amortisation and impairment 6, 7, 8 75 971 68 013 Bad debt 10 -808 4 490 Other expenses 5, 11 866 033 713 178 Total expenses 4 739 855 4 335 929 Operating profit 778 326 528 516 Net interest income and other financial income 12 -8 013 -4 975 Profit before tax 770 313 523 541 Income tax expense on profit 13 -184 605 -116 690 Net profit for the year 14 585 708 406 851 Items that cannot be reclassified through the Income statement in subsequent periods Remeasurement of defined benefit plan 19 -3 747 0 Tax related to items that will not be reclassified 825 0 Items that may be reclassified through the Income statement in subsequent periods Change in the fair value of hedging instruments related to cash flow hedges 15 -4 412 17 697 Tax related to items that can be reclassified 13 971 -3 893 Total other income and expenses 14 -6 364 13 804 TOTAL COMPREHENSIVE INCOME 579 344 420 655 Siemens Energy AS Page 8 BALANCE SHEET Siemens Energy AS Assets as of 30.09.",
+      "summary": "Note 2025 2024 (Amounts in 1 000 NOK) Sales revenue 2 5 415 863 4 764 554 Other operating income 3 102 318 99 891 Total operating income 5 518 181 4 864 445 Cost of sales 4 2 144 790 2 044 735 Payroll expenses 5 1 653 869 1 505 513 Depreciation, amortisation and impairment 6, 7, 8 75 971 68 013 Bad debt 10 -808 4 490 Other expenses 5, 11 866 033 713 178 Total expenses 4 739 855 4 335 929 Operating profit 778 326 528 516 Net interest income and other financial income 12 -8 013 -4 975 Profit before tax 770 313 523 541 Income tax expense on profit 13 -184 605 -116 690 Net profit for the year 14 5",
+      "relevance_score": 0.9923638,
+      "source_type": "annual_report"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "international_expansion",
+      "query_or_url": "Siemens Energy international expansion overseas exports geographic mix 2024 2025",
+      "source_title": "⚡ Siemens Energy announced... - German Embassy Washington",
+      "source_url": "https://www.facebook.com/GermanyinUSA/posts/-siemens-energy-announced-they-are-investing-1-billion-to-expand-production-capa/1323326743160311/",
+      "publisher": "facebook",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "## German Embassy Washington's Post. ### **German Embassy Washington**. Siemens Energy announced they are investing $1 billion to expand production capacity in the United States, creating 1,500 skilled jobs. This builds on Siemens Energy's already strong U.S. presence, which as of 2025 includes 11,700 employees, 8 factories, and €8.7 billion in sales. In response to sharply increased electricity demand for data centers, AI applications, and industrial electrification, this investment includes targeted expansions in North Carolina, Alabama, New York, Texas, and Florida, as well as the construction of a new high-voltage switchgear facility in Mississippi. This is a stellar example of how economic cooperation between Germany and the U.S. benefits both countries—creating jobs, enhancing technological innovation, and supporting the development of a resilient energy system. This German investment helps meet the growing U.S. energy demand while fostering economic growth and job creation on both sides of the Atlantic! German technology is pretty good, but just like Transrapid Maglev, German companies are not capable of scaling up German engineering for global application.",
+      "summary": "## German Embassy Washington's Post. ### **German Embassy Washington**. Siemens Energy announced they are investing $1 billion to expand production capacity in the United States, creating 1,500 skilled jobs. This builds on Siemens Energy's already strong U.S. presence, which as of 2025 includes 11,700 employees, 8 factories, and €8.7 billion in sales. In response to sharply increased electricity demand for data centers, AI applications, and industrial electrification, this investment includes targeted expansions in North Carolina, Alabama, New York, Texas, and Florida, as well as the construct",
+      "relevance_score": 0.9868787,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "ai_data_center_demand",
+      "query_or_url": "Siemens Energy AI data center electricity demand grid infrastructure orders",
+      "source_title": "Siemens Energy's Record Order Book Signals a New Era, but ...",
+      "source_url": "https://www.ad-hoc-news.de/boerse/news/ueberblick/siemens-energy-s-record-order-book-signals-a-new-era-but-gamesa-s/69248909",
+      "publisher": "ad-hoc-news",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Siemens Energy posts record €17.8B orders as AI fuels grid infrastructure boom, raises guidance, and doubles free cash flow forecast despite",
+      "summary": "Siemens Energy posts record €17.8B orders as AI fuels grid infrastructure boom, raises guidance, and doubles free cash flow forecast despite",
+      "relevance_score": 0.8058924,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "ai_data_center_demand",
+      "query_or_url": "Siemens Energy AI data center electricity demand grid infrastructure orders",
+      "source_title": "Siemens Energy Sees Record Orders Driven by Data Center Boom",
+      "source_url": "https://www.linkedin.com/posts/rickspair_siemensenergy-datacenterboom-aigrowth-activity-7427246381301665793-vqYu",
+      "publisher": "linkedin",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "This initiative addresses both grid infrastructure costs and demand-driven market pressures, establishing a commercial precedent for AI's energy",
+      "summary": "This initiative addresses both grid infrastructure costs and demand-driven market pressures, establishing a commercial precedent for AI's energy",
+      "relevance_score": 0.79883134,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "ai_data_center_demand",
+      "query_or_url": "Siemens Energy AI data center electricity demand grid infrastructure orders",
+      "source_title": "Powering AI data centers effectively",
+      "source_url": "https://www.siemens-energy.com/global/en/home/stories/powering-ai-data-centers.html",
+      "publisher": "siemens-energy",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "# Powering AI data centers: Meeting North America's electrical and energy needs. Siemens Energy ensures efficient power delivery to AI data centers, addressing the growing demand and supporting the AI revolution. Trends in the data center industry such as artificial intelligence (AI), ever increasing cloud storage, liquid cooled processors, and high operational resiliency and sustainability requirements are placing a severe strain on the power grid. It becomes paramount to find a partner that offers a broad portfolio that spans electrical infrastructure, power generation, energy services, construction services, software/controls, installation/commissioning, consulting, advisory, repair, and maintenance services – everything a data center needs to add more electrical capacity rapidly and shorten project timelines. ## A diverse portfolio will power data centers in the AI era. At Siemens Energy, we understand the unique challenges faced by data centers in satisfying their almost insatiable demand for power and in obtaining the electrical equipment and services required to support their operations.",
+      "summary": "# Powering AI data centers: Meeting North America's electrical and energy needs. Siemens Energy ensures efficient power delivery to AI data centers, addressing the growing demand and supporting the AI revolution. Trends in the data center industry such as artificial intelligence (AI), ever increasing cloud storage, liquid cooled processors, and high operational resiliency and sustainability requirements are placing a severe strain on the power grid. It becomes paramount to find a partner that offers a broad portfolio that spans electrical infrastructure, power generation, energy services, cons",
+      "relevance_score": 0.76512027,
+      "source_type": "annual_report"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "ai_data_center_demand",
+      "query_or_url": "Siemens Energy AI data center electricity demand grid infrastructure orders",
+      "source_title": "Siemens Energy lifts 2026 outlook on strong grid demand - MSN",
+      "source_url": "https://www.msn.com/en-us/news/insight/siemens-energy-lifts-2026-outlook-on-strong-grid-demand/gm-GM6304B1EE?gemSnapshotKey=GM6304B1EE-snapshot-1&uxmode=ruby",
+      "publisher": "msn",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Siemens Energy raises 2026 guidance on grid strength · AI data centers and electricity demand growth · Peers and markets respond to infrastructure",
+      "summary": "Siemens Energy raises 2026 guidance on grid strength · AI data centers and electricity demand growth · Peers and markets respond to infrastructure",
+      "relevance_score": 0.73299384,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "ai_data_center_demand",
+      "query_or_url": "Siemens Energy AI data center electricity demand grid infrastructure orders",
+      "source_title": "Siemens Energy’s Record Orders Fueled by Data Centers, AI Demand",
+      "source_url": "https://www.wsj.com/business/earnings/siemens-energy-books-record-order-backlog-driven-by-ai-data-center-boom-12d71911",
+      "publisher": "wsj",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "*   [Video](https://www.wsj.com/video?mod=wsjheader). *   [Business](https://www.wsj.com/business?mod=nav_top_section \"Business\"). *   [U.S.](https://www.wsj.com/us-news?mod=nav_top_section \"U.S.\"). ### [Inside the Nasty Fight Between Two of the World’s Most Storied Gun Makers](https://www.wsj.com/business/inside-the-nasty-fight-between-two-of-the-worlds-most-storied-gun-makers-70c3052c?mod=WTRN_pos1). [![Image 3](https://images.wsj.net/im-90164431?width=330&height=185)](https://www.wsj.com/business/inside-the-nasty-fight-between-two-of-the-worlds-most-storied-gun-makers-70c3052c?mod=WTRN_pos1). [Continue To Article](https://www.wsj.com/business/inside-the-nasty-fight-between-two-of-the-worlds-most-storied-gun-makers-70c3052c?mod=WTRN_pos1). [![Image 4](https://images.wsj.net/im-79788796?width=330&height=185)](https://www.wsj.com/business/autos/car-owners-are-revolting-over-teslas-self-driving-promises-b76edcdd?mod=WTRN_pos2). [Continue To Article](https://www.wsj.com/business/autos/car-owners-are-revolting-over-teslas-self-driving-promises-b76edcdd?mod=WTRN_pos2). ### [Tim Cook to Step Down as Apple Names New CEO](https://www.wsj.com/tech/apple-announces-ceo-john-ternus-2826465d?mod=WTRN_pos4). [![Image 5](https://images.wsj.net/im-17738280?width=330&height=185)](https://www.wsj.com/tech/apple-announces-ceo-john-ternus-2826465d?mod=WTRN_pos4). [John Ternus, head of the company’s hardware division, will succeed Cook, who will become executive chairman.](https://www.wsj.com/te",
+      "summary": "*   [Video](https://www.wsj.com/video?mod=wsjheader). *   [Business](https://www.wsj.com/business?mod=nav_top_section \"Business\"). *   [U.S.](https://www.wsj.com/us-news?mod=nav_top_section \"U.S.\"). ### [Inside the Nasty Fight Between Two of the World’s Most Storied Gun Makers](https://www.wsj.com/business/inside-the-nasty-fight-between-two-of-the-worlds-most-storied-gun-makers-70c3052c?mod=WTRN_pos1). [![Image 3](https://images.wsj.net/im-90164431?width=330&height=185)](https://www.wsj.com/business/inside-the-nasty-fight-between-two-of-the-worlds-most-storied-gun-makers-70c3052c?mod=WTRN_pos1",
+      "relevance_score": 0.69795954,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "competitive_advantage",
+      "query_or_url": "Siemens Energy competitive advantage technology product differentiation",
+      "source_title": "What is Competitive Landscape of Siemens Energy Company?",
+      "source_url": "https://swottemplate.com/blogs/competitors/siemens-energy-competitors",
+      "publisher": "swottemplate",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Siemens Energy's competitive advantages include its broad portfolio of energy solutions, global presence, and technological expertise. The",
+      "summary": "Siemens Energy's competitive advantages include its broad portfolio of energy solutions, global presence, and technological expertise. The",
+      "relevance_score": 0.8335554,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "competitive_advantage",
+      "query_or_url": "Siemens Energy competitive advantage technology product differentiation",
+      "source_title": "What is Competitive Landscape of Siemens Energy Company? – businessmodelcanvastemplate.com",
+      "source_url": "https://businessmodelcanvastemplate.com/blogs/competitors/siemens-energy-competitive-landscape",
+      "publisher": "businessmodelcanvastemplate",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Siemens Energy supplies power-generation equipment, gas services, and grid technologies, delivering high-efficiency turbines and green-transmission solutions to utilities and industrial customers. After restructuring its wind business, Siemens Energy's valuation recovered and its order backlog hit a record €123 billion in 2025, providing multi-year visibility and enabling competition in premium, efficiency-focused segments rather than budget decentralized markets. Revenue at Siemens Energy derives from turbine and generator sales, long-term service contracts, grid solutions, and project engineering-mixing one-time equipment revenue with recurring aftermarket and digital services. Strong in power transmission and HVDC technology, often wins large interconnector and utility-scale grid projects against Siemens Energy. Competitors pressure Siemens Energy across price, technology, and regional strength; Siemens counters with high-tech offshore focus, service-led margins, and digital grid products. Hydrogen scale-up, CCS, and SMRs paired with an estimated €500 billion European grid upgrade through 2030 present a multi-decade addressable market for Siemens Energy's Grid 2030 and service ecosystem.",
+      "summary": "Siemens Energy supplies power-generation equipment, gas services, and grid technologies, delivering high-efficiency turbines and green-transmission solutions to utilities and industrial customers. After restructuring its wind business, Siemens Energy's valuation recovered and its order backlog hit a record €123 billion in 2025, providing multi-year visibility and enabling competition in premium, efficiency-focused segments rather than budget decentralized markets. Revenue at Siemens Energy derives from turbine and generator sales, long-term service contracts, grid solutions, and project engine",
+      "relevance_score": 0.78963995,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "competitive_advantage",
+      "query_or_url": "Siemens Energy competitive advantage technology product differentiation",
+      "source_title": "What is Competitive Landscape of Siemens Energy Company?",
+      "source_url": "https://matrixbcg.com/blogs/competitors/siemens-energy",
+      "publisher": "matrixbcg",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "# What is Competitive Landscape of Siemens Energy Company? What is Competitive Landscape of Siemens Energy Company? Siemens Energy occupies a substantial and dynamic position within the global energy sector, with a strong focus on power generation, transmission, and industrial applications. The competitive landscape for Siemens Energy is characterized by intense rivalry across its core business segments: conventional power generation, renewable energy, and grid technologies. The company's Siemens Energy market position is shaped by the strategies and market share of these diverse competitors. Siemens Energy's competitive edge is built upon a robust foundation of technological innovation, extensive global reach, and a deep understanding of the evolving energy landscape. The competitive landscape for Siemens Energy is dynamic, heavily influenced by global energy transition initiatives and technological advancements. The renewable energy division, particularly wind turbines through Siemens Gamesa, contends with a highly competitive market where Asian manufacturers have gained substantial ground.",
+      "summary": "# What is Competitive Landscape of Siemens Energy Company? What is Competitive Landscape of Siemens Energy Company? Siemens Energy occupies a substantial and dynamic position within the global energy sector, with a strong focus on power generation, transmission, and industrial applications. The competitive landscape for Siemens Energy is characterized by intense rivalry across its core business segments: conventional power generation, renewable energy, and grid technologies. The company's Siemens Energy market position is shaped by the strategies and market share of these diverse competitors. ",
+      "relevance_score": 0.75831425,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "competitive_advantage",
+      "query_or_url": "Siemens Energy competitive advantage technology product differentiation",
+      "source_title": "What is Competitive Landscape of Siemens Energy Company? – Pestel-analysis.com",
+      "source_url": "https://pestel-analysis.com/blogs/competitors/siemens-energy",
+      "publisher": "pestel-analysis",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "# What is Competitive Landscape of Siemens Energy Company? What is Competitive Landscape of Siemens Energy Company? Siemens Energy is a significant player in the global energy technology sector, focusing on gas services, grid technologies, and industrial applications. Siemens Energy is recognized as a top-tier global provider, particularly strong in gas services, grid technologies, and industrial applications. Siemens Energy's market position is bolstered by its strong performance in Grid Technologies and Gas Services, which saw notable growth in fiscal year 2024. These companies offer a broad spectrum of energy solutions, directly challenging Siemens Energy across its product and service portfolios. Siemens Energy's market position is influenced by a complex interplay of factors, including technological innovation, pricing strategies, and its ability to adapt to evolving market demands, particularly in the energy transition. These strengths are crucial for navigating the competitive landscape, including understanding the Competitors Landscape of Siemens Energy, and adapting to market trends, although challenges persist, particularly in optimizing the profitability of its wind energy division.",
+      "summary": "# What is Competitive Landscape of Siemens Energy Company? What is Competitive Landscape of Siemens Energy Company? Siemens Energy is a significant player in the global energy technology sector, focusing on gas services, grid technologies, and industrial applications. Siemens Energy is recognized as a top-tier global provider, particularly strong in gas services, grid technologies, and industrial applications. Siemens Energy's market position is bolstered by its strong performance in Grid Technologies and Gas Services, which saw notable growth in fiscal year 2024. These companies offer a broad",
+      "relevance_score": 0.755078,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "competitive_advantage",
+      "query_or_url": "Siemens Energy competitive advantage technology product differentiation",
+      "source_title": "The digital advantage for Siemens Energy - Building a sustainable future - NX Manufacturing",
+      "source_url": "https://blogs.sw.siemens.com/nx-manufacturing/green-hydrogen-and-additive-manufacturing-for-a-sustainable-future-siemens-energy-digital-advantage-with-siemens-xcelerator/",
+      "publisher": "blogs",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "As one of the world’s leading energy technology companies, Siemens Energy specializes in power generation, industrial applications, and the transmission of energy, with their flagship products including gas turbines, power plant solutions, and innovative clean energy technologies. As a pioneering force in sustainable power generation, the company is revolutionizing the energy sector through its innovative combination of green hydrogen technology and advanced manufacturing solutions. **Watch the full interview to see how Siemens Energy transformed power generation: from concept to end product, resulting in the world’s first 100% hydrogen gas turbine system — powered by Siemens Xcelerator and additive manufacturing.**. Here’s how Siemens Xcelerator integrated digital tool thread and AM solution helped Siemens Energy transform power generation:. From reducing development cycles and enabling complex hydrogen-capable designs to facilitating global collaboration, Siemens Energy isn’t just improving how they create power generation solutions today – they’re shaping the future of sustainable energy.",
+      "summary": "As one of the world’s leading energy technology companies, Siemens Energy specializes in power generation, industrial applications, and the transmission of energy, with their flagship products including gas turbines, power plant solutions, and innovative clean energy technologies. As a pioneering force in sustainable power generation, the company is revolutionizing the energy sector through its innovative combination of green hydrogen technology and advanced manufacturing solutions. **Watch the full interview to see how Siemens Energy transformed power generation: from concept to end product, ",
+      "relevance_score": 0.5911811,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "analyst_ratings",
+      "query_or_url": "Siemens Energy analyst rating target price JPMorgan Citi Morgan Stanley Goldman",
+      "source_title": "Siemens Energy (0SEA) Share Forecast, Price Targets and Analysts ...",
+      "source_url": "https://www.tipranks.com/stocks/gb:0sea/forecast",
+      "publisher": "tipranks",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "What is GB:0SEA's average 12-month price target, according to analysts? Based on analyst ratings, Siemens Energy's 12-month average price target is 169.00.",
+      "summary": "What is GB:0SEA's average 12-month price target, according to analysts? Based on analyst ratings, Siemens Energy's 12-month average price target is 169.00.",
+      "relevance_score": 0.9999646,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "analyst_ratings",
+      "query_or_url": "Siemens Energy analyst rating target price JPMorgan Citi Morgan Stanley Goldman",
+      "source_title": "Siemens Energy stock price target raised to €139 by Goldman ...",
+      "source_url": "https://www.investing.com/news/analyst-ratings/siemens-energy-stock-price-target-raised-to-139-by-goldman-sachs-on-strong-outlook-93CH-4385259",
+      "publisher": "investing",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Siemens Energy stock price target raised to €139 by Goldman Sachs on strong outlook. By. Analyst Ratings. Published 12/02/2025, 03:",
+      "summary": "Siemens Energy stock price target raised to €139 by Goldman Sachs on strong outlook. By. Analyst Ratings. Published 12/02/2025, 03:",
+      "relevance_score": 0.9999521,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "analyst_ratings",
+      "query_or_url": "Siemens Energy analyst rating target price JPMorgan Citi Morgan Stanley Goldman",
+      "source_title": "Siemens Energy AG: Target Price Consensus and Analysts ...",
+      "source_url": "https://www.marketscreener.com/quote/stock/SIEMENS-ENERGY-AG-113080700/consensus/",
+      "publisher": "marketscreener",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Analysts' Consensus ; Mean consensus. BUY ; Number of Analysts. 25 ; Last Close Price. 182.80EUR ; Average target price. 173.68EUR ; Spread / Average Target. -4.99%.",
+      "summary": "Analysts' Consensus ; Mean consensus. BUY ; Number of Analysts. 25 ; Last Close Price. 182.80EUR ; Average target price. 173.68EUR ; Spread / Average Target. -4.99%.",
+      "relevance_score": 0.9999478,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "analyst_ratings",
+      "query_or_url": "Siemens Energy analyst rating target price JPMorgan Citi Morgan Stanley Goldman",
+      "source_title": "Siemens Energy AG: Target Price Consensus and Analysts Recommendations | 1ENR | DE000ENER6Y0 | MarketScreener",
+      "source_url": "https://www.marketscreener.com/quote/stock/SIEMENS-ENERGY-AG-113080705/consensus/",
+      "publisher": "marketscreener",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "| Apr. 24 | SIEMENS ENERGY : Deutsche Bank gives a Buy rating | ZD |. | Apr. 24 | SIEMENS ENERGY : Berenberg reaffirms its Buy rating | ZD |. | Apr. 24 | SIEMENS ENERGY : Goldman Sachs gives a Buy rating | ZD |. | Apr. 24 | SIEMENS ENERGY : Jefferies keeps its Buy rating | ZD |. | Apr. 23 | SIEMENS ENERGY : Bernstein keeps its Buy rating | ZD |. | Apr. 23 | SIEMENS ENERGY : RBC reiterates its Buy rating | ZD |. | Apr. 23 | SIEMENS ENERGY : JP Morgan reaffirms its Buy rating | ZD |. | Apr. 09 | SIEMENS ENERGY : Receives a Buy rating from JP Morgan | ZD |. | Mar. 31 | SIEMENS ENERGY : Deutsche Bank gives a Buy rating | ZD |. | Mar. 31 | SIEMENS ENERGY : Bernstein maintains a Buy rating | ZD |.",
+      "summary": "| Apr. 24 | SIEMENS ENERGY : Deutsche Bank gives a Buy rating | ZD |. | Apr. 24 | SIEMENS ENERGY : Berenberg reaffirms its Buy rating | ZD |. | Apr. 24 | SIEMENS ENERGY : Goldman Sachs gives a Buy rating | ZD |. | Apr. 24 | SIEMENS ENERGY : Jefferies keeps its Buy rating | ZD |. | Apr. 23 | SIEMENS ENERGY : Bernstein keeps its Buy rating | ZD |. | Apr. 23 | SIEMENS ENERGY : RBC reiterates its Buy rating | ZD |. | Apr. 23 | SIEMENS ENERGY : JP Morgan reaffirms its Buy rating | ZD |. | Apr. 09 | SIEMENS ENERGY : Receives a Buy rating from JP Morgan | ZD |. | Mar. 31 | SIEMENS ENERGY : Deutsche B",
+      "relevance_score": 0.999884,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "analyst_ratings",
+      "query_or_url": "Siemens Energy analyst rating target price JPMorgan Citi Morgan Stanley Goldman",
+      "source_title": "Siemens Energy (ENR) Stock Forecast, Price Targets and Analysts ...",
+      "source_url": "https://www.tipranks.com/stocks/de:enr/forecast",
+      "publisher": "tipranks",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "The average price target is €178.08 with a high forecast of €205.00 and a low forecast of €100.00. The average price target represents a -1.24% change from the",
+      "summary": "The average price target is €178.08 with a high forecast of €205.00 and a low forecast of €100.00. The average price target represents a -1.24% change from the",
+      "relevance_score": 0.9997508,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "valuation",
+      "query_or_url": "Siemens Energy valuation P/E forward earnings stock performance",
+      "source_title": "Siemens Energy AG (ENR.DE) Valuation Measures & Financial ...",
+      "source_url": "https://finance.yahoo.com/quote/ENR.DE/key-statistics/",
+      "publisher": "finance",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Valuation Measures ; Trailing P/E · 87.27, 75.25 ; Forward P/E · 45.66, 29.41 ; PEG Ratio (5yr expected), 1.13, 0.72 ; Price/Sales, 4.17, 2.72",
+      "summary": "Valuation Measures ; Trailing P/E · 87.27, 75.25 ; Forward P/E · 45.66, 29.41 ; PEG Ratio (5yr expected), 1.13, 0.72 ; Price/Sales, 4.17, 2.72",
+      "relevance_score": 0.9999832,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "valuation",
+      "query_or_url": "Siemens Energy valuation P/E forward earnings stock performance",
+      "source_title": "Siemens Energy AG (ETR:ENR) Statistics & Valuation Metrics",
+      "source_url": "https://stockanalysis.com/quote/etr/ENR/statistics/",
+      "publisher": "stockanalysis",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Valuation Ratios. The trailing PE ratio is 78.89 and the forward PE ratio is 37.77. ETR:ENR's PEG ratio is 0.82. PE Ratio, 78.89. Forward PE, 37.77. PS Ratio",
+      "summary": "Valuation Ratios. The trailing PE ratio is 78.89 and the forward PE ratio is 37.77. ETR:ENR's PEG ratio is 0.82. PE Ratio, 78.89. Forward PE, 37.77. PS Ratio",
+      "relevance_score": 0.99997044,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "valuation",
+      "query_or_url": "Siemens Energy valuation P/E forward earnings stock performance",
+      "source_title": "P/E Ratio (Fwd) For Siemens Energy AG (ENR0) - Finbox",
+      "source_url": "https://finbox.com/DB:ENR0/explorer/pe_fwd/",
+      "publisher": "finbox",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Indicates the multiple of forward earnings that stock investors are willing to pay for one share of the firm. Analysis.",
+      "summary": "Indicates the multiple of forward earnings that stock investors are willing to pay for one share of the firm. Analysis.",
+      "relevance_score": 0.99996734,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "valuation",
+      "query_or_url": "Siemens Energy valuation P/E forward earnings stock performance",
+      "source_title": "Siemens Energy AG (ENR.DE) Stock Price, News, Quote & History",
+      "source_url": "https://finance.yahoo.com/quote/ENR.DE/",
+      "publisher": "finance",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Valuation Measures. Current Quarterly Annual. As of 4/24/2026. Market Cap. 160.48B. Enterprise Value. 151.18B. Trailing P/E. 87.27. Forward P/E. 45.66. PEG",
+      "summary": "Valuation Measures. Current Quarterly Annual. As of 4/24/2026. Market Cap. 160.48B. Enterprise Value. 151.18B. Trailing P/E. 87.27. Forward P/E. 45.66. PEG",
+      "relevance_score": 0.9999584,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "valuation",
+      "query_or_url": "Siemens Energy valuation P/E forward earnings stock performance",
+      "source_title": "ENR.DE Forward P/E | Siemens Energy AG (ENR.DE)",
+      "source_url": "https://valueinvesting.io/ENR.DE/metric/forward-pe",
+      "publisher": "valueinvesting",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "# ENR.DE Forward P/E. The Forward P/E of Siemens Energy AG (ENR.DE) is. Forward P/E estimates how much investors are willing to pay today for each dollar of a company's expected future earnings. It serves as a valuation tool based on projected profitability rather than past performance. | ALFEN.AS | Alfen NV | 65.87 |. | PNE3.DE | PNE AG | 35.89 |. | ABBN.SW | Abb Ltd | 29.02 |. | SU.PA | Schneider Electric SE | 27.76 |. | LR.PA | Legrand SA | 26.10 |. | LIGHT.AS | Signify NV | 10.61 |. | NEX.PA | Nexans SA | 18.05 |. | PRY.MI | Prysmian SpA | 26.68 |. | VWS.CO | Vestas Wind Systems A/S | 23.42 |. | 2GB.DE | 2G Energy AG | 45.67 |. | NBI.L | Crestchic PLC | 2714.60 |. | NDX1.DE | Nordex SE | 25.63 |. | NKT.CO | Nkt A/S | 34.12 |.",
+      "summary": "# ENR.DE Forward P/E. The Forward P/E of Siemens Energy AG (ENR.DE) is. Forward P/E estimates how much investors are willing to pay today for each dollar of a company's expected future earnings. It serves as a valuation tool based on projected profitability rather than past performance. | ALFEN.AS | Alfen NV | 65.87 |. | PNE3.DE | PNE AG | 35.89 |. | ABBN.SW | Abb Ltd | 29.02 |. | SU.PA | Schneider Electric SE | 27.76 |. | LR.PA | Legrand SA | 26.10 |. | LIGHT.AS | Signify NV | 10.61 |. | NEX.PA | Nexans SA | 18.05 |. | PRY.MI | Prysmian SpA | 26.68 |. | VWS.CO | Vestas Wind Systems A/S | 23.4",
+      "relevance_score": 0.99991584,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "policy_exposure",
+      "query_or_url": "Siemens Energy policy exposure US EU tariffs CBAM Section 232 Foreign Subsidy Regulation",
+      "source_title": "New rules, new data, new opportunities: focus on the EU climate duty",
+      "source_url": "https://blog.siemens.com/en/2025/01/new-rules-new-data-new-opportunities-focus-on-the-eu-climate-duty/",
+      "publisher": "blog",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "The EU climate duty (CBAM) will bring new challenges for companies such as Siemens, particularly in the procurement of CO₂-intensive",
+      "summary": "The EU climate duty (CBAM) will bring new challenges for companies such as Siemens, particularly in the procurement of CO₂-intensive",
+      "relevance_score": 0.38525957,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "policy_exposure",
+      "query_or_url": "Siemens Energy policy exposure US EU tariffs CBAM Section 232 Foreign Subsidy Regulation",
+      "source_title": "Siemens warned that EU regulations are driving industrial giants ...",
+      "source_url": "https://www.facebook.com/euronewsnext/posts/siemens-warned-that-eu-regulations-are-driving-industrial-giants-toward-the-us-a/1569049348557093/",
+      "publisher": "facebook",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Siemens warned that EU regulations are driving industrial giants toward the US and China. As the \"Trump Effect\" lures factories away with tax",
+      "summary": "Siemens warned that EU regulations are driving industrial giants toward the US and China. As the \"Trump Effect\" lures factories away with tax",
+      "relevance_score": 0.3584434,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "policy_exposure",
+      "query_or_url": "Siemens Energy policy exposure US EU tariffs CBAM Section 232 Foreign Subsidy Regulation",
+      "source_title": "EU Cross-Border Carbon Adjustment Mechanism like US Tariffs",
+      "source_url": "https://www.linkedin.com/posts/sourcemap_european-union-debates-cbam-expansion-including-activity-7451966907093499904-2sSt",
+      "publisher": "linkedin",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "The EU's Cross-Border Carbon Adjustment Mechanism is looking more and more like US Section 232 Tariffs on Aluminum and Steel with the",
+      "summary": "The EU's Cross-Border Carbon Adjustment Mechanism is looking more and more like US Section 232 Tariffs on Aluminum and Steel with the",
+      "relevance_score": 0.33941197,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "policy_exposure",
+      "query_or_url": "Siemens Energy policy exposure US EU tariffs CBAM Section 232 Foreign Subsidy Regulation",
+      "source_title": "The Impact of the EU CBAM on Global Steel Trade — Global Efficiency Intelligence",
+      "source_url": "https://www.globalefficiencyintel.com/the-impact-of-the-eu-cbam-on-global-steel-trade",
+      "publisher": "globalefficiencyintel",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Under the medium CBAM certificate (carbon) price scenario in our analysis ($54 per ton CO2 in 2030 and $147 per ton CO2 in 2034) and elasticity of -1:0, the expected cumulative reduction in EU’s steel imports from 2023 import level from current steel suppliers is approximately 24% by 2034, translating to a reduction of around 9,500 kilotons (kt) steel. In the United States, the 25% Section 232 tariff on steel imports to the U.S. creates a significant trade barrier in the next 5-10 years that prevents the U.S. from becoming a dumping ground for high-carbon steel that cannot be exported to the EU due to CBAM. However, in 2034 when all EU ETS free allocation is phased out and the price of carbon and CBAM certificates is substantially higher, under our medium carbon price scenario, the import charge as a percentage of steel price for most countries exporting to the EU will range between 20%-30%.",
+      "summary": "Under the medium CBAM certificate (carbon) price scenario in our analysis ($54 per ton CO2 in 2030 and $147 per ton CO2 in 2034) and elasticity of -1:0, the expected cumulative reduction in EU’s steel imports from 2023 import level from current steel suppliers is approximately 24% by 2034, translating to a reduction of around 9,500 kilotons (kt) steel. In the United States, the 25% Section 232 tariff on steel imports to the U.S. creates a significant trade barrier in the next 5-10 years that prevents the U.S. from becoming a dumping ground for high-carbon steel that cannot be exported to the E",
+      "relevance_score": 0.33921495,
+      "source_type": "news"
+    },
+    {
+      "company": "Siemens Energy",
+      "ticker": "ENR.DE",
+      "topic": "policy_exposure",
+      "query_or_url": "Siemens Energy policy exposure US EU tariffs CBAM Section 232 Foreign Subsidy Regulation",
+      "source_title": "U.S., European Union Reach Deal To Scale Back Section 232 ...",
+      "source_url": "https://www.msci.org/u-s-european-union-reach-deal-to-scale-back-section-232-metals-tariffs/",
+      "publisher": "msci",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "It said, “The United States will keep steel and aluminum tariffs on European nations, but will allow a certain amount of steel and aluminum produced in the EU",
+      "summary": "It said, “The United States will keep steel and aluminum tariffs on European nations, but will allow a certain amount of steel and aluminum produced in the EU",
+      "relevance_score": 0.27128413,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "earnings_revenue_orders",
+      "query_or_url": "Sieyuan Electric 002028.SZ latest earnings revenue order intake margin guidance",
+      "source_title": "Sieyuan Electric Co., Ltd. (002028.SZ) - Yahoo Finance",
+      "source_url": "https://finance.yahoo.com/quote/002028.SZ/",
+      "publisher": "finance",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Profit Margin. 14.22%. Return on Assets (ttm). 8.34%. Return on Equity (ttm). 22.74%. Revenue (ttm). 22.88B. Net Income Avi to Common (ttm). 3.25B. Diluted EPS",
+      "summary": "Profit Margin. 14.22%. Return on Assets (ttm). 8.34%. Return on Equity (ttm). 22.74%. Revenue (ttm). 22.88B. Net Income Avi to Common (ttm). 3.25B. Diluted EPS",
+      "relevance_score": 0.9999969,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "earnings_revenue_orders",
+      "query_or_url": "Sieyuan Electric 002028.SZ latest earnings revenue order intake margin guidance",
+      "source_title": "Siyuan Electric (002028): Raises 2026 Order Growth Target to 30%",
+      "source_url": "https://news.futunn.com/en/post/71691677/siyuan-electric-002028-26-year-order-target-growth-rate-increased",
+      "publisher": "news",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "The company is projected to deliver RMB 3.15 billion in net profit attributable to shareholders in 2025, up 53.74% year on year, and RMB 2.952",
+      "summary": "The company is projected to deliver RMB 3.15 billion in net profit attributable to shareholders in 2025, up 53.74% year on year, and RMB 2.952",
+      "relevance_score": 0.99998105,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "earnings_revenue_orders",
+      "query_or_url": "Sieyuan Electric 002028.SZ latest earnings revenue order intake margin guidance",
+      "source_title": "Sieyuan Electric Co., Ltd. (002028.SZ) Company Profile",
+      "source_url": "https://www.dcfmodeling.com/products/002028sz?srsltid=AfmBOorcVA29Zlzs32GYBlmXgt_DQe8t05NVv0iUjxulcFJnYOX1nqQQ",
+      "publisher": "dcfmodeling",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "In the last 12 months, Sieyuan Electric Co., Ltd. had revenue of 21.21B and earned 3.16B in profits. Earnings per share (EPS) was 4.06. Revenue (ttm)",
+      "summary": "In the last 12 months, Sieyuan Electric Co., Ltd. had revenue of 21.21B and earned 3.16B in profits. Earnings per share (EPS) was 4.06. Revenue (ttm)",
+      "relevance_score": 0.9999794,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "earnings_revenue_orders",
+      "query_or_url": "Sieyuan Electric 002028.SZ latest earnings revenue order intake margin guidance",
+      "source_title": "Sieyuan Electric Co., Ltd. (002028.SZ) - Yahoo Finance",
+      "source_url": "https://finance.yahoo.com/quote/002028.SZ/key-statistics/",
+      "publisher": "finance",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Profit Margin, 14.22%. Operating Margin (ttm), 13.91%. Management ... Quarterly Revenue Growth (yoy), 41.60%. Gross Profit (ttm), 6.97B. EBITDA, 3.9B.",
+      "summary": "Profit Margin, 14.22%. Operating Margin (ttm), 13.91%. Management ... Quarterly Revenue Growth (yoy), 41.60%. Gross Profit (ttm), 6.97B. EBITDA, 3.9B.",
+      "relevance_score": 0.99996924,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "earnings_revenue_orders",
+      "query_or_url": "Sieyuan Electric 002028.SZ latest earnings revenue order intake margin guidance",
+      "source_title": "SZ:002028 Financials | Sieyuan Electric Co Ltd - Investing.com",
+      "source_url": "https://www.investing.com/equities/sieyuan-electric-a-financial-summary",
+      "publisher": "investing",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "The company's revenue moved from 5,330.10 million CNY in the previous quarter to 7,378.40 million CNY in the latest quarter, and net income moved from 898.67",
+      "summary": "The company's revenue moved from 5,330.10 million CNY in the previous quarter to 7,378.40 million CNY in the latest quarter, and net income moved from 898.67",
+      "relevance_score": 0.99996734,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "grid_segment_backlog",
+      "query_or_url": "Sieyuan Electric grid technologies HVDC transformers switchgear backlog book to bill",
+      "source_title": "Chinese Power Solutions for AIDC Growth | PDF | Data Center | Power Supply",
+      "source_url": "https://www.scribd.com/document/986886222/%E9%AB%98%E7%9B%9B-%E7%94%B5%E5%8A%9B%E8%B5%8B%E8%83%BD%E6%97%B6%E6%9C%BA-%E7%B2%BE%E9%80%89%E4%B8%AD%E5%9B%BD%E7%94%B5%E5%8A%9B%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88%E6%8F%90%E4%BE%9B%E5%95%86%E7%9A%84%E7%8B%AC%E7%89%B9%E6%9C%BA%E9%81%87",
+      "publisher": "scribd",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "0 ratings0% found this document useful (0 votes). Chinese Power Solutions for AIDC Growth. The report highlights a unique opportunity for select Chinese power solution providers to address the critical 'time-to-power' bottleneck in AI data center infrastructure. ## Uploaded by. It recommends buying stocks of companies like Yingliu, Sieyuan, and Kstar, which are well-positioned to meet the growing demand for high-voltage direct current systems and related power products. The overall outlook predicts significant growth in the AIDC power supply market, with average sales CAGR reaching 23% from 2025 to 2030, particularly benefiting those with export capabilities and advanced technology. You are on page 1. ## Share this document. * Share on Facebook, opens a new window. * Share on LinkedIn, opens a new window. * Share with Email, opens mail client. Millions of documents at your fingertips, ad-free Subscribe with a free trial.",
+      "summary": "0 ratings0% found this document useful (0 votes). Chinese Power Solutions for AIDC Growth. The report highlights a unique opportunity for select Chinese power solution providers to address the critical 'time-to-power' bottleneck in AI data center infrastructure. ## Uploaded by. It recommends buying stocks of companies like Yingliu, Sieyuan, and Kstar, which are well-positioned to meet the growing demand for high-voltage direct current systems and related power products. The overall outlook predicts significant growth in the AIDC power supply market, with average sales CAGR reaching 23% from 20",
+      "relevance_score": 0.2251528,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "grid_segment_backlog",
+      "query_or_url": "Sieyuan Electric grid technologies HVDC transformers switchgear backlog book to bill",
+      "source_title": "Grid Upgrade: All the Bottlenecks You Need to Know - MMMT Wealth",
+      "source_url": "https://www.mmmtwealth.com/p/grid-upgrade-all-the-bottlenecks",
+      "publisher": "mmmtwealth",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "You can't get HVDC cables delivered in under two years. You can't manufacture a large power transformer to order and receive it before 2027. The",
+      "summary": "You can't get HVDC cables delivered in under two years. You can't manufacture a large power transformer to order and receive it before 2027. The",
+      "relevance_score": 0.09233542,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "grid_segment_backlog",
+      "query_or_url": "Sieyuan Electric grid technologies HVDC transformers switchgear backlog book to bill",
+      "source_title": "Tom Raftery - Technology Evangelist, Podcast Host, Thought Leader ...",
+      "source_url": "https://www.thinkers360.com/tl/TomRaftery",
+      "publisher": "thinkers360",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "If your country imports fuels priced on global markets and shipped through chokepoints vulnerable to war, blockade[...]sode of the *Climate Confident* podcast, I had the pleasure of speaking with Chris Doherty, CEO of Joulen, about how smart battery systems, AI, and distributed energy solutions are flipping the traditional power grid on its head. Advances in battery technology, virtual power plants, and smart grid systems will be essential to ensuring a stable energy supply without reverting to fossil fuel backups. Grid-scale assets are still crucial, but the real opportunity lies in small-scale solar, home batteries, and Virtual Power Plants (VPPs) that aggregate thousands of these small systems into flexible energy hubs. **Want to go deeper?** I spoke with Shannon Payne, SVP of Supply Chain Solutions at MDSi, about how businesses can rethink reverse logistics, harness AI for smarter asset management, and reduce IT’s ballooning energy footprint.",
+      "summary": "If your country imports fuels priced on global markets and shipped through chokepoints vulnerable to war, blockade[...]sode of the *Climate Confident* podcast, I had the pleasure of speaking with Chris Doherty, CEO of Joulen, about how smart battery systems, AI, and distributed energy solutions are flipping the traditional power grid on its head. Advances in battery technology, virtual power plants, and smart grid systems will be essential to ensuring a stable energy supply without reverting to fossil fuel backups. Grid-scale assets are still crucial, but the real opportunity lies in small-sca",
+      "relevance_score": 0.011228307,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "international_expansion",
+      "query_or_url": "Sieyuan Electric international expansion overseas exports geographic mix 2024 2025",
+      "source_title": "[PDF] Sustainable Development Report - Sieyuan",
+      "source_url": "https://en.sieyuan.com/uploads/upload/files/20250704/05a549e4a9d73d133be950e82e594c9a.pdf",
+      "publisher": "en",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "... Sieyuan Electric has actively expanded its international market, with customers spread across more than 100 countries and regions worldwide.",
+      "summary": "... Sieyuan Electric has actively expanded its international market, with customers spread across more than 100 countries and regions worldwide.",
+      "relevance_score": 0.7931224,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "international_expansion",
+      "query_or_url": "Sieyuan Electric international expansion overseas exports geographic mix 2024 2025",
+      "source_title": "Sieyuan Electric Listed BloombergNEF Energy Storage Tier 1",
+      "source_url": "https://en.sieyuan.com/company-news/50",
+      "publisher": "en",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "- Low Voltage Electrical Distribution Product and System;). * Lithium Battery Energy Storage Systems. + - Automotive Low Voltage Li-ion Battery;). * Electric Vehicle 12V Main Low Voltage Li-ion Battery. * Electric Vehicle 12V Backup Low Voltage Li-ion Battery. * Electric Vehicle 48V Low Voltage Li-ion Battery. * Fuel Vehicle 48V Hybrid Li-ion Battery. + - Saudi Electricity Company 132kV Mobile High-Voltage Substation. About Us News and Events Sieyuan Electric Listed BloombergNEF Energy Storage Tier 1. # Sieyuan Electric Listed BloombergNEF Energy Storage Tier 1. We are thrilled to announce that Sieyuan Electric has been recognized as a Tier 1 energy storage manufacturer in BloombergNEF's Q4 2025 Global Energy Storage System Tier 1 List! BloombergNEF, a globally renowned third-party research institution, has once again affirmed Sieyuan Electric's leadership and innovation in the energy storage industry. \"Sieyuan Electric is actively expanding its footprint in overseas energy storage markets, delivering premium solutions, products and services to empower global clients.",
+      "summary": "- Low Voltage Electrical Distribution Product and System;). * Lithium Battery Energy Storage Systems. + - Automotive Low Voltage Li-ion Battery;). * Electric Vehicle 12V Main Low Voltage Li-ion Battery. * Electric Vehicle 12V Backup Low Voltage Li-ion Battery. * Electric Vehicle 48V Low Voltage Li-ion Battery. * Fuel Vehicle 48V Hybrid Li-ion Battery. + - Saudi Electricity Company 132kV Mobile High-Voltage Substation. About Us News and Events Sieyuan Electric Listed BloombergNEF Energy Storage Tier 1. # Sieyuan Electric Listed BloombergNEF Energy Storage Tier 1. We are thrilled to announce tha",
+      "relevance_score": 0.5996498,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "international_expansion",
+      "query_or_url": "Sieyuan Electric international expansion overseas exports geographic mix 2024 2025",
+      "source_title": "Sieyuan Electric: Net profit surged 53.74% on 39.34% revenue growth, with strong gains in both domestic and overseas markets — TradingView News",
+      "source_url": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:3245379:0-sieyuan-electric-net-profit-surged-53-74-on-39-34-revenue-growth-with-strong-gains-in-both-domestic-and-overseas-markets/",
+      "publisher": "tradingview",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "# Sieyuan Electric: Net profit surged 53.74% on 39.34% revenue growth, with strong gains in both domestic and overseas markets. Less than 1 min read. Revenue grew 39.34% and net profit rose 53.74% year-over-year, driven by robust domestic and overseas sales, especially in switchgear, transformers, and storage. Gross margin slightly declined, while R&D and capital investments increased to support future growth. Original document: [Sieyuan Electric Co., Ltd. Class A [002028] Annual Report — Apr. 18 2026](https://www.tradingview.com/accounts/signin? next=https%3A%2F%2Fnews-mediator.tradingview.com%2Fdoc-screener%2Fv1%2Ffiles%2Furn%3Areport%3Aquartr.com%3A3245379-7573260728b2390fe50bd60f6215a8ac). This is an AI-generated summary and may contain inaccuracies. Please verify any important information with the original source. © AI-generated summary is provided by Quartr. ## More news from Quartr.",
+      "summary": "# Sieyuan Electric: Net profit surged 53.74% on 39.34% revenue growth, with strong gains in both domestic and overseas markets. Less than 1 min read. Revenue grew 39.34% and net profit rose 53.74% year-over-year, driven by robust domestic and overseas sales, especially in switchgear, transformers, and storage. Gross margin slightly declined, while R&D and capital investments increased to support future growth. Original document: [Sieyuan Electric Co., Ltd. Class A [002028] Annual Report — Apr. 18 2026](https://www.tradingview.com/accounts/signin? next=https%3A%2F%2Fnews-mediator.tradingview.co",
+      "relevance_score": 0.44463772,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "international_expansion",
+      "query_or_url": "Sieyuan Electric international expansion overseas exports geographic mix 2024 2025",
+      "source_title": "[PDF] Sieyuan Electric Co., Ltd. 思源電氣股份有限公司 - HKEXnews",
+      "source_url": "https://www1.hkexnews.hk/app/sehk/2026/108195/documents/sehk26021100491.pdf",
+      "publisher": "www1",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "The table below sets forth the details of outstanding A Share Options granted to other grantees (excluding Directors, senior management and nine other connected persons of our Company) under the 2023 Share Option Incentive Plan as of the Latest Practicable Date: Range of outstanding Share Options Date of grant Number of grantees Number of outstanding Share Options Consideration for which the Share Options was granted Exercise price (per share)(1) Exercise period(2) Approximate % of the issued Shares immediately after the REDACTED 1–20,000 June 29, 2023 257 3,960,200 N/A (i) the first tranche: RMB45.00 (ii) the second tranche: RMB44.50 (iii) the third tranche: RMB44.50(1) (iv) the fourth tranche: RMB44.50(1) (i) the first tranche: July 25, 2024 to June 28, 2025 (ii) the second tranche: August 11, 2025 to June 26, 2026 (iii) the third tranche: subject to approval by the Board (iv) the fourth tranche: subject to approval by the Board [REDACTED]% 20,001–100,000 June 29, 2023 163 6,030,450 N/A (i) the first tranche: RMB45.00 (ii) the second tranche: RMB44.50 (iii) the third tranche: RMB44.50(1) (iv) the fourth tranche: RMB44.50(1) (i) the first tranche: July 25, 2024 to June 28, 2025 (ii) the second tranche: August 11, 2025 to June 26, 2026 (iii) the third tranche: subject to approval by the Board (iv) the fourth tranche: subject to approval by the Board [REDACTED]% >100,000 June 29, 2023 11 1,476,000 N/A (i) the first tranche: RMB45.00 (ii) the second tranche: RMB44.50 (iii) the ",
+      "summary": "The table below sets forth the details of outstanding A Share Options granted to other grantees (excluding Directors, senior management and nine other connected persons of our Company) under the 2023 Share Option Incentive Plan as of the Latest Practicable Date: Range of outstanding Share Options Date of grant Number of grantees Number of outstanding Share Options Consideration for which the Share Options was granted Exercise price (per share)(1) Exercise period(2) Approximate % of the issued Shares immediately after the REDACTED 1–20,000 June 29, 2023 257 3,960,200 N/A (i) the first tranche: ",
+      "relevance_score": 0.35857818,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "international_expansion",
+      "query_or_url": "Sieyuan Electric international expansion overseas exports geographic mix 2024 2025",
+      "source_title": "Company News - Sieyuan",
+      "source_url": "https://en.sieyuan.com/company-news",
+      "publisher": "en",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "News and Events · Morocco 60/22kV E-mobile Substation Project was Supplied by Sieyuan with On-board Transformer and HGIS · Sieyuan Electric and CATL Have Signed a",
+      "summary": "News and Events · Morocco 60/22kV E-mobile Substation Project was Supplied by Sieyuan with On-board Transformer and HGIS · Sieyuan Electric and CATL Have Signed a",
+      "relevance_score": 0.2831719,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "ai_data_center_demand",
+      "query_or_url": "Sieyuan Electric AI data center electricity demand grid infrastructure orders",
+      "source_title": "Why Grid DNA Matters More Than Ever Global electricity demand is ...",
+      "source_url": "https://www.facebook.com/SieyuanWattenTechnology/posts/the-next-era-of-power-why-grid-dna-matters-more-than-everglobal-electricity-dema/122256907676085652/",
+      "publisher": "facebook",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Driven by AI data centers, EV charging networks, and large-scale electrification, power systems are being pushed to their limits. But behind",
+      "summary": "Driven by AI data centers, EV charging networks, and large-scale electrification, power systems are being pushed to their limits. But behind",
+      "relevance_score": 0.4330947,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "ai_data_center_demand",
+      "query_or_url": "Sieyuan Electric AI data center electricity demand grid infrastructure orders",
+      "source_title": "China's power equipment firms ride AI boom amid demand from US ...",
+      "source_url": "https://www.scmp.com/news/business/china-business/article/3333897/chinas-power-equipment-firms-ride-ai-driven-boom-amid-demand-us-emerging-markets",
+      "publisher": "scmp",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Thanks to strong overseas demand, power transmission and distribution equipment giant Sieyuan Electric, for example, saw its revenue jump",
+      "summary": "Thanks to strong overseas demand, power transmission and distribution equipment giant Sieyuan Electric, for example, saw its revenue jump",
+      "relevance_score": 0.43180037,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "ai_data_center_demand",
+      "query_or_url": "Sieyuan Electric AI data center electricity demand grid infrastructure orders",
+      "source_title": "China grid-equipment maker Sieyuan eyes Hong Kong listing after ...",
+      "source_url": "https://finance.yahoo.com/news/china-grid-equipment-maker-sieyuan-093000209.html",
+      "publisher": "finance",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Shenzhen-listed Sieyuan Electric, a grid-equipment maker whose shares have surged about 665 per cent over the past five years, is planning a",
+      "summary": "Shenzhen-listed Sieyuan Electric, a grid-equipment maker whose shares have surged about 665 per cent over the past five years, is planning a",
+      "relevance_score": 0.41478088,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "ai_data_center_demand",
+      "query_or_url": "Sieyuan Electric AI data center electricity demand grid infrastructure orders",
+      "source_title": "Electricity Demand and Grid Impacts of AI Data Centers - arXiv",
+      "source_url": "https://arxiv.org/html/2509.07218v3",
+      "publisher": "arxiv",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Specifically, this paper (i) presents an overview of AI data center infrastructure and its key components, (ii) examines the key characteristics and patterns of electricity demand across the stages of model preparation, training, fine-tuning, and inference, (iii) analyzes the critical challenges that AI data center loads pose to power systems across three interrelated timescales, including long-term planning and interconnection, short-term operation and electricity markets, and real-time dynamics and stability, and (iv) discusses potential solutions from the perspectives of the grid, AI data centers, and AI end-users to address these challenges. Section IV analyzes the key challenges that AI data center loads bring to power systems across three interrelated timescales: long-term planning and interconnection, short-term operation and electricity markets, and real-time grid dynamics and stability. The immense and bursty power usage of AI data centers, particularly during intensive model training and large-scale inference, introduces significant uncertainty and rapid load variations to the grid operation [17].",
+      "summary": "Specifically, this paper (i) presents an overview of AI data center infrastructure and its key components, (ii) examines the key characteristics and patterns of electricity demand across the stages of model preparation, training, fine-tuning, and inference, (iii) analyzes the critical challenges that AI data center loads pose to power systems across three interrelated timescales, including long-term planning and interconnection, short-term operation and electricity markets, and real-time dynamics and stability, and (iv) discusses potential solutions from the perspectives of the grid, AI data c",
+      "relevance_score": 0.39901572,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "ai_data_center_demand",
+      "query_or_url": "Sieyuan Electric AI data center electricity demand grid infrastructure orders",
+      "source_title": "AI Power Giants Devour Electricity, Trillion-Dollar Grid Battle Begins ...",
+      "source_url": "https://www.itiger.com/news/1160526811",
+      "publisher": "itiger",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "From January to September 2025, the company achieved sales revenue of 974 million yuan in the AIDC and IDC data center fields, a year-on-year",
+      "summary": "From January to September 2025, the company achieved sales revenue of 974 million yuan in the AIDC and IDC data center fields, a year-on-year",
+      "relevance_score": 0.26596016,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "competitive_advantage",
+      "query_or_url": "Sieyuan Electric competitive advantage technology product differentiation",
+      "source_title": "[PDF] Sieyuan Electric Co., Ltd.",
+      "source_url": "https://en.sieyuan.com/uploads/upload/files/20250609/cdbf2f66ffcecfc5c4e01df0a9821910.pdf",
+      "publisher": "en",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Sieyuan can provide the solutions for various combin- ations of products including power transformers, gas-insulated switchgear, air-insulated switchgear,",
+      "summary": "Sieyuan can provide the solutions for various combin- ations of products including power transformers, gas-insulated switchgear, air-insulated switchgear,",
+      "relevance_score": 0.99932814,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "competitive_advantage",
+      "query_or_url": "Sieyuan Electric competitive advantage technology product differentiation",
+      "source_title": "Sieyuan Electric Co Ltd Compare against Competitors - Investing.com",
+      "source_url": "https://ng.investing.com/pro/SZSE:002028/compare/SHSE:600517,SHSE:600089,SHSE:605222,SZSE:002518,SZSE:301291,SZSE:000682",
+      "publisher": "ng",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Compare Sieyuan Electric Co Ltd against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place.",
+      "summary": "Compare Sieyuan Electric Co Ltd against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place.",
+      "relevance_score": 0.9991441,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "competitive_advantage",
+      "query_or_url": "Sieyuan Electric competitive advantage technology product differentiation",
+      "source_title": "Products&Services - Sieyuan",
+      "source_url": "https://en.sieyuan.com/products-services?cid=227",
+      "publisher": "en",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Station service voltage transformer(SSVT), Substation power supply, Island power supply, Mobile variable power supply scheme, Excellent electrical performance.",
+      "summary": "Station service voltage transformer(SSVT), Substation power supply, Island power supply, Mobile variable power supply scheme, Excellent electrical performance.",
+      "relevance_score": 0.99895155,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "competitive_advantage",
+      "query_or_url": "Sieyuan Electric competitive advantage technology product differentiation",
+      "source_title": "Group Introduction",
+      "source_url": "https://en.sieyuan.com/about",
+      "publisher": "en",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "- Low Voltage Electrical Distribution Product and System;). + - Automotive Low Voltage Li-ion Battery;). * Electric Vehicle 12V Main Low Voltage Li-ion Battery. * Electric Vehicle 12V Backup Low Voltage Li-ion Battery. * Electric Vehicle 48V Low Voltage Li-ion Battery. * Fuel Vehicle 48V Hybrid Li-ion Battery. + - Saudi Electricity Company 132kV Mobile High-Voltage Substation. Sieyuan Electric, a listed company specializing in power technology R&D, equipment manufacturing, and engineering services, operates under the mission of \"Smarter Power, Better Life.\" Committed to delivering efficient and reliable power system solutions, the company embraces opportunities in new power systems development and drives digital transformation across the energy sector. Its business spans from power transmission and distribution, to energy storage, automotive electronics, and power asset management, empowering clients with sustainable, intelligent, and green development. Expanded to low voltage switchgear. Invested a battery-supercapacitor hybrid technology company. Invested in medium voltage switchgear with a common R&D and supply chain platform. T&D engineering company founded. Invested in GIS/HGIS/DTCB high voltage switchgear. Started high voltage switchgear business.",
+      "summary": "- Low Voltage Electrical Distribution Product and System;). + - Automotive Low Voltage Li-ion Battery;). * Electric Vehicle 12V Main Low Voltage Li-ion Battery. * Electric Vehicle 12V Backup Low Voltage Li-ion Battery. * Electric Vehicle 48V Low Voltage Li-ion Battery. * Fuel Vehicle 48V Hybrid Li-ion Battery. + - Saudi Electricity Company 132kV Mobile High-Voltage Substation. Sieyuan Electric, a listed company specializing in power technology R&D, equipment manufacturing, and engineering services, operates under the mission of \"Smarter Power, Better Life.\" Committed to delivering efficient an",
+      "relevance_score": 0.9986646,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "competitive_advantage",
+      "query_or_url": "Sieyuan Electric competitive advantage technology product differentiation",
+      "source_title": "[PDF] Sustainable Development Report - Sieyuan",
+      "source_url": "https://en.sieyuan.com/uploads/upload/files/20250704/05a549e4a9d73d133be950e82e594c9a.pdf",
+      "publisher": "en",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Sieyuan Electric always adheres to technology leadership and innovation driven de- velopment. The company relies on its own scientific research",
+      "summary": "Sieyuan Electric always adheres to technology leadership and innovation driven de- velopment. The company relies on its own scientific research",
+      "relevance_score": 0.9986436,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "analyst_ratings",
+      "query_or_url": "Sieyuan Electric analyst rating target price JPMorgan Citi Morgan Stanley Goldman",
+      "source_title": "Today's Analyst Rating | Goldman Sachs Cuts Its Price Target Cut on JPMorgan to $352, Goldman Sachs Cuts Its Price Target Cut on Bank of America to $57",
+      "source_url": "https://news.futunn.com/en/post/70468791/today-s-analyst-rating-goldman-sachs-cuts-its-price-target",
+      "publisher": "news",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Title: Today's Analyst Rating | Goldman Sachs Cuts Its Price Target Cut on JPMorgan to $352, Goldman Sachs Cuts Its Price Target Cut on Bank of America to $57\n# Today's Analyst Rating | Goldman Sachs Cuts Its Price Target Cut on JPMorgan to $352, Goldman Sachs Cuts Its Price Target Cut on Bank of America to $57. Wall Street analysts updated their ratings today including $JPMorgan (JPM.US)$ and $Bank of America (BAC.US)$, according to TipRanks. Goldman Sachs analyst Richard Ramsden upgrades $Morgan Stanley (MS.US)$ to hold rating, and adjusts the target price from USD95 to USD172. Morgan Stanley analyst David Arcaro maintains $GE Vernova (GEV.US)$ with buy rating, and adjusts the target price from USD817 to USD960. Goldman Sachs analyst Bruno Amorim maintains $Petroleo Brasileiro SA Petrobras (PBR.US)$ with buy rating, and adjusts the target price from USD13.3 to USD19.5. Goldman Sachs analyst Richard Ramsden maintains $JPMorgan (JPM.US)$ with buy rating, and adjusts the target price from USD397 to USD352. Goldman Sachs analyst Richard Ramsden maintains $Bank of America (BAC.US)$ with buy rating, and adjusts the target price from USD64 to USD57. Goldman Sachs analyst Richard Ramsden maintains $Wells Fargo & Co (WFC.US)$ with buy rating, and adjusts the target price from USD104 to USD93. **For more trending U.S. stock ratings today, refer to the chart below:**. The translation is provided by third-party software. Use the share button in your browser. to share the page with your",
+      "summary": "Title: Today's Analyst Rating | Goldman Sachs Cuts Its Price Target Cut on JPMorgan to $352, Goldman Sachs Cuts Its Price Target Cut on Bank of America to $57\n# Today's Analyst Rating | Goldman Sachs Cuts Its Price Target Cut on JPMorgan to $352, Goldman Sachs Cuts Its Price Target Cut on Bank of America to $57. Wall Street analysts updated their ratings today including $JPMorgan (JPM.US)$ and $Bank of America (BAC.US)$, according to TipRanks. Goldman Sachs analyst Richard Ramsden upgrades $Morgan Stanley (MS.US)$ to hold rating, and adjusts the target price from USD95 to USD172. Morgan Stanle",
+      "relevance_score": 0.99967754,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "analyst_ratings",
+      "query_or_url": "Sieyuan Electric analyst rating target price JPMorgan Citi Morgan Stanley Goldman",
+      "source_title": "Paytm: JPMorgan, Morgan Stanley and Goldman set price target of Rs 1,630-1,875 on Paytm - The Economic Times",
+      "source_url": "https://economictimes.com/markets/stocks/news/jpmorgan-morgan-stanley-and-goldman-set-price-target-of-rs-1630-1875-on-paytm/articleshow/88865693.cms",
+      "publisher": "economictimes",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Title: Paytm: JPMorgan, Morgan Stanley and Goldman set price target of Rs 1,630-1,875 on Paytm - The Economic Times\nBusiness News›Markets›Stocks›News›JPMorgan, Morgan Stanley and Goldman set price target of Rs 1,630-1,875 on Paytm. # JPMorgan, Morgan Stanley and Goldman set price target of Rs 1,630-1,875 on Paytm. JPMorgan, Morgan Stanley and Goldman set price target of Rs 1,630-1,875 on Paytm. Last week, JPMorgan initiated a report on Paytm with an 'overweight' rating and set a target price of Rs 1,850, citing the fact that the shares are trading at a discount to its global and private peers. Goldman Sachs, last month-end, rated the stock 'neutral', with a target price of ₹1,630 when the stock was trading at ₹1,342. Mumbai: JPMorgan, Morgan Stanley and Goldman Sachs have initiated coverage on One97 Communications, the parent of Paytm, over the past two weeks giving a one-year target price for the stock between Rs 1,630 and Rs 1,875. Last week, JPMorgan initiated a report on Paytm with an 'overweight' rating and set a target price of Rs 1,850, citing the fact that the shares are trading at a discount to its global and private peers. Earlier, Morgan Stanley initiated coverage on Paytm with an 'overweight' rating and target price of Rs 1,875, citing risk-reward which it said is attractive at the current levels. Goldman Sachs, last month-end, rated the stock 'neutral', with a target price of Rs 1,630 when the stock was trading at Rs 1,342. Paytm’s stock price has almost halved s",
+      "summary": "Title: Paytm: JPMorgan, Morgan Stanley and Goldman set price target of Rs 1,630-1,875 on Paytm - The Economic Times\nBusiness News›Markets›Stocks›News›JPMorgan, Morgan Stanley and Goldman set price target of Rs 1,630-1,875 on Paytm. # JPMorgan, Morgan Stanley and Goldman set price target of Rs 1,630-1,875 on Paytm. JPMorgan, Morgan Stanley and Goldman set price target of Rs 1,630-1,875 on Paytm. Last week, JPMorgan initiated a report on Paytm with an 'overweight' rating and set a target price of Rs 1,850, citing the fact that the shares are trading at a discount to its global and private peers.",
+      "relevance_score": 0.99827254,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "analyst_ratings",
+      "query_or_url": "Sieyuan Electric analyst rating target price JPMorgan Citi Morgan Stanley Goldman",
+      "source_title": "Friday's analyst calls: Goldman raises Nvidia target, JPMorgan upgrades Ferrari",
+      "source_url": "https://www.cnbc.com/2024/10/11/fridays-analyst-calls-goldman-raises-nvidia-target-morgan-stanley-likes-eli-lilly-ahead-of-earnings.html",
+      "publisher": "cnbc",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Title: Friday's analyst calls: Goldman raises Nvidia target, JPMorgan upgrades Ferrari\n# Friday's analyst calls: Goldman raises Nvidia target, JPMorgan upgrades Ferrari. Morgan Stanley was also positive on Elli Lilly ahead of earnings while JPMorgan Chase upgraded Ferrari and Bank of America raised its price target for Kinder Morgan. Analyst Hamza Fodderwala raised his price target on the stock to $421 from $390, which is about 14% higher than Thursday's close price. \"Overall, we think Prisma Access Browser is an underappreciated source of upside for PANW as it begins to monetize the product.\" — Hakyung Kim 7:12 a.m. Bank of America upgrades gas pipe stock on AI demand Energy infrastructure company Kinder Morgan is an artificial intelligence beneficiary, according to Bank of America. — Hakyung Kim 6:25 a.m. Morgan Stanley raises Eli Lilly estimates Morgan Stanley notched its price target for Eli Lilly shares higher on increased weight-loss drug estimates. The investment bank's target price on Eli Lilly is now at $1,158 from $1,106, implying shares could gain more than 27% from Thursday's close. The firm initiated coverage on the online retailer with a buy rating and $2,800 price target, which represents 37.2% upside from where shares closed on Thursday. While the opportunity in the U.S. e-commerce market is slowing, analyst Gonzalo Lopez notes the sector is \"still at the point of acceleration\" in Latin America — which should stand to benefit from lower interest rates worldwid",
+      "summary": "Title: Friday's analyst calls: Goldman raises Nvidia target, JPMorgan upgrades Ferrari\n# Friday's analyst calls: Goldman raises Nvidia target, JPMorgan upgrades Ferrari. Morgan Stanley was also positive on Elli Lilly ahead of earnings while JPMorgan Chase upgraded Ferrari and Bank of America raised its price target for Kinder Morgan. Analyst Hamza Fodderwala raised his price target on the stock to $421 from $390, which is about 14% higher than Thursday's close price. \"Overall, we think Prisma Access Browser is an underappreciated source of upside for PANW as it begins to monetize the product.\"",
+      "relevance_score": 0.99719906,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "analyst_ratings",
+      "query_or_url": "Sieyuan Electric analyst rating target price JPMorgan Citi Morgan Stanley Goldman",
+      "source_title": "Goldman Sachs (GS): Morgan Stanley Lowers Price Target to $828 |",
+      "source_url": "https://www.gurufocus.com/news/3144244/goldman-sachs-gs-morgan-stanley-lowers-price-target-to-828-gs-stock-news",
+      "publisher": "gurufocus",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Title: Goldman Sachs (GS): Morgan Stanley Lowers Price Target to $828 |\n# Goldman Sachs (GS): Morgan Stanley Lowers Price Target to $828 | GS Stock News. * Morgan Stanley maintains an \"Equal-Weight\" rating but lowers the price target for Goldman Sachs GS  to $828. Today, Morgan Stanley, led by analyst Betsy Graseck, announced an updated price target for Goldman Sachs (GS). The firm maintains its \"Equal-Weight\" rating while lowering the price target to $828, down from the previous $854. For those keeping track, here's a summary of recent historical ratings for Goldman Sachs GS :. * On October 7, 2025, UBS, represented by analyst Brennan Hawken, maintained a \"Neutral\" rating and raised the price target to $805 from $762, marking a 5.64% increase. * On October 3, 2025, BMO Capital, with analyst Brennan Hawken, initiated coverage on Goldman Sachs GS  with a \"Market Perform\" rating and a price target of $785. * Evercore ISI Group, under analyst Glenn Schorr, maintained an \"Outperform\" rating on September 30, 2025, and raised the price target to $830 from $752, reflecting a 10.37% increase. * On September 29, 2025, Morgan Stanley also maintained an \"Equal-Weight\" rating while raising the price target to $854 from $706, indicating a 20.96% increase. * Wells Fargo, led by analyst Mike Mayo, maintained an \"Overweight\" rating on September 16, 2025, and raised the price target to $855 from $785, representing an 8.92% increase. Goldman Sachs is a storied financial institution, founded in",
+      "summary": "Title: Goldman Sachs (GS): Morgan Stanley Lowers Price Target to $828 |\n# Goldman Sachs (GS): Morgan Stanley Lowers Price Target to $828 | GS Stock News. * Morgan Stanley maintains an \"Equal-Weight\" rating but lowers the price target for Goldman Sachs GS  to $828. Today, Morgan Stanley, led by analyst Betsy Graseck, announced an updated price target for Goldman Sachs (GS). The firm maintains its \"Equal-Weight\" rating while lowering the price target to $828, down from the previous $854. For those keeping track, here's a summary of recent historical ratings for Goldman Sachs GS :. * On October 7",
+      "relevance_score": 0.9923638,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "analyst_ratings",
+      "query_or_url": "Sieyuan Electric analyst rating target price JPMorgan Citi Morgan Stanley Goldman",
+      "source_title": "Bank trade back on: BofA JPMorgan Citigroup Morgan Stanley to benefit",
+      "source_url": "https://www.cnbc.com/2017/10/09/bank-trade-back-on-bofa-jpmorgan-citigroup-morgan-stanley-to-benefit.html",
+      "publisher": "cnbc",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Title: Bank trade back on: BofA JPMorgan Citigroup Morgan Stanley to benefit\n# The bank trade is back on, and JPMorgan and Morgan Stanley will benefit most, Credit Suisse says. * Credit Suisse says Bank of America, JPMorgan Chase, Morgan Stanley and Citigroup will be the main beneficiaries of a suddenly improving bank climate. * One impetus for the stance was a white paper the Treasury Department released last week containing recommendations to ease bank regulation. * Analysts raised Morgan Stanley to outperform from neutral and SunTrust to neutral from underperform, while cutting Goldman Sachs to neutral from outperform. Biggest banks have most to benefit as regulatory environment eases: Barclays' Jason Goldberg. Biggest banks have most to benefit as regulatory environment eases: Barclays' Jason Goldberg. After struggling through most of 2017, bank stocks are ready to break out, according to a Credit Suisse analysis. The firm says Bank of America, JPMorgan Chase, Morgan Stanley and Citigroup will be the main beneficiaries of a suddenly improving climate for the $16.5 trillion banking industry. Analysts raised Morgan Stanley to outperform from neutral and SunTrust to neutral from underperform, while cutting Goldman Sachs to neutral from outperform even though it raised its price target for the firm. In addition, Credit Suisse changed price targets for several other banks (only Northern Trust was lowered):. ### Better days for banks. | Bank | Ticker | Rating | Old price target",
+      "summary": "Title: Bank trade back on: BofA JPMorgan Citigroup Morgan Stanley to benefit\n# The bank trade is back on, and JPMorgan and Morgan Stanley will benefit most, Credit Suisse says. * Credit Suisse says Bank of America, JPMorgan Chase, Morgan Stanley and Citigroup will be the main beneficiaries of a suddenly improving bank climate. * One impetus for the stance was a white paper the Treasury Department released last week containing recommendations to ease bank regulation. * Analysts raised Morgan Stanley to outperform from neutral and SunTrust to neutral from underperform, while cutting Goldman Sach",
+      "relevance_score": 0.9905874,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "valuation",
+      "query_or_url": "Sieyuan Electric valuation P/E forward earnings stock performance",
+      "source_title": "002028.SZ Forward P/E | Sieyuan Electric Co Ltd ... - ValueInvesting.io",
+      "source_url": "https://valueinvesting.io/002028.SZ/metric/forward-pe",
+      "publisher": "valueinvesting",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "As of 2026-01-28, the Forward P/E of Sieyuan Electric Co Ltd (002028.SZ) is 47.75. Forward P/E estimates how much investors are willing to",
+      "summary": "As of 2026-01-28, the Forward P/E of Sieyuan Electric Co Ltd (002028.SZ) is 47.75. Forward P/E estimates how much investors are willing to",
+      "relevance_score": 0.90965873,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "valuation",
+      "query_or_url": "Sieyuan Electric valuation P/E forward earnings stock performance",
+      "source_title": "Sieyuan Electric Co Ltd (SZSE:002028) Stock Price, Trades & News",
+      "source_url": "https://www.gurufocus.com/stock/SZSE:002028/summary",
+      "publisher": "gurufocus",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "GF Value Rank. 3/10. Name, Current, Vs Industry, Vs History. PE Ratio. 59.35. Forward PE Ratio. 36.67. PE Ratio without NRI. 54.6. Shiller PE Ratio. 146.51.",
+      "summary": "GF Value Rank. 3/10. Name, Current, Vs Industry, Vs History. PE Ratio. 59.35. Forward PE Ratio. 36.67. PE Ratio without NRI. 54.6. Shiller PE Ratio. 146.51.",
+      "relevance_score": 0.8740022,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "valuation",
+      "query_or_url": "Sieyuan Electric valuation P/E forward earnings stock performance",
+      "source_title": "Sieyuan Electric Co., Ltd. (002028.SZ) - Yahoo Finance",
+      "source_url": "https://finance.yahoo.com/quote/002028.SZ/",
+      "publisher": "finance",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Trailing P/E. 55.39. Forward P/E. --. PEG Ratio (5yr expected). --. Price/Sales (ttm). 8.10. Price/Book (mrq). 11.22. Enterprise Value/Revenue. 7.73. Enterprise",
+      "summary": "Trailing P/E. 55.39. Forward P/E. --. PEG Ratio (5yr expected). --. Price/Sales (ttm). 8.10. Price/Book (mrq). 11.22. Enterprise Value/Revenue. 7.73. Enterprise",
+      "relevance_score": 0.8652358,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "valuation",
+      "query_or_url": "Sieyuan Electric valuation P/E forward earnings stock performance",
+      "source_title": "Sieyuan Electric (SHE:002028) Statistics & Valuation Metrics",
+      "source_url": "https://stockanalysis.com/quote/she/002028/statistics/",
+      "publisher": "stockanalysis",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "## Share Statistics. SHE:002028 has 782.45 million shares outstanding. | Shares Change (YoY) | +1.21% |. | Shares Change (QoQ) | +2.64% |. ## Valuation Ratios. The company has a current ratio of 1.75, with a Debt / Equity ratio of 0.03. | Short % of Shares Out | n/a |. | Short Ratio (days to cover) | n/a |. Earnings per share was 4.01. | Earnings Per Share (EPS) | 4.01 |. The company has 7.77 billion in cash and 496.58 million in debt, with a net cash position of 7.27 billion or 9.30 per share. | Net Cash Per Share | 9.30 |. | Book Value Per Share | 19.81 |. In the last 12 months, operating cash flow was 2.23 billion and capital expenditures -820.54 million, giving a free cash flow of 1.41 billion. | FCF Per Share | 1.81 |. | Dividend Per Share | 0.70 |. It was a forward split with a ratio of 1.2.",
+      "summary": "## Share Statistics. SHE:002028 has 782.45 million shares outstanding. | Shares Change (YoY) | +1.21% |. | Shares Change (QoQ) | +2.64% |. ## Valuation Ratios. The company has a current ratio of 1.75, with a Debt / Equity ratio of 0.03. | Short % of Shares Out | n/a |. | Short Ratio (days to cover) | n/a |. Earnings per share was 4.01. | Earnings Per Share (EPS) | 4.01 |. The company has 7.77 billion in cash and 496.58 million in debt, with a net cash position of 7.27 billion or 9.30 per share. | Net Cash Per Share | 9.30 |. | Book Value Per Share | 19.81 |. In the last 12 months, operating ca",
+      "relevance_score": 0.8565368,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "valuation",
+      "query_or_url": "Sieyuan Electric valuation P/E forward earnings stock performance",
+      "source_title": "Sieyuan Electric (002028.SZ) - P/E ratio",
+      "source_url": "https://companiesmarketcap.com/sieyuan-electric/pe-ratio/",
+      "publisher": "companiesmarketcap",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "# P/E ratio for Sieyuan Electric (002028.SZ). According to **Sieyuan Electric**'s latest financial reports and stock price the company's current price-to-earnings ratio (TTM) is **144.107**. At the end of 2024 the company had a P/E ratio of **27.7**. ## P/E ratio history for Sieyuan Electric from 2005 to 2025. A **low but positive P/E ratio** stands for a company that is generating high earnings compared to its current valuation and might be undervalued. A company with a **high negative (near 0) P/E ratio** stands for a company that is generating heavy losses compared to its current valuation. Companies with a P/E ratio over 30 or a negative one are generaly seen as \"growth stocks\" meaning that investors typically expect the company to grow or to become profitable in the future. Companies with a positive P/E ratio bellow 10 are generally seen as \"value stocks\" meaning that the company is already very profitable and unlikely to strong growth in the future.",
+      "summary": "# P/E ratio for Sieyuan Electric (002028.SZ). According to **Sieyuan Electric**'s latest financial reports and stock price the company's current price-to-earnings ratio (TTM) is **144.107**. At the end of 2024 the company had a P/E ratio of **27.7**. ## P/E ratio history for Sieyuan Electric from 2005 to 2025. A **low but positive P/E ratio** stands for a company that is generating high earnings compared to its current valuation and might be undervalued. A company with a **high negative (near 0) P/E ratio** stands for a company that is generating heavy losses compared to its current valuation.",
+      "relevance_score": 0.83710164,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "policy_exposure",
+      "query_or_url": "Sieyuan Electric policy exposure US EU tariffs CBAM Section 232 Foreign Subsidy Regulation",
+      "source_title": "EU Cross-Border Carbon Adjustment Mechanism like US Tariffs",
+      "source_url": "https://www.linkedin.com/posts/sourcemap_european-union-debates-cbam-expansion-including-activity-7451966907093499904-2sSt",
+      "publisher": "linkedin",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "The EU's Cross-Border Carbon Adjustment Mechanism is looking more and more like US Section 232 Tariffs on Aluminum and Steel with the",
+      "summary": "The EU's Cross-Border Carbon Adjustment Mechanism is looking more and more like US Section 232 Tariffs on Aluminum and Steel with the",
+      "relevance_score": 0.9736447,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "policy_exposure",
+      "query_or_url": "Sieyuan Electric policy exposure US EU tariffs CBAM Section 232 Foreign Subsidy Regulation",
+      "source_title": "US Tariff Turmoil for Aluminum and Steel + EU CBAM At Risk",
+      "source_url": "https://www.linkedin.com/pulse/us-tariff-turmoil-aluminum-steel-eu-cbam-risk-sourcemap-m0knf",
+      "publisher": "linkedin",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "CBAM will work similarly to a tariff, adding a tax on carbon-intensive imports such as steel, aluminum, fertilizers, electricity, and hydrogen,",
+      "summary": "CBAM will work similarly to a tariff, adding a tax on carbon-intensive imports such as steel, aluminum, fertilizers, electricity, and hydrogen,",
+      "relevance_score": 0.950411,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "policy_exposure",
+      "query_or_url": "Sieyuan Electric policy exposure US EU tariffs CBAM Section 232 Foreign Subsidy Regulation",
+      "source_title": "EIB excludes Sieyuan Electric Co., Ltd. for 12 months to address and ...",
+      "source_url": "https://www.eib.org/en/press/news/eib-excludes-sieyuan-electric-co",
+      "publisher": "eib",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "The Chinese company Sieyuan Electric Co., Ltd. (Sieyuan) has received a 12-month exclusion from EIB-financed projects due to its historical misconduct.",
+      "summary": "The Chinese company Sieyuan Electric Co., Ltd. (Sieyuan) has received a 12-month exclusion from EIB-financed projects due to its historical misconduct.",
+      "relevance_score": 0.93045825,
+      "source_type": "press_release"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "policy_exposure",
+      "query_or_url": "Sieyuan Electric policy exposure US EU tariffs CBAM Section 232 Foreign Subsidy Regulation",
+      "source_title": "A Month in Semiconductor Policy: Section 232 Measures, BIS Rule, and Taiwan Deal Signal Strategic Push | Global Policy Watch",
+      "source_url": "https://www.globalpolicywatch.com/2026/02/a-month-in-semiconductor-policy-section-232-measures-bis-rule-and-taiwan-deal-signal-strategic-push/",
+      "publisher": "globalpolicywatch",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "On January 14, 2026, the White House issued Presidential Proclamation 11002 (the “Proclamation”) and an accompanying Fact Sheet adopting certain measures in response to the investigation under Section 232 of the Trade Expansion Act of 1962 (“Section 232”) into the national security effects of imports of semiconductors, semiconductor manufacturing equipment, and their derivative products. These tariffs, together with a separate Final Rule issued by the U.S. Department of Commerce, Bureau of Industry and Security (“BIS”), appear to operationalize the Trump Administration’s arrangement announced in December to allow the sale of Nvidia’s H200 (and equivalent) chips to China in exchange for the U.S. government receiving “25% of the revenue.”  *See* here for Covington’s separate Client Alert on the BIS Final Rule. The following day, on January 15, 2026, the United States and Taiwan announced a trade deal focused on reshoring semiconductor manufacturing to the United States and strengthening domestic supply chains—further reinforcing the Administration’s emphasis on building production capacity and resilience rather than imposing near-term across-the-board trade restrictions.",
+      "summary": "On January 14, 2026, the White House issued Presidential Proclamation 11002 (the “Proclamation”) and an accompanying Fact Sheet adopting certain measures in response to the investigation under Section 232 of the Trade Expansion Act of 1962 (“Section 232”) into the national security effects of imports of semiconductors, semiconductor manufacturing equipment, and their derivative products. These tariffs, together with a separate Final Rule issued by the U.S. Department of Commerce, Bureau of Industry and Security (“BIS”), appear to operationalize the Trump Administration’s arrangement announced ",
+      "relevance_score": 0.7122322,
+      "source_type": "news"
+    },
+    {
+      "company": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "topic": "policy_exposure",
+      "query_or_url": "Sieyuan Electric policy exposure US EU tariffs CBAM Section 232 Foreign Subsidy Regulation",
+      "source_title": "US Tariffs for Aluminum Steel Copper Products Clarified - LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/cindydeleon_strengthening-actions-taken-to-adjust-imports-activity-7445567675671511040-t4ip",
+      "publisher": "linkedin",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Under the new Section 232 rules, many imports with steel, aluminium or copper will be taxed on the entire product value, not just the metal",
+      "summary": "Under the new Section 232 rules, many imports with steel, aluminium or copper will be taxed on the entire product value, not just the metal",
+      "relevance_score": 0.61693585,
+      "source_type": "news"
+    },
+    {
+      "company": "Comparison",
+      "ticker": "",
+      "topic": "comparison",
+      "query_or_url": "Siemens Energy Grid Technologies vs Sieyuan Electric comparison grid equipment margins order backlog globalization valuation policy risk",
+      "source_title": "[PDF] interim report & accounts - Fund Communication Solutions",
+      "source_url": "https://www.fundslibrary.co.uk/FundsLibrary.DataRetrieval//Documents.aspx?type=packet_fund_doc_reports_and_accounts&id=6b5a6e0c-124a-4c70-aed4-67a0d39d3825&user=hl_website_documents",
+      "publisher": "fundslibrary",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "raw_text_excerpt": "Signifi cant portfolio changes for the six months ended 30 November 2025 Largest purchases £000 Largest sales £000 Alibaba 2,300 Taiwan Semiconductor Manufacturing 1,821 Hon Hai Precision Industry 1,238 Contemporary Amperex Technology 'A' 1,807 Nu 'A' 1,042 Delta Electronics 1,224 Bank Mandiri 1,021 Meituan 'B' 1,110 Prosus 809 BYD 1,005 Coca-Cola FEMSA 705 Chroma ATE 928 DB Insurance 691 H World 903 PB Fintech 628 Park Systems 746 MakeMyTrip 616 SK Hynix 719 Petrobras ADS 560 HDFC Life Insurance 635 Total purchases 15,391 Total sales 19,827 Authorised Corporate Director’s report (continued) Docusign Envelope ID: A7EEFB94-D0E5-49BC-A73E-A5A0ADD39C2D 25 Janus Henderson Emerging Markets Opportunities Fund Authorised Corporate Director’s report (continued) Investment review The fund returned 19.5% (Net), 20.1% (Gross) based on Class I accumulation over the period under review, compared with a return of 21.9% in the MSCI Emerging Markets Index, a return of 23.1% in the Target Index + 2% and a return of 19.7% in the IA Global Emerging Markets Sector peer group benchmark.",
+      "summary": "Signifi cant portfolio changes for the six months ended 30 November 2025 Largest purchases £000 Largest sales £000 Alibaba 2,300 Taiwan Semiconductor Manufacturing 1,821 Hon Hai Precision Industry 1,238 Contemporary Amperex Technology 'A' 1,807 Nu 'A' 1,042 Delta Electronics 1,224 Bank Mandiri 1,021 Meituan 'B' 1,110 Prosus 809 BYD 1,005 Coca-Cola FEMSA 705 Chroma ATE 928 DB Insurance 691 H World 903 PB Fintech 628 Park Systems 746 MakeMyTrip 616 SK Hynix 719 Petrobras ADS 560 HDFC Life Insurance 635 Total purchases 15,391 Total sales 19,827 Authorised Corporate Director’s report (continued) D",
+      "relevance_score": 0.00020263405,
+      "source_type": "news"
+    }
+  ],
+  "raw_citations": [
+    {
+      "url": "https://www.roic.ai/quote/ENR.DE/transcripts",
+      "title": "Siemens Energy AG Earnings Call Transcripts — ENR.DE - Roic AI",
+      "publisher": "roic",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://finance.yahoo.com/quote/ENR.DE/",
+      "title": "Siemens Energy AG (ENR.DE) Stock Price, News, Quote & History",
+      "publisher": "finance",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://www.smartkarma.com/home/newswire/earnings-alerts/siemens-energy-ag-enr-earnings-fy-profit-margin-and-sales-forecasts-revised-upwards/",
+      "title": "Siemens Energy AG (ENR) Earnings: FY Profit Margin and Sales ...",
+      "publisher": "smartkarma",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://mlq.ai/stocks/ENR.DE/profit-margin/",
+      "title": "Siemens Energy AG Profit Margin | ENR.DE - MLQ.ai",
+      "publisher": "mlq",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://www.digrin.com/stocks/detail/ENR.DE/earnings",
+      "title": "Siemens Energy AG ( ENR.DE) stock earnings and revenue - Digrin",
+      "publisher": "digrin",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://docs.publicnow.com/viewDoc.aspx?filename=182235%5CEXT%5CDBE9E3367CDCCE1F8CFFA73D0387F38FBB9B94D2_6D208CF4C60228DAF3FAD734A07F49B05343DF71.PDF",
+      "title": "[PDF] Siemens Energy Shareholder Letter Q4 FY2025",
+      "publisher": "docs",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://assets.siemens-energy.com/dam/d5e24758-5d19-44f7-b57d-b3ee0057e335/2026-02-11_Q1_Analyst_presentation-pdf_Original%20file.pdf",
+      "title": "[PDF] Continued market momentum drives strong start into the year",
+      "publisher": "assets",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "annual_report",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://finance.yahoo.com/quote/ENRN.MX/earnings/ENRN.MX-Q1-2026-earnings_call-393660.html/",
+      "title": "SIEMENS ENERGY AG (ENRN.MX) Q1 FY2026 earnings call ...",
+      "publisher": "finance",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://www.siemens-energy.com/global/en/home/press-releases/strong-quarterly-results-positions-siemens-energy-towards-the-up.html",
+      "title": "Strong quarterly results positions Siemens Energy towards the upper end of the full-year guidance range",
+      "publisher": "siemens-energy",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "press_release",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://assets.siemens-energy.com/dam/d8d5d849-a7a9-4b19-a969-b39b004f6c26/251120_CMD-2025_Grid_Technologies_FINAL-pdf_Original%20file.pdf",
+      "title": "[PDF] Capital Market Day 2025 - Siemens Energy",
+      "publisher": "assets",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "annual_report",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://assets.siemens-energy.com/dam/292f4f99-1c6d-4799-aa7b-b12400fc58c9/Siemens-Energy_Company-Presentation-pdf_Original%20file.pdf",
+      "title": "[PDF] Company Presentation - Siemens Energy",
+      "publisher": "assets",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "annual_report",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://assets.siemens-energy.com/dam/9b59d376-0ccc-489b-87da-b3d800b9946e/Siemens-Energy_USA-Company-Presentation-December-2025-Final-pdf_Original%20file.pdf",
+      "title": "[PDF] Company Presentation - Siemens Energy USA",
+      "publisher": "assets",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "annual_report",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://theesgleaders.com/siemens-energy-commits-2-3-billion-to-global-grid-expansion/",
+      "title": "Siemens Energy Commits $2.3 Billion to Global Grid Expansion - theesgleaders.com",
+      "publisher": "theesgleaders",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://assets.siemens-energy.com/dam/acfc5ce2-7aa4-45b6-90b4-b417010de89c/FY25-Annual-Report-Siemens-Energy-AS-pdf_Original%20file.pdf",
+      "title": "[PDF] annual report 2025 - Siemens Energy",
+      "publisher": "assets",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "annual_report",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://www.facebook.com/GermanyinUSA/posts/-siemens-energy-announced-they-are-investing-1-billion-to-expand-production-capa/1323326743160311/",
+      "title": "⚡ Siemens Energy announced... - German Embassy Washington",
+      "publisher": "facebook",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://www.ad-hoc-news.de/boerse/news/ueberblick/siemens-energy-s-record-order-book-signals-a-new-era-but-gamesa-s/69248909",
+      "title": "Siemens Energy's Record Order Book Signals a New Era, but ...",
+      "publisher": "ad-hoc-news",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://www.linkedin.com/posts/rickspair_siemensenergy-datacenterboom-aigrowth-activity-7427246381301665793-vqYu",
+      "title": "Siemens Energy Sees Record Orders Driven by Data Center Boom",
+      "publisher": "linkedin",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://www.siemens-energy.com/global/en/home/stories/powering-ai-data-centers.html",
+      "title": "Powering AI data centers effectively",
+      "publisher": "siemens-energy",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "annual_report",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://www.msn.com/en-us/news/insight/siemens-energy-lifts-2026-outlook-on-strong-grid-demand/gm-GM6304B1EE?gemSnapshotKey=GM6304B1EE-snapshot-1&uxmode=ruby",
+      "title": "Siemens Energy lifts 2026 outlook on strong grid demand - MSN",
+      "publisher": "msn",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://www.wsj.com/business/earnings/siemens-energy-books-record-order-backlog-driven-by-ai-data-center-boom-12d71911",
+      "title": "Siemens Energy’s Record Orders Fueled by Data Centers, AI Demand",
+      "publisher": "wsj",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://swottemplate.com/blogs/competitors/siemens-energy-competitors",
+      "title": "What is Competitive Landscape of Siemens Energy Company?",
+      "publisher": "swottemplate",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://businessmodelcanvastemplate.com/blogs/competitors/siemens-energy-competitive-landscape",
+      "title": "What is Competitive Landscape of Siemens Energy Company? – businessmodelcanvastemplate.com",
+      "publisher": "businessmodelcanvastemplate",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://matrixbcg.com/blogs/competitors/siemens-energy",
+      "title": "What is Competitive Landscape of Siemens Energy Company?",
+      "publisher": "matrixbcg",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://pestel-analysis.com/blogs/competitors/siemens-energy",
+      "title": "What is Competitive Landscape of Siemens Energy Company? – Pestel-analysis.com",
+      "publisher": "pestel-analysis",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://blogs.sw.siemens.com/nx-manufacturing/green-hydrogen-and-additive-manufacturing-for-a-sustainable-future-siemens-energy-digital-advantage-with-siemens-xcelerator/",
+      "title": "The digital advantage for Siemens Energy - Building a sustainable future - NX Manufacturing",
+      "publisher": "blogs",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://www.tipranks.com/stocks/gb:0sea/forecast",
+      "title": "Siemens Energy (0SEA) Share Forecast, Price Targets and Analysts ...",
+      "publisher": "tipranks",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://www.investing.com/news/analyst-ratings/siemens-energy-stock-price-target-raised-to-139-by-goldman-sachs-on-strong-outlook-93CH-4385259",
+      "title": "Siemens Energy stock price target raised to €139 by Goldman ...",
+      "publisher": "investing",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://www.marketscreener.com/quote/stock/SIEMENS-ENERGY-AG-113080700/consensus/",
+      "title": "Siemens Energy AG: Target Price Consensus and Analysts ...",
+      "publisher": "marketscreener",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://www.marketscreener.com/quote/stock/SIEMENS-ENERGY-AG-113080705/consensus/",
+      "title": "Siemens Energy AG: Target Price Consensus and Analysts Recommendations | 1ENR | DE000ENER6Y0 | MarketScreener",
+      "publisher": "marketscreener",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://www.tipranks.com/stocks/de:enr/forecast",
+      "title": "Siemens Energy (ENR) Stock Forecast, Price Targets and Analysts ...",
+      "publisher": "tipranks",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://finance.yahoo.com/quote/ENR.DE/key-statistics/",
+      "title": "Siemens Energy AG (ENR.DE) Valuation Measures & Financial ...",
+      "publisher": "finance",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://stockanalysis.com/quote/etr/ENR/statistics/",
+      "title": "Siemens Energy AG (ETR:ENR) Statistics & Valuation Metrics",
+      "publisher": "stockanalysis",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://finbox.com/DB:ENR0/explorer/pe_fwd/",
+      "title": "P/E Ratio (Fwd) For Siemens Energy AG (ENR0) - Finbox",
+      "publisher": "finbox",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://valueinvesting.io/ENR.DE/metric/forward-pe",
+      "title": "ENR.DE Forward P/E | Siemens Energy AG (ENR.DE)",
+      "publisher": "valueinvesting",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://blog.siemens.com/en/2025/01/new-rules-new-data-new-opportunities-focus-on-the-eu-climate-duty/",
+      "title": "New rules, new data, new opportunities: focus on the EU climate duty",
+      "publisher": "blog",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://www.facebook.com/euronewsnext/posts/siemens-warned-that-eu-regulations-are-driving-industrial-giants-toward-the-us-a/1569049348557093/",
+      "title": "Siemens warned that EU regulations are driving industrial giants ...",
+      "publisher": "facebook",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://www.linkedin.com/posts/sourcemap_european-union-debates-cbam-expansion-including-activity-7451966907093499904-2sSt",
+      "title": "EU Cross-Border Carbon Adjustment Mechanism like US Tariffs",
+      "publisher": "linkedin",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://www.globalefficiencyintel.com/the-impact-of-the-eu-cbam-on-global-steel-trade",
+      "title": "The Impact of the EU CBAM on Global Steel Trade — Global Efficiency Intelligence",
+      "publisher": "globalefficiencyintel",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://www.msci.org/u-s-european-union-reach-deal-to-scale-back-section-232-metals-tariffs/",
+      "title": "U.S., European Union Reach Deal To Scale Back Section 232 ...",
+      "publisher": "msci",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Siemens Energy"
+    },
+    {
+      "url": "https://finance.yahoo.com/quote/002028.SZ/",
+      "title": "Sieyuan Electric Co., Ltd. (002028.SZ) - Yahoo Finance",
+      "publisher": "finance",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://news.futunn.com/en/post/71691677/siyuan-electric-002028-26-year-order-target-growth-rate-increased",
+      "title": "Siyuan Electric (002028): Raises 2026 Order Growth Target to 30%",
+      "publisher": "news",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://www.dcfmodeling.com/products/002028sz?srsltid=AfmBOorcVA29Zlzs32GYBlmXgt_DQe8t05NVv0iUjxulcFJnYOX1nqQQ",
+      "title": "Sieyuan Electric Co., Ltd. (002028.SZ) Company Profile",
+      "publisher": "dcfmodeling",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://finance.yahoo.com/quote/002028.SZ/key-statistics/",
+      "title": "Sieyuan Electric Co., Ltd. (002028.SZ) - Yahoo Finance",
+      "publisher": "finance",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://www.investing.com/equities/sieyuan-electric-a-financial-summary",
+      "title": "SZ:002028 Financials | Sieyuan Electric Co Ltd - Investing.com",
+      "publisher": "investing",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://www.scribd.com/document/986886222/%E9%AB%98%E7%9B%9B-%E7%94%B5%E5%8A%9B%E8%B5%8B%E8%83%BD%E6%97%B6%E6%9C%BA-%E7%B2%BE%E9%80%89%E4%B8%AD%E5%9B%BD%E7%94%B5%E5%8A%9B%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88%E6%8F%90%E4%BE%9B%E5%95%86%E7%9A%84%E7%8B%AC%E7%89%B9%E6%9C%BA%E9%81%87",
+      "title": "Chinese Power Solutions for AIDC Growth | PDF | Data Center | Power Supply",
+      "publisher": "scribd",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://www.mmmtwealth.com/p/grid-upgrade-all-the-bottlenecks",
+      "title": "Grid Upgrade: All the Bottlenecks You Need to Know - MMMT Wealth",
+      "publisher": "mmmtwealth",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://www.thinkers360.com/tl/TomRaftery",
+      "title": "Tom Raftery - Technology Evangelist, Podcast Host, Thought Leader ...",
+      "publisher": "thinkers360",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://en.sieyuan.com/uploads/upload/files/20250704/05a549e4a9d73d133be950e82e594c9a.pdf",
+      "title": "[PDF] Sustainable Development Report - Sieyuan",
+      "publisher": "en",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://en.sieyuan.com/company-news/50",
+      "title": "Sieyuan Electric Listed BloombergNEF Energy Storage Tier 1",
+      "publisher": "en",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:3245379:0-sieyuan-electric-net-profit-surged-53-74-on-39-34-revenue-growth-with-strong-gains-in-both-domestic-and-overseas-markets/",
+      "title": "Sieyuan Electric: Net profit surged 53.74% on 39.34% revenue growth, with strong gains in both domestic and overseas markets — TradingView News",
+      "publisher": "tradingview",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://www1.hkexnews.hk/app/sehk/2026/108195/documents/sehk26021100491.pdf",
+      "title": "[PDF] Sieyuan Electric Co., Ltd. 思源電氣股份有限公司 - HKEXnews",
+      "publisher": "www1",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://en.sieyuan.com/company-news",
+      "title": "Company News - Sieyuan",
+      "publisher": "en",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://www.facebook.com/SieyuanWattenTechnology/posts/the-next-era-of-power-why-grid-dna-matters-more-than-everglobal-electricity-dema/122256907676085652/",
+      "title": "Why Grid DNA Matters More Than Ever Global electricity demand is ...",
+      "publisher": "facebook",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://www.scmp.com/news/business/china-business/article/3333897/chinas-power-equipment-firms-ride-ai-driven-boom-amid-demand-us-emerging-markets",
+      "title": "China's power equipment firms ride AI boom amid demand from US ...",
+      "publisher": "scmp",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://finance.yahoo.com/news/china-grid-equipment-maker-sieyuan-093000209.html",
+      "title": "China grid-equipment maker Sieyuan eyes Hong Kong listing after ...",
+      "publisher": "finance",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://arxiv.org/html/2509.07218v3",
+      "title": "Electricity Demand and Grid Impacts of AI Data Centers - arXiv",
+      "publisher": "arxiv",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://www.itiger.com/news/1160526811",
+      "title": "AI Power Giants Devour Electricity, Trillion-Dollar Grid Battle Begins ...",
+      "publisher": "itiger",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://en.sieyuan.com/uploads/upload/files/20250609/cdbf2f66ffcecfc5c4e01df0a9821910.pdf",
+      "title": "[PDF] Sieyuan Electric Co., Ltd.",
+      "publisher": "en",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://ng.investing.com/pro/SZSE:002028/compare/SHSE:600517,SHSE:600089,SHSE:605222,SZSE:002518,SZSE:301291,SZSE:000682",
+      "title": "Sieyuan Electric Co Ltd Compare against Competitors - Investing.com",
+      "publisher": "ng",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://en.sieyuan.com/products-services?cid=227",
+      "title": "Products&Services - Sieyuan",
+      "publisher": "en",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://en.sieyuan.com/about",
+      "title": "Group Introduction",
+      "publisher": "en",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://news.futunn.com/en/post/70468791/today-s-analyst-rating-goldman-sachs-cuts-its-price-target",
+      "title": "Today's Analyst Rating | Goldman Sachs Cuts Its Price Target Cut on JPMorgan to $352, Goldman Sachs Cuts Its Price Target Cut on Bank of America to $57",
+      "publisher": "news",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://economictimes.com/markets/stocks/news/jpmorgan-morgan-stanley-and-goldman-set-price-target-of-rs-1630-1875-on-paytm/articleshow/88865693.cms",
+      "title": "Paytm: JPMorgan, Morgan Stanley and Goldman set price target of Rs 1,630-1,875 on Paytm - The Economic Times",
+      "publisher": "economictimes",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://www.cnbc.com/2024/10/11/fridays-analyst-calls-goldman-raises-nvidia-target-morgan-stanley-likes-eli-lilly-ahead-of-earnings.html",
+      "title": "Friday's analyst calls: Goldman raises Nvidia target, JPMorgan upgrades Ferrari",
+      "publisher": "cnbc",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://www.gurufocus.com/news/3144244/goldman-sachs-gs-morgan-stanley-lowers-price-target-to-828-gs-stock-news",
+      "title": "Goldman Sachs (GS): Morgan Stanley Lowers Price Target to $828 |",
+      "publisher": "gurufocus",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://www.cnbc.com/2017/10/09/bank-trade-back-on-bofa-jpmorgan-citigroup-morgan-stanley-to-benefit.html",
+      "title": "Bank trade back on: BofA JPMorgan Citigroup Morgan Stanley to benefit",
+      "publisher": "cnbc",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://valueinvesting.io/002028.SZ/metric/forward-pe",
+      "title": "002028.SZ Forward P/E | Sieyuan Electric Co Ltd ... - ValueInvesting.io",
+      "publisher": "valueinvesting",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://www.gurufocus.com/stock/SZSE:002028/summary",
+      "title": "Sieyuan Electric Co Ltd (SZSE:002028) Stock Price, Trades & News",
+      "publisher": "gurufocus",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://stockanalysis.com/quote/she/002028/statistics/",
+      "title": "Sieyuan Electric (SHE:002028) Statistics & Valuation Metrics",
+      "publisher": "stockanalysis",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://companiesmarketcap.com/sieyuan-electric/pe-ratio/",
+      "title": "Sieyuan Electric (002028.SZ) - P/E ratio",
+      "publisher": "companiesmarketcap",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://www.linkedin.com/pulse/us-tariff-turmoil-aluminum-steel-eu-cbam-risk-sourcemap-m0knf",
+      "title": "US Tariff Turmoil for Aluminum and Steel + EU CBAM At Risk",
+      "publisher": "linkedin",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://www.eib.org/en/press/news/eib-excludes-sieyuan-electric-co",
+      "title": "EIB excludes Sieyuan Electric Co., Ltd. for 12 months to address and ...",
+      "publisher": "eib",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "press_release",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://www.globalpolicywatch.com/2026/02/a-month-in-semiconductor-policy-section-232-measures-bis-rule-and-taiwan-deal-signal-strategic-push/",
+      "title": "A Month in Semiconductor Policy: Section 232 Measures, BIS Rule, and Taiwan Deal Signal Strategic Push | Global Policy Watch",
+      "publisher": "globalpolicywatch",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://www.linkedin.com/posts/cindydeleon_strengthening-actions-taken-to-adjust-imports-activity-7445567675671511040-t4ip",
+      "title": "US Tariffs for Aluminum Steel Copper Products Clarified - LinkedIn",
+      "publisher": "linkedin",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Sieyuan Electric"
+    },
+    {
+      "url": "https://www.fundslibrary.co.uk/FundsLibrary.DataRetrieval//Documents.aspx?type=packet_fund_doc_reports_and_accounts&id=6b5a6e0c-124a-4c70-aed4-67a0d39d3825&user=hl_website_documents",
+      "title": "[PDF] interim report & accounts - Fund Communication Solutions",
+      "publisher": "fundslibrary",
+      "published_or_accessed_at": "2026-04-28T03:16:58.748956+00:00",
+      "source_type": "news",
+      "company": "Comparison"
+    }
+  ],
   "data_acquisition_method": "tavily_search_api",
-  "pipeline_duration_seconds": 0,
-  "_placeholder": "Run `python fetch_locally.py` to populate this snapshot before the live demo."
+  "pipeline_duration_seconds": 166.09
 }
