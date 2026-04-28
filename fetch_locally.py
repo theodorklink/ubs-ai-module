@@ -21,7 +21,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-sys.path.insert(0, str(ROOT / "api"))
+sys.path.insert(0, str(ROOT))
 
 try:
     from dotenv import load_dotenv  # type: ignore
@@ -30,7 +30,7 @@ try:
 except Exception:
     pass
 
-from _lib.research_engine import ResearchEngine  # noqa: E402
+from lib.research_engine import ResearchEngine  # noqa: E402
 
 
 def main() -> int:
