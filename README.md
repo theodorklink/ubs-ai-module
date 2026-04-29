@@ -7,19 +7,21 @@ Full-stack AI research tool for the **AI Module** of the 2026 UBS Finance Challe
 - **LONG** Siemens Energy (`ENR.DE`) — focus on the Grid Technologies segment
 - **SHORT** Sieyuan Electric (`002028.SZ`) — Chinese private-sector grid equipment maker
 
-The tool runs a 5-step research pipeline (Tavily search → Gemini analysis) and produces a structured, exportable research brief that can be embedded directly into the mandatory AI Module slide section.
+The tool runs a 5-step research pipeline (Tavily search → Anthropic Claude analysis) and produces a structured, exportable research brief that can be embedded directly into the mandatory AI Module slide section.
 
 ## Stack
 
 | Layer | Choice | Why |
 |---|---|---|
 | Search / news | **Tavily** | 1000 free searches/month, structured results with URL + timestamp |
-| LLM | **Google Gemini Flash** (default) | Free tier (15 RPM, 1500/day); provider is swappable to Anthropic/OpenAI via env var |
+| LLM | **Anthropic Claude** (default `claude-sonnet-4-6`) | Reliable in EEA/Germany; provider is auto-detected from available API keys; swappable to OpenAI / Gemini via `LLM_PROVIDER` env var |
 | Backend | Python serverless on Vercel | One function (`/api/run`), 60s max duration |
 | Frontend | Single self-contained `index.html` | No build step, no React |
 | Hosting | Vercel Hobby Free Tier | $0 |
 
-**Total realistic cost for the entire competition: $0** if you stay in the Tavily and Gemini free tiers.
+**Total realistic cost for the entire competition: ~$5–10** (Anthropic API calls; ~$0.20–0.30 per pipeline run with Sonnet, $0.05 with Haiku). Tavily and Vercel are free.
+
+> **Note on LLM provider:** This project initially defaulted to Google Gemini Flash, but Gemini's free tier is **not available in EEA / Germany** without billing. The current default is Anthropic Claude, which works everywhere and is more reliable for the structured-JSON output the pipeline depends on.
 
 ---
 
@@ -34,13 +36,13 @@ source .venv/bin/activate           # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
 cp .env.example .env
-# Edit .env and paste your TAVILY_API_KEY and GEMINI_API_KEY
+# Edit .env and paste your TAVILY_API_KEY and ANTHROPIC_API_KEY
 ```
 
-Get the keys (both free):
+Get the keys:
 
-- **Tavily**: <https://tavily.com> → Settings → API Keys
-- **Gemini**: <https://aistudio.google.com/apikey>
+- **Tavily** (free, 1000 searches/month): <https://tavily.com> → Settings → API Keys
+- **Anthropic Claude** (free $5 trial credits, ~$0.20–0.30 per run with Sonnet): <https://console.anthropic.com/settings/keys>
 
 ### Generate a snapshot
 
@@ -90,7 +92,7 @@ ubs-ai-module/
 │   ├── run.py                  # Vercel serverless function: POST /api/run
 │   └── _lib/
 │       ├── data_sources.py     # Tavily adapter
-│       ├── llm_client.py       # Provider-agnostic LLM (Gemini default)
+│       ├── llm_client.py       # Provider-agnostic LLM (Anthropic default; auto-detect)
 │       ├── prompts.py          # All system prompts + Tavily query catalogue
 │       └── research_engine.py  # Pipeline orchestrator
 ├── data/
@@ -110,14 +112,14 @@ ubs-ai-module/
 
 ```
 1. Research Harvest    Tavily search × 17 queries (8 per company + 1 comparison)
-2. Sentiment Score     Gemini → structured JSON per company
-3. Keyword Cluster     Gemini → keyword cloud + topic clusters + divergence
-4. Thesis Synthesis    Gemini → one-line thesis + long/short paragraphs +
+2. Sentiment Score     Claude → structured JSON per company
+3. Keyword Cluster     Claude → keyword cloud + topic clusters + divergence
+4. Thesis Synthesis    Claude → one-line thesis + long/short paragraphs +
                                  key differentiators + why-now + bear cases
 5. Compile             ResearchReport with all outputs + sources
 ```
 
-Typical pipeline duration: **15–45 seconds** end-to-end.
+Typical pipeline duration: **30–60 seconds** end-to-end with Sonnet, **15–25 seconds** with Haiku.
 
 ---
 
@@ -125,20 +127,24 @@ Typical pipeline duration: **15–45 seconds** end-to-end.
 
 | Env var | Purpose | Default |
 |---|---|---|
-| `TAVILY_API_KEY` | Tavily search API (required) | — |
-| `GEMINI_API_KEY` | Google Gemini API (required if using Gemini) | — |
-| `LLM_PROVIDER` | `gemini` \| `anthropic` \| `openai` | `gemini` |
-| `LLM_MODEL` | Model alias for the chosen provider | `gemini-2.0-flash` |
-| `ANTHROPIC_API_KEY` | Required if `LLM_PROVIDER=anthropic` | — |
-| `OPENAI_API_KEY` | Required if `LLM_PROVIDER=openai` | — |
+| `TAVILY_API_KEY` | Tavily search API (**required**) | — |
+| `ANTHROPIC_API_KEY` | Anthropic Claude API (**required** unless overriding `LLM_PROVIDER`) | — |
+| `LLM_PROVIDER` | `anthropic` \| `openai` \| `gemini` | auto-detected from available API keys (Anthropic preferred) |
+| `LLM_MODEL` | Model alias for the chosen provider | `claude-sonnet-4-6` |
+| `OPENAI_API_KEY` | Only if `LLM_PROVIDER=openai` | — |
+| `GEMINI_API_KEY` | Only if `LLM_PROVIDER=gemini` (NOTE: not free in EEA / Germany) | — |
 
-To upgrade to Claude (better thesis quality, ~$5–10 spend total):
+### Vercel deployment env vars
 
-```bash
-LLM_PROVIDER=anthropic
-LLM_MODEL=claude-sonnet-4-6
-ANTHROPIC_API_KEY=sk-ant-...
-```
+In your Vercel project settings → Environment Variables, add:
+
+| Name | Value |
+|---|---|
+| `TAVILY_API_KEY` | your Tavily key |
+| `ANTHROPIC_API_KEY` | your Anthropic key |
+| `LLM_MODEL` *(recommended)* | `claude-haiku-4-5` — keeps the pipeline under the 60s function timeout |
+
+`LLM_PROVIDER` is **not required** — auto-detected from the keys above.
 
 ---
 

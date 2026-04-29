@@ -1,8 +1,10 @@
 """
 Provider-agnostic LLM adapter.
 
-Default provider: google-gemini (Flash family).
-Supports swap to anthropic / openai via env vars without code changes.
+Default provider: anthropic (claude-sonnet-4-6). Auto-detects which
+provider to use based on which API keys are present, so Vercel works
+without an explicit LLM_PROVIDER env var. Override via LLM_PROVIDER /
+LLM_MODEL env vars.
 """
 
 from __future__ import annotations
@@ -12,12 +14,28 @@ import os
 import re
 from typing import Any
 
-DEFAULT_PROVIDER = "gemini"
+DEFAULT_PROVIDER = "anthropic"
 DEFAULT_MODEL_BY_PROVIDER = {
-    "gemini": "gemini-2.0-flash",
     "anthropic": "claude-sonnet-4-6",
+    "gemini": "gemini-2.0-flash",
     "openai": "gpt-4o-mini",
 }
+
+
+def _auto_detect_provider() -> str:
+    """Pick a provider based on which API keys are present.
+
+    Anthropic wins when its key is present (most reliable, EEA-safe).
+    Falls back to OpenAI then Gemini. If no key is set, returns the
+    default provider so the eventual init error is meaningful.
+    """
+    if os.getenv("ANTHROPIC_API_KEY"):
+        return "anthropic"
+    if os.getenv("OPENAI_API_KEY"):
+        return "openai"
+    if os.getenv("GEMINI_API_KEY"):
+        return "gemini"
+    return DEFAULT_PROVIDER
 
 
 class LLMError(RuntimeError):
@@ -28,7 +46,14 @@ class LLMClient:
     """Single entry point for LLM calls — `complete_json(system, user)` returns parsed JSON."""
 
     def __init__(self, provider: str | None = None, model: str | None = None):
-        self.provider = (provider or os.getenv("LLM_PROVIDER") or DEFAULT_PROVIDER).lower()
+        env_provider = os.getenv("LLM_PROVIDER")
+        if provider:
+            self.provider = provider.lower()
+        elif env_provider:
+            self.provider = env_provider.lower()
+        else:
+            # Auto-detect from available API keys (Anthropic preferred)
+            self.provider = _auto_detect_provider()
         self.model = model or os.getenv("LLM_MODEL") or DEFAULT_MODEL_BY_PROVIDER.get(self.provider, "")
         self._init_client()
 
@@ -36,8 +61,18 @@ class LLMClient:
         if self.provider == "gemini":
             api_key = os.getenv("GEMINI_API_KEY", "")
             if not api_key:
-                raise LLMError("GEMINI_API_KEY is not set")
-            import google.generativeai as genai  # type: ignore
+                raise LLMError(
+                    "GEMINI_API_KEY is not set. Set ANTHROPIC_API_KEY instead "
+                    "(default provider) or set GEMINI_API_KEY explicitly."
+                )
+            try:
+                import google.generativeai as genai  # type: ignore
+            except ImportError as e:
+                raise LLMError(
+                    "google-generativeai is not installed. Install with "
+                    "`pip install google-generativeai` or switch to "
+                    "LLM_PROVIDER=anthropic (default)."
+                ) from e
             genai.configure(api_key=api_key)
             self._genai = genai
             self._model_obj = genai.GenerativeModel(self.model)
